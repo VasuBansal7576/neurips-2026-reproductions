@@ -32,9 +32,9 @@ Attached to the [`evidence-v1` release](../../releases/tag/evidence-v1), with `S
 - [Slingshot / grokking](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/neurips26-slingshot-2605.06152)
 - [QCoRM delivery](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/neurips26-repro-delivery-2510.27329)
 
-## Before making this public
+## Notes
 
-- The study pages were written for Hugging Face. Their links to `Neurips-2026-MLIntern-Repro` pages for the unpublished studies do not work, because those pages were never created. The files are left unedited so their checksums still pass.
-- `hide-and-seek` uses results derived from a third-party dataset with no stated license. Settle that first.
-- The release archives have not been reviewed for public sharing. Some logs contain local file paths.
+- The study pages were written for Hugging Face. Their links to `Neurips-2026-MLIntern-Repro` pages for the studies above do not work, because those pages were never created. The files are left unedited so their checksums still pass.
+- `hide-and-seek` includes summary results only. The third-party robot data behind it states no license and is not included.
+- In the release archives, local paths and an account name were replaced in some logs. The CIFAR-10 training file and a copy of a paper were left out.
 - Licenses are set per folder. There is no license for the repository as a whole.
