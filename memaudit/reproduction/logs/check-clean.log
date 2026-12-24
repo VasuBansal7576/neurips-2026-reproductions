@@ -1,0 +1,8 @@
+byte-identical schedules.json
+byte-identical packages.jsonl
+byte-identical outcomes.jsonl
+byte-identical figure2.svg
+byte-identical inputs.js
+byte-identical order_outcomes.csv
+Added top-level measured and entrypoint fields.
+All estimates, raw measurements, bootstrap endpoints and comparison data unchanged.

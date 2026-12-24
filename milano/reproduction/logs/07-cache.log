@@ -1,0 +1,5 @@
+PAIR {"assignment_s": 3.85830644518137e-05, "cpu_prepare_s": 0.0036895000375807285, "inputs_order_sha256": "ef651425bdad84e228dbf7ad1886d3fc84285fc8501858cf39fbdeee06c4c612", "seed": 9, "sinkhorn_iters": 41, "sinkhorn_stop_error": 7.365834666278621e-10, "step": 2}
+PAIR {"assignment_s": 6.008311174809933e-05, "cpu_prepare_s": 0.0039011670742183924, "inputs_order_sha256": "f69dce296eb84bcf4bc75a1ffb11870e0881baa8339fbbe34a78fcb6a6e812e7", "seed": 9, "sinkhorn_iters": 51, "sinkhorn_stop_error": 1.2054805859371482e-10, "step": 3}
+Exact recomputation passed 9 2
+PASS direct vs cached identical optimizer outcomes after resuming
+PASS rejects reordering, lost blocks, stale PMF, wrong seed, partial use, bad draws and altered assignments

@@ -1,0 +1,37 @@
+200
+Frozen 9 modules for fine-tuning.
+200
+Frozen 9 modules for fine-tuning.
+Traceback (most recent call last):
+  File "PROJECT/private/profile.py", line 15, in <module>
+    train_one_round(m,loader,device='cpu',epochs=e,lr=.0001,forward_carried_loss_weight=10,train_from_scratch=False,freeze_model_for_active_learning_fn=freeze_model_for_active_learning)
+  File "SOURCE/src/wav_minigrid/al_utils.py", line 1031, in train_one_round
+    optimizer = optim.Adam(trainable_params, lr=lr)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/torch/optim/adam.py", line 102, in __init__
+    super().__init__(params, defaults)
+  File "ENV/lib/python3.11/site-packages/torch/optim/optimizer.py", line 408, in __init__
+    self.add_param_group(cast(dict, param_group))
+  File "ENV/lib/python3.11/site-packages/torch/_compile.py", line 47, in inner
+    import torch._dynamo
+  File "ENV/lib/python3.11/site-packages/torch/_dynamo/__init__.py", line 13, in <module>
+    from . import (
+  File "ENV/lib/python3.11/site-packages/torch/_dynamo/aot_compile.py", line 14, in <module>
+    from torch._dynamo.convert_frame import GraphRuntimeEnv
+  File "ENV/lib/python3.11/site-packages/torch/_dynamo/convert_frame.py", line 28, in <module>
+    import cProfile
+  File "HOME/.local/share/uv/python/cpython-3.11.14-macos-aarch64-none/lib/python3.11/cProfile.py", line 11, in <module>
+    import profile as _pyprofile
+  File "PROJECT/private/profile.py", line 15, in <module>
+    train_one_round(m,loader,device='cpu',epochs=e,lr=.0001,forward_carried_loss_weight=10,train_from_scratch=False,freeze_model_for_active_learning_fn=freeze_model_for_active_learning)
+  File "SOURCE/src/wav_minigrid/al_utils.py", line 1031, in train_one_round
+    optimizer = optim.Adam(trainable_params, lr=lr)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/torch/optim/adam.py", line 102, in __init__
+    super().__init__(params, defaults)
+  File "ENV/lib/python3.11/site-packages/torch/optim/optimizer.py", line 408, in __init__
+    self.add_param_group(cast(dict, param_group))
+  File "ENV/lib/python3.11/site-packages/torch/_compile.py", line 51, in inner
+    disable_fn = torch._dynamo.disable(fn, recursive, wrapping=False)
+                 ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: partially initialized module 'torch._dynamo' has no attribute 'disable' (most likely due to a circular import)

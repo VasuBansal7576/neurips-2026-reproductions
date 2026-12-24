@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Same river. Three right answers.</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f3e9;color:#122f32;font:16px/1.45 system-ui,sans-serif}main{max-width:1170px;margin:auto;padding:clamp(16px,3vh,40px) 28px}
+header,footer,.row,.clock{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tag,small,th,button{font:600 13px/1.3 ui-monospace,monospace;letter-spacing:.025em}.tag{letter-spacing:.13em;text-transform:uppercase}
+h1{font:normal clamp(38px,5vw,73px)/1 Georgia,serif;letter-spacing:-.055em;margin:17px 0 10px}
+em{color:#a44228}p{margin:0}a{color:inherit;text-underline-offset:4px}
+button{cursor:pointer;color:inherit;background:transparent;border:1px solid #738780;border-radius:8px;padding:9px 13px;min-height:40px}
+button:hover{background:#e2e6db}button[aria-pressed=true]{background:#123c3b;color:white}
+:focus-visible{outline:3px solid #b54922;outline-offset:3px}
+.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:22px}
+.map{width:100%;display:block;background:#103c40;border-radius:18px}.map text{font:600 16px system-ui;fill:white}.map .tiny{font:600 13px ui-monospace,monospace;fill:#b4d9cf}.map .route{stroke:#8dbab5;stroke-width:3.5;fill:none;stroke-dasharray:6 7}
+.map .on{stroke:#ffda79;stroke-width:6;stroke-dasharray:none}.map .pt{fill:#123c3b;stroke:#fff;stroke-width:2.5}
+.controls{padding:15px 0 0;display:flex;align-items:center;gap:25px;justify-content:space-between;flex-wrap:wrap}
+input{width:100%;accent-color:#a44228;cursor:pointer;display:block;height:24px}
+.discount{flex:1;min-width:155px}output{font-weight:bold;color:#993921}
+.clock{gap:5px}.clock span{margin-right:6px}
+section{align-self:center}table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums;margin-top:10px}
+td,th{padding:10px 6px;border-bottom:1px solid #c6cec5}th:first-child{text-align:left}tr.sel{background:#e2eade}
+td.win{color:#823116;font-weight:800;text-decoration:underline;text-underline-offset:4px}
+th button{padding:6px 10px}
+#why{font:normal 21px/1.3 Georgia,serif;margin:12px 0 7px}#math{font:600 14px/1.45 ui-monospace,monospace;color:#86381c}
+#lesson{min-height:110px;padding:3px 6px}.note{font-size:14px;color:#445c57}
+footer{border-top:1px solid #bfc7bb;margin-top:21px;padding-top:14px;font-size:14px}
+@media(max-width:860px){.grid{grid-template-columns:1fr;gap:20px}main{max-width:660px;padding:18px}.map{max-height:355px}.controls{gap:12px}.note{font-size:13px}}
+@media(max-width:480px){th,td{padding:8px 3px;font-size:13px}th button{font-size:12px;padding:4px 6px}main{padding:13px}.discount{flex-basis:100%}header .tag{font-size:11px}.clock{width:100%}.clock button{flex:1}}
+#quiz h2{font:normal 31px/1.15 Georgia,serif;margin:12px 0}.answers{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0}#feedback{margin:10px 0;min-height:66px;color:#80321e}#show{background:#123c3b;color:white}
+@media(max-width:570px){header{gap:8px}header button{min-height:34px;padding:7px}header .tag{font-size:10px}}
+</style>
+<main>
+<header><span class="tag">Field notes &nbsp; / &nbsp; Goal-conditioned RL</span><div class="row"><button id="try" aria-pressed="false">Predict a route</button><button id="reset">Reset</button></div></header>
+<h1>Same river. <em>Three right answers.</em></h1>
+<p>Get across in one risky jump, walk closer first, or take the bridge. A failed jump ends the trip. Once across, you stay.</p>
+<div class="grid">
+<div><svg class="map" viewBox="0 0 560 315" role="img" aria-labelledby="mapTitle mapDesc">
+<title id="mapTitle">Three routes across the river</title>
+<desc id="mapDesc">Jump immediately with 36 percent success, walk then jump with 50 percent success, or walk twice and cross a safe bridge in three steps.</desc>
+<defs><pattern id="waves" width="58" height="36" patternUnits="userSpaceOnUse"><path d="M2 18q8 -6 16 0t16 0t16 0" stroke="#9ccbc0" opacity=".25" fill="none"/></pattern></defs>
+<path d="M0 0H185Q273 32 213 122T168 315H0" fill="#20544b"/>
+<path d="M185 0Q273 32 213 122T168 315H423Q383 227 420 157T399 0" fill="#125462"/>
+<path d="M185 0Q273 32 213 122T168 315H423Q383 227 420 157T399 0" fill="url(#waves)"/>
+<g fill="none" stroke="#74b09d" opacity=".42"><path d="M185 0Q273 32 213 122T168 315M399 0Q457 87 420 157T423 315"/><path d="M155 0Q249 32 190 122T140 315M423 0Q482 87 443 157T449 315"/><path d="M123 0Q225 32 163 122T117 315M448 0Q507 87 469 157T475 315"/></g>
+<path d="M203 69H360" stroke="#b28961" stroke-width="29" stroke-dasharray="10 3"/><path d="M203 53H360M203 85H360" stroke="#d7b68a" stroke-width="3"/>
+<g class="route"><path id="a" d="M57 258L150 161"/><path id="b" d="M150 161L200 69"/><path id="c" d="M200 69C372 69 404 51 491 166"/><path id="d" d="M150 161Q270 121 491 166"/><path id="e" d="M57 258Q302 316 491 166"/></g>
+<g class="pt"><circle cx="57" cy="258" r="8"/><circle cx="150" cy="161" r="8"/><circle cx="200" cy="69" r="8"/><circle cx="491" cy="166" r="9"/></g>
+<path d="M491 158V114l33 10-33 11" fill="#ffda79" stroke="#ffda79" stroke-width="2"/>
+<text x="24" y="292">Start</text><text x="466" y="200">Goal</text>
+<text x="241" y="36">Bridge · 100%</text><text x="34" y="146">Walk</text><text x="34" y="166">first</text>
+<g fill="#103c40"><rect x="236" y="126" width="137" height="32" rx="6"/><rect x="185" y="237" width="139" height="32" rx="6"/></g>
+<text x="248" y="148">Jump · 50%</text><text x="197" y="259">Jump · 36%</text>
+<text class="tiny" x="24" y="31">1 edge = 1 step</text></svg>
+<div class="controls">
+<div class="discount"><label for="gamma">Discount γ &nbsp;<output id="g"></output></label><input type="range" id="gamma" min="0" max="99" value="65"></div>
+<div class="clock" role="group" aria-label="Deadline in steps"><span>Step K</span><button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button></div>
+</div></div>
+<section aria-label="Compare scores">
+<div id="quiz" hidden>
+<small>One decision · At step 2</small>
+<h2>You have already walked one edge.</h2><p>The goal must be occupied at step 2. With one move left, which action gives a better chance?</p>
+<div class="answers"><button id="keep">Walk to the bridge</button><button id="leap">Jump now</button></div>
+<p id="feedback" role="status"></p><button id="show">See all three scores</button></div>
+<div id="normal"><div class="row"><strong>Pick a scoring rule</strong><span class="note">Row winners underlined</span></div>
+<table><thead><tr><th>Rule</th><th>Jump</th><th>Walk+jump</th><th>Bridge</th></tr></thead>
+<tbody id="scores"></tbody></table>
+<div aria-live="polite" id="lesson"><p id="why"></p><p id="math"></p></div>
+<p class="note" id="hint"></p></div>
+</section></div>
+<footer><span><button id="tie1">Tie at γ = 0.60</button> <button id="tie2">Tie at γ = 0.72</button></span>
+<a href="https://arxiv.org/pdf/2605.06145v2#page=22" target="_blank" rel="noopener">Derived from Proposition 4.1 ↗</a></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id),gamma=$('gamma'),names=['Occupancy','At K','First by K'],paths=['Jump','Walk+jump','Bridge'];
+let K=2,focus=0;
+names.forEach((name,i)=>{
+ const row=$('scores').insertRow();const head=document.createElement('th');head.scope='row';
+ const b=document.createElement('button'); b.textContent=name; b.onclick=()=>{focus=i;draw()};head.append(b);row.append(head);
+ paths.forEach(()=>row.insertCell());
+});
+function quiz(enabled){
+ $('quiz').hidden=!enabled;$('normal').hidden=enabled;
+ $('try').setAttribute('aria-pressed',enabled);
+ $('feedback').textContent='';
+ if(enabled){K=2;focus=1;gamma.value=65;}
+ gamma.disabled=enabled;
+ document.querySelectorAll('[data-k]').forEach(b=>b.disabled=enabled);
+ draw();
+ if(enabled){
+   for(const part of 'abcde')$(part).classList.toggle('on',part==='a');
+   $('mapDesc').textContent='You have walked to the second point. A jump now succeeds half the time. The bridge needs two more moves.';
+   $('keep').focus();
+ }else $('mapDesc').textContent='Jump immediately with 36 percent success, walk then jump with 50 percent success, or take the safe three-step bridge.';
+}
+$('try').onclick=()=>quiz($('quiz').hidden);
+$('keep').onclick=()=>{$('feedback').textContent='The bridge is safe, but walking leaves you one move short. You score 0. A jump now reaches the goal with probability 0.50.';draw()};
+$('leap').onclick=()=>{$('feedback').textContent='Correct. Jumping now gives 0.50. Walking would give 0 because you only reach the bridge entrance by step 2.';draw()};
+$('show').onclick=()=>{quiz(false);document.querySelector('tr.sel button').focus()};
+for(const [id,val,i] of [['tie1',60,0],['tie2',72,2]])$(id).onclick=()=>{quiz(false);K=2;gamma.value=val;focus=i;draw()};
+function draw(){
+ const g=Number(gamma.value),gd=(g/100).toFixed(2),s=[[3600,50*g,g*g],[3600,K>=2?5000:0,K>=3?10000:0],[3600,K>=2?50*g:0,K>=3?g*g:0]];
+ $('g').textContent=gd;gamma.setAttribute('aria-valuetext',gd);
+ document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.k)===K));
+ const best=s.map(row=>row.map((v,i)=>v===Math.max(...row)?i:-1).filter(i=>i>=0));
+ [...$('scores').rows].forEach((row,i)=>{
+ row.className=i===focus?'sel':'';row.querySelector('button').setAttribute('aria-pressed',i===focus);
+ s[i].forEach((v,j)=>{const td=row.cells[j+1],win=best[i].includes(j);td.className=win?'win':'';td.textContent=(v/10000).toFixed(4);td.setAttribute('aria-label',td.textContent+(win?', best':''))});
+ });
+ const active=best[focus].map(i=>['e','ad','abc'][i]).join('');
+ for(const part of 'abcde')$(part).classList.toggle('on',active.includes(part));
+ const desc=['Score each step across the river. The weight starts at 1 − γ and shrinks by a factor of γ. K has no effect.', 'Check only at step '+K+'. Earlier arrivals still count because the goal holds you.', 'Pay once for crossing by step '+K+'. Each extra step multiplies the payoff by γ.'][focus];
+ $('why').textContent=desc;
+ $('math').textContent=best[focus].map(i=>paths[i]+' = '+(focus===1?['0.36','0.50','1'][i]:['0.36','0.50 × '+gd,gd+'²'][i])+' = '+(s[focus][i]/10000).toFixed(4)).join(' · ');
+ $('hint').textContent=best[focus].length>1?'Both highlighted routes are optimal. A tie permits either choice.':
+ (K===2&&g>60&&g<72?'Three different policies. Two begin with a walk. The second decision separates them.':
+ K===3?'All routes fit. First arrival and occupancy now rank them alike.':
+ K===1?'Only jumping now can pay at step 1. Occupancy still looks ahead.':'The deadline rules out the bridge for two scores. Change γ to alter the value of waiting.');
+}
+gamma.oninput=draw;document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{K=Number(b.dataset.k);draw()});
+$('reset').onclick=()=>{quiz(false);K=2;focus=0;gamma.value=65;draw()};draw();
+</script></html>

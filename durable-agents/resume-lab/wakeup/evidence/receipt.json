@@ -1,0 +1,229 @@
+{
+  "schema": 1,
+  "began": "2026-12-12T06:33:39.685Z",
+  "node": "v26.13.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "versions": {
+    "@mastra/core": "1.89.0",
+    "@mastra/libsql": "1.34.0",
+    "@langchain/langgraph": "1.8.0",
+    "@langchain/langgraph-checkpoint-sqlite": "1.1.1",
+    "@langchain/core": "1.5.4",
+    "@langchain/langgraph-checkpoint": "1.2.3",
+    "zod": "4.6.7"
+  },
+  "inputs": {
+    "plan.lock": "ad0c1754673e37f5c3c63fe0693daa045b1e08a95ef6068fc04242cc074ae097",
+    "PLAN.md": "8e55a999ade329bd4b11dcdbf52f7a91b59ae09f49f65ed7339fae5d8976730e",
+    "../package-lock.json": "7dd3df769abbb01a75d44975cd1340f10110b22370d06b78148460b4b04955df",
+    "../package.json": "de30657cf7abc94da1e8c91aa1363a3a49a693c01799f1a94c1098313a534c35",
+    "matrix.ts": "40e2f6dc7f384a66e9952ceb67a1e3d2329c42fe7ed2a0fe8a33988030d0e64c",
+    "ledger.ts": "644a72be837f39d0942c74ed8935336f2b9d0b008b92c9ed722ad46368afbcce",
+    "worker.ts": "e635b0bffb68b42e2cc0b778719c4309e1b95f859724883f06ae0b60b76fa7fe",
+    "study.ts": "568296e5809f4c23df13917e7be480ea598bdebc97254fc9cc1253e444d75a24",
+    "tsconfig.json": "7d507977ac43901ac496c09453ba518bedb6f683d837d410a158c25781357cf6",
+    "../tsconfig.json": "031dba1056f4d8d93c104c98924f727880403e0cad4fd7108117db4ddb0b3bcb"
+  },
+  "observations": {
+    "mastra": {
+      "stages": [
+        {
+          "phase": "admit",
+          "exit": 0,
+          "seconds": 2.315,
+          "summary": {
+            "phase": "admit",
+            "engine": "mastra",
+            "checked": 192,
+            "peakKiB": 299200
+          },
+          "stores": {
+            "application.db": {
+              "bytes": 143360,
+              "sha256": "6b2f64ed722b0b846c4eaf5f3bc74afa02a3986806edbec78c0317842381248e"
+            },
+            "workflow.db": {
+              "bytes": 802816,
+              "sha256": "6e12f6bbf3299cac09b0e722052c819c9e73b1ec0c61e579784671e9dafd6c5e"
+            }
+          }
+        },
+        {
+          "phase": "interrupt",
+          "exit": 87,
+          "seconds": 0.236,
+          "summary": null,
+          "stores": {
+            "application.db": {
+              "bytes": 143360,
+              "sha256": "6b2f64ed722b0b846c4eaf5f3bc74afa02a3986806edbec78c0317842381248e"
+            },
+            "application.db-wal": {
+              "bytes": 980592,
+              "sha256": "856e0a462621761ee9c6441851331b121b9c21d66181d3d36e06934456fad2fe"
+            },
+            "workflow.db": {
+              "bytes": 802816,
+              "sha256": "6e12f6bbf3299cac09b0e722052c819c9e73b1ec0c61e579784671e9dafd6c5e"
+            }
+          }
+        },
+        {
+          "phase": "drain",
+          "exit": 0,
+          "seconds": 2.254,
+          "summary": {
+            "phase": "drain",
+            "engine": "mastra",
+            "checked": 192,
+            "peakKiB": 320368
+          },
+          "stores": {
+            "application.db": {
+              "bytes": 270336,
+              "sha256": "4cd5d2947810bbf378ffff8091548833243269ecb92becedd8222f9470a313d6"
+            },
+            "workflow.db": {
+              "bytes": 864256,
+              "sha256": "625fa57788720e40028d58522abc48f2d16e558523a29c432d9f6884fbd45d0a"
+            }
+          }
+        },
+        {
+          "phase": "rescue",
+          "exit": 0,
+          "seconds": 1.987,
+          "summary": {
+            "phase": "rescue",
+            "engine": "mastra",
+            "checked": 192,
+            "peakKiB": 306032
+          },
+          "stores": {
+            "application.db": {
+              "bytes": 344064,
+              "sha256": "0a0c39cff04ebbec57e067bb13e0682912a86cd6b319b9510d1c33e69cc47a48"
+            },
+            "workflow.db": {
+              "bytes": 872448,
+              "sha256": "b071126b92fb95bd8161d15fbd64f427c815c7e016023eef673d5c11f7531d62"
+            }
+          }
+        }
+      ],
+      "streams": {
+        "drain": {
+          "bytes": 215807,
+          "sha256": "6a912469a7c05439f060093b89318adfd6fe5e24ce9b3149b31cba05739bfe42",
+          "gzip_sha256": "cf96b9f0490b18d75100b2fd6c2ed3b1a529442fffb059f4d99ebf27cc692c78"
+        },
+        "rescue": {
+          "bytes": 266589,
+          "sha256": "a41e6b3d137534f6d49871a730c7558473c24ddc65d9d2a971483796f0959420",
+          "gzip_sha256": "51799774170b0b0e62480cfc1f581175efe0be4e925f2afdfb4dfa0395099370"
+        }
+      }
+    },
+    "langgraph": {
+      "stages": [
+        {
+          "phase": "admit",
+          "exit": 0,
+          "seconds": 1.812,
+          "summary": {
+            "phase": "admit",
+            "engine": "langgraph",
+            "checked": 192,
+            "peakKiB": 218672
+          },
+          "stores": {
+            "application.db": {
+              "bytes": 143360,
+              "sha256": "6b2f64ed722b0b846c4eaf5f3bc74afa02a3986806edbec78c0317842381248e"
+            },
+            "workflow.db": {
+              "bytes": 663552,
+              "sha256": "985764146172345e70ddacb448e875bd578edf400f012f544c8ed831b10b2833"
+            }
+          }
+        },
+        {
+          "phase": "interrupt",
+          "exit": 87,
+          "seconds": 0.246,
+          "summary": null,
+          "stores": {
+            "application.db": {
+              "bytes": 143360,
+              "sha256": "6b2f64ed722b0b846c4eaf5f3bc74afa02a3986806edbec78c0317842381248e"
+            },
+            "application.db-wal": {
+              "bytes": 980592,
+              "sha256": "1d69a24ecf239241dcf6bcb0d1023833fa0e6c7ef501f8d04fe6a4173b22f39c"
+            },
+            "workflow.db": {
+              "bytes": 663552,
+              "sha256": "985764146172345e70ddacb448e875bd578edf400f012f544c8ed831b10b2833"
+            }
+          }
+        },
+        {
+          "phase": "drain",
+          "exit": 0,
+          "seconds": 1.432,
+          "summary": {
+            "phase": "drain",
+            "engine": "langgraph",
+            "checked": 192,
+            "peakKiB": 221888
+          },
+          "stores": {
+            "application.db": {
+              "bytes": 270336,
+              "sha256": "4cd5d2947810bbf378ffff8091548833243269ecb92becedd8222f9470a313d6"
+            },
+            "workflow.db": {
+              "bytes": 1073152,
+              "sha256": "f3394e87fe9993d5897f435e095bf1b55922826701c785cdc40326aad776fc2f"
+            }
+          }
+        },
+        {
+          "phase": "rescue",
+          "exit": 0,
+          "seconds": 1.174,
+          "summary": {
+            "phase": "rescue",
+            "engine": "langgraph",
+            "checked": 192,
+            "peakKiB": 215312
+          },
+          "stores": {
+            "application.db": {
+              "bytes": 344064,
+              "sha256": "0a0c39cff04ebbec57e067bb13e0682912a86cd6b319b9510d1c33e69cc47a48"
+            },
+            "workflow.db": {
+              "bytes": 1302528,
+              "sha256": "d2c1687b5442cb32da442f7fb06633c1ccca130c6b490f17f39df2df067113e1"
+            }
+          }
+        }
+      ],
+      "streams": {
+        "drain": {
+          "bytes": 215807,
+          "sha256": "6a912469a7c05439f060093b89318adfd6fe5e24ce9b3149b31cba05739bfe42",
+          "gzip_sha256": "cf96b9f0490b18d75100b2fd6c2ed3b1a529442fffb059f4d99ebf27cc692c78"
+        },
+        "rescue": {
+          "bytes": 266589,
+          "sha256": "a41e6b3d137534f6d49871a730c7558473c24ddc65d9d2a971483796f0959420",
+          "gzip_sha256": "51799774170b0b0e62480cfc1f581175efe0be4e925f2afdfb4dfa0395099370"
+        }
+      }
+    }
+  },
+  "ended": "2026-12-12T06:33:51.187Z"
+}

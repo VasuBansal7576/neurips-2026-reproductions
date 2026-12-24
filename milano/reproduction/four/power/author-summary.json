@@ -1,0 +1,401 @@
+[
+  {
+    "path": "nov_one",
+    "reference": {
+      "E_per_metre_J": 55.260240492498525,
+      "E_per_metre_J_realistic": 39.07747359709427,
+      "E_per_metre_J_realizable": 45.918324914903856,
+      "E_realizable_kJ": 1203.7253663986353,
+      "E_total_kJ": 1448.6188979537335,
+      "E_total_kJ_realistic": 1024.3959532663146,
+      "P_mean_W": 565.8888620468508,
+      "P_mean_W_realistic": 400.17030089703286,
+      "P_mean_W_realizable": 458.57177607714226,
+      "T_realizable_s": 2624.944292681766,
+      "T_total_s": 2559.9,
+      "frac_v_over_realistic_cap": 0.018008515957654597,
+      "realizable_time_factor": 1.0254089193647276
+    },
+    "seed": 21
+  },
+  {
+    "path": "nov_one",
+    "reference": {
+      "E_per_metre_J": 53.650729931887284,
+      "E_per_metre_J_realistic": 39.77562918541673,
+      "E_per_metre_J_realizable": 45.51087920799684,
+      "E_realizable_kJ": 1193.0086909319834,
+      "E_total_kJ": 1406.3843238682061,
+      "E_total_kJ_realistic": 1042.6665476757473,
+      "P_mean_W": 549.3903370710599,
+      "P_mean_W_realistic": 407.3075306362543,
+      "P_mean_W_realizable": 456.3168737882069,
+      "T_realizable_s": 2614.4303650837637,
+      "T_total_s": 2559.9,
+      "frac_v_over_realistic_cap": 0.01793038790577757,
+      "realizable_time_factor": 1.0213017559606874
+    },
+    "seed": 42
+  },
+  {
+    "path": "nov_one",
+    "reference": {
+      "E_per_metre_J": 53.91137946486592,
+      "E_per_metre_J_realistic": 39.13079926293007,
+      "E_per_metre_J_realizable": 45.84402561324081,
+      "E_realizable_kJ": 1201.6404322502551,
+      "E_total_kJ": 1413.0978345989415,
+      "E_total_kJ_realistic": 1025.6767356622463,
+      "P_mean_W": 552.0129046442992,
+      "P_mean_W_realistic": 400.6706260643956,
+      "P_mean_W_realizable": 457.99049465765637,
+      "T_realizable_s": 2623.7235188657573,
+      "T_total_s": 2559.9,
+      "frac_v_over_realistic_cap": 0.014414625571311379,
+      "realizable_time_factor": 1.0249320359645913
+    },
+    "seed": 63
+  },
+  {
+    "path": "nov_four",
+    "reference": {
+      "E_per_metre_J": 54.23456325667495,
+      "E_per_metre_J_realistic": 36.33326734236262,
+      "E_per_metre_J_realizable": 50.73248474553991,
+      "E_realizable_kJ": 1329.6763855252302,
+      "E_total_kJ": 1421.4643418981145,
+      "E_total_kJ_realistic": 952.2791528235146,
+      "P_mean_W": 555.2811992257957,
+      "P_mean_W_realistic": 371.9985752660317,
+      "P_mean_W_realizable": 493.05981190325457,
+      "T_realizable_s": 2696.7851636347355,
+      "T_total_s": 2559.9,
+      "frac_v_over_realistic_cap": 0.016914723231376227,
+      "realizable_time_factor": 1.0534728558282493
+    },
+    "seed": 21
+  },
+  {
+    "path": "nov_four",
+    "reference": {
+      "E_per_metre_J": 54.7689759141302,
+      "E_per_metre_J_realistic": 36.957858294151755,
+      "E_per_metre_J_realizable": 49.735089268228506,
+      "E_realizable_kJ": 1303.5404184941358,
+      "E_total_kJ": 1435.4769406075595,
+      "E_total_kJ_realistic": 968.653374835322,
+      "P_mean_W": 560.7550844203131,
+      "P_mean_W_realistic": 378.3950055999539,
+      "P_mean_W_realizable": 486.14782314111784,
+      "T_realizable_s": 2681.3663590462015,
+      "T_total_s": 2559.9,
+      "frac_v_over_realistic_cap": 0.019414820891441073,
+      "realizable_time_factor": 1.0474496500043757
+    },
+    "seed": 42
+  },
+  {
+    "path": "nov_four",
+    "reference": {
+      "E_per_metre_J": 53.71446839159513,
+      "E_per_metre_J_realistic": 37.495933255669364,
+      "E_per_metre_J_realizable": 48.40196174704713,
+      "E_realizable_kJ": 1268.5682147685936,
+      "E_total_kJ": 1407.80383305284,
+      "E_total_kJ_realistic": 982.7318438002919,
+      "P_mean_W": 549.9448545071448,
+      "P_mean_W_realistic": 383.89462236817525,
+      "P_mean_W_realizable": 476.26520303615433,
+      "T_realizable_s": 2663.5752658005836,
+      "T_total_s": 2559.9,
+      "frac_v_over_realistic_cap": 0.014258369467557326,
+      "realizable_time_factor": 1.0404997327241625
+    },
+    "seed": 63
+  },
+  {
+    "path": "nov_plain",
+    "reference": {
+      "E_per_metre_J": 52.637702776329434,
+      "E_per_metre_J_realistic": 42.50016518412951,
+      "E_per_metre_J_realizable": 45.138686258904286,
+      "E_realizable_kJ": 1183.3110871930983,
+      "E_total_kJ": 1379.897876122138,
+      "E_total_kJ_realistic": 1114.1422322630826,
+      "P_mean_W": 539.043664253345,
+      "P_mean_W_realistic": 435.2288106031808,
+      "P_mean_W_realizable": 457.76267768616515,
+      "T_realizable_s": 2584.988127853354,
+      "T_total_s": 2559.9,
+      "frac_v_over_realistic_cap": 0.018477284268916754,
+      "realizable_time_factor": 1.0098004327721215
+    },
+    "seed": 21
+  },
+  {
+    "path": "nov_plain",
+    "reference": {
+      "E_per_metre_J": 51.430550306555446,
+      "E_per_metre_J_realistic": 41.683288866699726,
+      "E_per_metre_J_realizable": 44.216258764373485,
+      "E_realizable_kJ": 1159.0842662358116,
+      "E_total_kJ": 1348.199583819368,
+      "E_total_kJ_realistic": 1092.6850357878443,
+      "P_mean_W": 526.6610351261252,
+      "P_mean_W_realistic": 426.846765806416,
+      "P_mean_W_realizable": 448.56487612096055,
+      "T_realizable_s": 2583.9835616626647,
+      "T_total_s": 2559.9,
+      "frac_v_over_realistic_cap": 0.016524082971991094,
+      "realizable_time_factor": 1.0094080087748212
+    },
+    "seed": 42
+  },
+  {
+    "path": "nov_plain",
+    "reference": {
+      "E_per_metre_J": 51.344708573068836,
+      "E_per_metre_J_realistic": 41.5374089404257,
+      "E_per_metre_J_realizable": 43.95923194960474,
+      "E_realizable_kJ": 1152.2440969071797,
+      "E_total_kJ": 1345.8296411675587,
+      "E_total_kJ_realistic": 1088.7641146072247,
+      "P_mean_W": 525.7352401138945,
+      "P_mean_W_realistic": 425.3150961393901,
+      "P_mean_W_realizable": 446.1005330276611,
+      "T_realizable_s": 2582.9247257046727,
+      "T_total_s": 2559.9,
+      "frac_v_over_realistic_cap": 0.01261768037813977,
+      "realizable_time_factor": 1.0089943848215448
+    },
+    "seed": 63
+  },
+  {
+    "path": "both_one",
+    "reference": {
+      "E_per_metre_J": 54.749046780911385,
+      "E_per_metre_J_realistic": 39.56012889698281,
+      "E_per_metre_J_realizable": 46.13596472137554,
+      "E_realizable_kJ": 1209.4302396500993,
+      "E_total_kJ": 1435.2176912033576,
+      "E_total_kJ_realistic": 1037.0481350376808,
+      "P_mean_W": 560.6538111658102,
+      "P_mean_W_realistic": 405.1127524659873,
+      "P_mean_W_realizable": 461.1878301623829,
+      "T_realizable_s": 2622.4244452076337,
+      "T_total_s": 2559.9,
+      "frac_v_over_realistic_cap": 0.018008515957654597,
+      "realizable_time_factor": 1.0244245654938215
+    },
+    "seed": 21
+  },
+  {
+    "path": "both_one",
+    "reference": {
+      "E_per_metre_J": 53.51986382627651,
+      "E_per_metre_J_realistic": 40.167770348679085,
+      "E_per_metre_J_realizable": 45.61795036901255,
+      "E_realizable_kJ": 1195.8295562375906,
+      "E_total_kJ": 1402.9704204498194,
+      "E_total_kJ_realistic": 1052.958464870944,
+      "P_mean_W": 548.0567289541855,
+      "P_mean_W_realistic": 411.32796783895617,
+      "P_mean_W_realizable": 457.87040867227944,
+      "T_realizable_s": 2611.720551466136,
+      "T_total_s": 2559.9,
+      "frac_v_over_realistic_cap": 0.01793038790577757,
+      "realizable_time_factor": 1.020243193666212
+    },
+    "seed": 42
+  },
+  {
+    "path": "both_one",
+    "reference": {
+      "E_per_metre_J": 53.85172364995685,
+      "E_per_metre_J_realistic": 39.436260691361106,
+      "E_per_metre_J_realizable": 46.077197747009805,
+      "E_realizable_kJ": 1207.760424421674,
+      "E_total_kJ": 1411.5437524742135,
+      "E_total_kJ_realistic": 1033.6903561652252,
+      "P_mean_W": 551.4058175999896,
+      "P_mean_W_realistic": 403.8010688562933,
+      "P_mean_W_realizable": 460.4435888546066,
+      "T_realizable_s": 2623.0366838771347,
+      "T_total_s": 2559.9,
+      "frac_v_over_realistic_cap": 0.015117778038204617,
+      "realizable_time_factor": 1.024663730566481
+    },
+    "seed": 63
+  },
+  {
+    "path": "both_four",
+    "reference": {
+      "E_per_metre_J": 53.60396853485607,
+      "E_per_metre_J_realistic": 36.7000758934687,
+      "E_per_metre_J_realizable": 50.80595876007087,
+      "E_realizable_kJ": 1331.613769351973,
+      "E_total_kJ": 1404.949032258449,
+      "E_total_kJ_realistic": 961.9014696050422,
+      "P_mean_W": 548.8296543843311,
+      "P_mean_W_realistic": 375.75743958945355,
+      "P_mean_W_realizable": 494.2891127924096,
+      "T_realizable_s": 2693.9977735484154,
+      "T_total_s": 2559.9,
+      "frac_v_over_realistic_cap": 0.016914723231376227,
+      "realizable_time_factor": 1.0523839890419218
+    },
+    "seed": 21
+  },
+  {
+    "path": "both_four",
+    "reference": {
+      "E_per_metre_J": 54.31770651631488,
+      "E_per_metre_J_realistic": 36.9883359244501,
+      "E_per_metre_J_realizable": 49.651762266134426,
+      "E_realizable_kJ": 1301.357621117211,
+      "E_total_kJ": 1423.6506039349,
+      "E_total_kJ_realistic": 969.4530596864179,
+      "P_mean_W": 556.1352411949294,
+      "P_mean_W_realistic": 378.70739469761236,
+      "P_mean_W_realizable": 485.52964381485145,
+      "T_realizable_s": 2680.2845875533435,
+      "T_total_s": 2559.9,
+      "frac_v_over_realistic_cap": 0.018946052580178913,
+      "realizable_time_factor": 1.0470270665078103
+    },
+    "seed": 42
+  },
+  {
+    "path": "both_four",
+    "reference": {
+      "E_per_metre_J": 52.47753973178754,
+      "E_per_metre_J_realistic": 37.22184592752611,
+      "E_per_metre_J_realizable": 48.847901302455085,
+      "E_realizable_kJ": 1280.229173532656,
+      "E_total_kJ": 1375.356474454653,
+      "E_total_kJ_realistic": 975.5279506094482,
+      "P_mean_W": 537.2696099279866,
+      "P_mean_W_realistic": 381.08049166352134,
+      "P_mean_W_realizable": 479.41158052195675,
+      "T_realizable_s": 2670.4177069290095,
+      "T_total_s": 2559.9,
+      "frac_v_over_realistic_cap": 0.013477088948787063,
+      "realizable_time_factor": 1.0431726657013982
+    },
+    "seed": 63
+  },
+  {
+    "path": "both_plain",
+    "reference": {
+      "E_per_metre_J": 52.86741774137571,
+      "E_per_metre_J_realistic": 42.48408635731871,
+      "E_per_metre_J_realizable": 45.30615080148101,
+      "E_realizable_kJ": 1187.698922580641,
+      "E_total_kJ": 1385.9172315517044,
+      "E_total_kJ_realistic": 1113.718616584857,
+      "P_mean_W": 541.3950668196821,
+      "P_mean_W_realistic": 435.06332926475915,
+      "P_mean_W_realizable": 459.1501299888966,
+      "T_realizable_s": 2586.733281790343,
+      "T_total_s": 2559.9,
+      "frac_v_over_realistic_cap": 0.021289894136489705,
+      "realizable_time_factor": 1.010482160158734
+    },
+    "seed": 21
+  },
+  {
+    "path": "both_plain",
+    "reference": {
+      "E_per_metre_J": 50.75406625387135,
+      "E_per_metre_J_realistic": 41.58027900023585,
+      "E_per_metre_J_realizable": 43.97972240909866,
+      "E_realizable_kJ": 1152.8901525370964,
+      "E_total_kJ": 1330.4736815073234,
+      "E_total_kJ_realistic": 1089.9908315292018,
+      "P_mean_W": 519.7365840491126,
+      "P_mean_W_realistic": 425.7943011559834,
+      "P_mean_W_realizable": 446.3870568808206,
+      "T_realizable_s": 2582.714114950028,
+      "T_total_s": 2559.9,
+      "frac_v_over_realistic_cap": 0.015195906090081644,
+      "realizable_time_factor": 1.0089121117817212
+    },
+    "seed": 42
+  },
+  {
+    "path": "both_plain",
+    "reference": {
+      "E_per_metre_J": 51.32770331315058,
+      "E_per_metre_J_realistic": 41.86504250071585,
+      "E_per_metre_J_realizable": 44.25230276292426,
+      "E_realizable_kJ": 1159.933918576693,
+      "E_total_kJ": 1345.393128003411,
+      "E_total_kJ_realistic": 1097.3594540241768,
+      "P_mean_W": 525.5647204982268,
+      "P_mean_W_realistic": 428.6727817587315,
+      "P_mean_W_realizable": 449.1348200718468,
+      "T_realizable_s": 2582.5962867700655,
+      "T_total_s": 2559.9,
+      "frac_v_over_realistic_cap": 0.014336497519434353,
+      "realizable_time_factor": 1.0088660833509377
+    },
+    "seed": 63
+  },
+  {
+    "path": "learned_one",
+    "reference": {
+      "E_per_metre_J": 96.10990719608222,
+      "E_per_metre_J_realistic": 59.98401606922164,
+      "E_per_metre_J_realizable": 72.49403887408992,
+      "E_realizable_kJ": 4230.758714618488,
+      "E_total_kJ": 5608.982941855764,
+      "E_total_kJ_realistic": 3500.672643766543,
+      "P_mean_W": 2208.3479435630393,
+      "P_mean_W_realistic": 1378.2718389568656,
+      "P_mean_W_realizable": 1508.448699665447,
+      "T_realizable_s": 2804.7083838892313,
+      "T_total_s": 2539.9,
+      "frac_v_over_realistic_cap": 0.1859522028426316,
+      "realizable_time_factor": 1.1042593739474906
+    },
+    "seed": 21
+  },
+  {
+    "path": "learned_one",
+    "reference": {
+      "E_per_metre_J": 96.95567346264102,
+      "E_per_metre_J_realistic": 59.84376351266315,
+      "E_per_metre_J_realizable": 72.28202714837848,
+      "E_realizable_kJ": 4209.765028822547,
+      "E_total_kJ": 5646.778592015744,
+      "E_total_kJ_realistic": 3485.3502698753196,
+      "P_mean_W": 2223.2287066481927,
+      "P_mean_W_realistic": 1372.2391707844088,
+      "P_mean_W_realizable": 1502.065188049248,
+      "T_realizable_s": 2802.6513511639428,
+      "T_total_s": 2539.9,
+      "frac_v_over_realistic_cap": 0.1833143037127446,
+      "realizable_time_factor": 1.1034494866585074
+    },
+    "seed": 42
+  },
+  {
+    "path": "learned_one",
+    "reference": {
+      "E_per_metre_J": 97.51751352754064,
+      "E_per_metre_J_realistic": 60.459559245853455,
+      "E_per_metre_J_realizable": 72.65160544171724,
+      "E_realizable_kJ": 4229.943172410083,
+      "E_total_kJ": 5677.693397527742,
+      "E_total_kJ_realistic": 3520.09426748431,
+      "P_mean_W": 2235.4003691199423,
+      "P_mean_W_realistic": 1385.9184485547896,
+      "P_mean_W_realizable": 1512.1152743339237,
+      "T_realizable_s": 2797.3681928934575,
+      "T_total_s": 2539.9,
+      "frac_v_over_realistic_cap": 0.18780266939643292,
+      "realizable_time_factor": 1.101369421195109
+    },
+    "seed": 63
+  }
+]

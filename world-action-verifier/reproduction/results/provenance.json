@@ -1,0 +1,65 @@
+{
+  "3452f18f9bd75d424f64c183135da573ac05f48c": {
+    "checkpoints/pretrained_video_model.pth": {
+      "git_blob": "b92ef07deade737d93e33063d7efc35ee529a242",
+      "sha256": "4e80cccc7781156d0a93a8efa50f3f179db25a66547708c09d366bf21e13e62e"
+    },
+    "data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_data_pool.npz": {
+      "git_blob": "86d1d4ec88161faaadc4bc59077c39fcfb815d6a",
+      "sha256": "f7397939b745cbbecfe482d530e70d1f124af6deea7959ec5d4149da8bb26cf8",
+      "rows": 28035
+    },
+    "data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz": {
+      "git_blob": "1d7755571fefbca6086c4fe07334300f638018cd",
+      "sha256": "9e65e659184c902ee493010a82181d78089eb90926586188bb2a0775d2f43ef4",
+      "rows": 10368
+    },
+    "data/MiniGrid-Empty-Interact-6x6-o3-v0_video_pretraing.npz": {
+      "git_blob": "ba2708c437038588140e02dfcf8462c98b9f7bad",
+      "sha256": "a164930da5d1314261d11c8421d045263575d0bc640cde334809e87e3d76373b",
+      "rows": 25000
+    }
+  },
+  "94c218eeac5e32f23f8dc22ee89e02ef33ef8e77": {
+    "checkpoints/pretrained_video_model.pth": {
+      "git_blob": "b92ef07deade737d93e33063d7efc35ee529a242",
+      "sha256": "4e80cccc7781156d0a93a8efa50f3f179db25a66547708c09d366bf21e13e62e"
+    },
+    "data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_data_pool.npz": {
+      "git_blob": "86d1d4ec88161faaadc4bc59077c39fcfb815d6a",
+      "sha256": "f7397939b745cbbecfe482d530e70d1f124af6deea7959ec5d4149da8bb26cf8",
+      "rows": 28035
+    },
+    "data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz": {
+      "git_blob": "1d7755571fefbca6086c4fe07334300f638018cd",
+      "sha256": "9e65e659184c902ee493010a82181d78089eb90926586188bb2a0775d2f43ef4",
+      "rows": 10368
+    },
+    "data/MiniGrid-Empty-Interact-6x6-o3-v0_video_pretraing.npz": {
+      "git_blob": "ba2708c437038588140e02dfcf8462c98b9f7bad",
+      "sha256": "a164930da5d1314261d11c8421d045263575d0bc640cde334809e87e3d76373b",
+      "rows": 25000
+    }
+  },
+  "3c8c16ba14a4afbbdfb44fb8f9908b12973e9fa3": {
+    "checkpoints/pretrained_video_model.pth": {
+      "git_blob": "b92ef07deade737d93e33063d7efc35ee529a242",
+      "sha256": "4e80cccc7781156d0a93a8efa50f3f179db25a66547708c09d366bf21e13e62e"
+    },
+    "data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_data_pool.npz": {
+      "git_blob": "86d1d4ec88161faaadc4bc59077c39fcfb815d6a",
+      "sha256": "f7397939b745cbbecfe482d530e70d1f124af6deea7959ec5d4149da8bb26cf8",
+      "rows": 28035
+    },
+    "data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz": {
+      "git_blob": "115595f0988d5f13bd558673112c5f1c382f4022",
+      "sha256": "cad059ed233d1292dbbeba7a52dcd4fdeaea848e352a36ac872aa8c8b9947ff5",
+      "rows": 434
+    },
+    "data/MiniGrid-Empty-Interact-6x6-o3-v0_video_pretraing.npz": {
+      "git_blob": "107433cce6f3f388b6cce48d507434b7d7348b89",
+      "sha256": "aacda700d86f6dabc4cbc57636c71bc1783713c6d52b9bfc171734b6224da072",
+      "rows": 28000
+    }
+  }
+}

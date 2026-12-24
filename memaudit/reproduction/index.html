@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MemAudit • Figure 2 reproduced</title><link rel="stylesheet" href="style.css">
+<main><header><span>MemAudit / arXiv 2605.02199v1</span><span class="tag">Verified · fixed package</span></header>
+<h1>What fits in memory?</h1><p class="lead">Remove stop markers and combined updates. Even the best possible writer now gets just 52.3% of the original value at budget two. The gap narrows as storage grows.</p>
+<div class="grid"><section class="panel"><span class="eyebrow">Figure 2 regenerated · 500 synthetic seeds</span><img src="results/figure2.svg" alt="The best restricted store rises from 0.523 to 0.815 of exact optimum. Density starts at 0.264. GVT stays above 0.95. Interactive table below."></section>
+<section class="panel dark"><span class="eyebrow">Independent browser check</span><h2>Try every feasible store.</h2>
+<p>For each seed, pick at most one record per message. Maximize weighted evidence with and without the two validity formats. Divide the second optimum by the first.</p>
+<button id="run">Recompute 4,000 optima →</button>
+<div id="status" role="status">All 500 input packages are local.</div>
+</section></div>
+<section class="panel"><div class="row"><h2>Read the curves</h2><div class="tabs" role="group" aria-label="Storage budget"><button data-b="2">2</button><button data-b="4">4</button><button data-b="8">8</button><button data-b="16">16</button></div></div>
+<p id="caption"></p><div class="wrap"><table><thead><tr><th>Writer</th><th>Figure ≈</th><th>Rerun</th><th>95% bootstrap</th><th>Invalid / 2</th><th>Current / 2</th></tr></thead><tbody id="scores"></tbody></table></div></section>
+<div class="grid"><section class="panel"><span class="eyebrow">Extension · all legal orders</span><div id="schedule" aria-live="polite"></div>
+<p>Green counts schedules where density keeps both stop markers. Tan counts schedules where it keeps neither. It never saves a replacement, even with room left. Every old value still comes before its own correction.</p>
+<a href="results/order_outcomes.csv" download>Order results by seed and store mask</a> · <a href="results/schedules.json" download>Schedule key</a></section>
+<section class="panel"><span class="eyebrow">Full offline audit</span><h3>CPython 3.12.12</h3><p><code>python3.12 -B reproduce.py</code></p><p>The Python run regenerates the inputs, checks every writer against the release and reconstructs the intervals. The button above checks the exact optima separately.</p><a href="results.json" download>Results JSON</a> · <a href="results/outcomes.jsonl" download>Raw witnesses</a> · <a href="results/packages.jsonl" download>Packages</a></section></div>
+<footer><a href="https://arxiv.org/abs/2605.02199v1" target="_blank" rel="noopener">Original paper ↗</a><span>Fixed synthetic evidence · no language model</span></footer></main>
+<script src="results/view.js"></script><script src="results/inputs.js"></script><script src="check.js"></script>
+<script>
+const el=x=>document.getElementById(x)
+const names={opt:'Exact OPT',oracle_gvt:'MemAudit-GVT',density_only:'Density-only',recency_raw:'Recency raw',summary_only:'Summary-only',fact_only:'Fact-only',no_tombstone_opt:'No-tombstone OPT'}
+function show(b){
+ document.querySelectorAll('[data-b]').forEach(x=>x.setAttribute('aria-pressed',String(+x.dataset.b===b)))
+ el('caption').textContent='Budget '+b+' · Mean ratios to full OPT. Figure values come from PDF line coordinates. Evidence counts allow partial credit.'
+ el('scores').innerHTML=results.comparisons.filter(x=>x.budget===b&&names[x.method]).map(x=>'<tr><td>'+names[x.method]+'</td>'+[x.figure.toFixed(4),x.ratio.toFixed(6),x.ci.map(n=>n.toFixed(4)).join(' – '),x.invalid.toFixed(3),x.current.toFixed(3)].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')
+ const o=results.orders.find(x=>x.budget===b&&x.orders===1260)
+ el('schedule').innerHTML='<div class="big">'+o.hist[2]+' / 1,260</div>preserve both invalidations at budget '+b+'<div class="stripe"><b style="width:'+o.hist[2]/12.6+'%"></b></div>'
+}
+document.querySelectorAll('[data-b]').forEach(x=>x.onclick=()=>show(+x.dataset.b))
+show(8)
+el('run').onclick=async()=>{
+ const msg=el('status')
+ el('run').disabled=true
+ msg.dataset.ok='pending'
+ const sums=[0,0,0,0]
+ for(let i=0;i<packages.length;i++){
+  if(i%20===0){msg.textContent='Solving seed '+i+' of 500…';await new Promise(requestAnimationFrame)}
+  certify(packages[i]).forEach((x,j)=>sums[j]+=x[2])
+ }
+ const avg=sums.map(x=>x/packages.length)
+ const ok=packages.length===500 && avg.every((x,i)=>Math.abs(x-results.comparisons.find(a=>a.budget===2**(i+1)&&a.method==='no_tombstone_opt').ratio)<1e-10)
+ msg.dataset.ok=ok?'yes':'no'
+ msg.textContent=(ok?'4 means match':'Mismatch')+' · B = 2, 4, 8, 16 → '+avg.map(x=>x.toFixed(6)).join(' · ')
+ el('run').disabled=false
+}
+</script></html>

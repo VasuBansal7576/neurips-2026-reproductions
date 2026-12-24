@@ -1,0 +1,64 @@
+{
+  "equation6": {
+    "above": [
+      "Time-warp / one",
+      "Time-warp / four",
+      "OT / one",
+      "OT / four",
+      "SAC / one",
+      "SAC / four",
+      "OT-CFM / one",
+      "OT-CFM / four",
+      "OT-CFM +NFZ / one",
+      "OT-CFM +NFZ / four",
+      "OT-CFM +E / one",
+      "OT-CFM +E / four",
+      "OT-CFM +A / one",
+      "OT-CFM +A / four",
+      "OT-CFM +NFZ+E / one",
+      "OT-CFM +NFZ+E / four",
+      "OT-CFM +NEA / one",
+      "OT-CFM +NEA / four"
+    ],
+    "above_after_1pct_reduction": [
+      "Time-warp / one",
+      "Time-warp / four",
+      "OT / one",
+      "OT / four",
+      "SAC / one",
+      "SAC / four",
+      "OT-CFM / one",
+      "OT-CFM / four",
+      "OT-CFM +NFZ / one",
+      "OT-CFM +NFZ / four",
+      "OT-CFM +E / one",
+      "OT-CFM +E / four",
+      "OT-CFM +A / one",
+      "OT-CFM +A / four",
+      "OT-CFM +NFZ+E / one",
+      "OT-CFM +NFZ+E / four",
+      "OT-CFM +NEA / one",
+      "OT-CFM +NEA / four"
+    ],
+    "rational": "3464117/8000",
+    "total": 24,
+    "upper_whole_watts": 434
+  },
+  "release": {
+    "above": [
+      "OT / one",
+      "OT / four",
+      "SAC / one",
+      "SAC / four"
+    ],
+    "above_after_1pct_reduction": [
+      "OT / one",
+      "OT / four",
+      "SAC / one",
+      "SAC / four"
+    ],
+    "rational": "275703533298002279/100000000000000",
+    "total": 24,
+    "upper_whole_watts": 2758
+  }
+}

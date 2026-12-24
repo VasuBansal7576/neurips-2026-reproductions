@@ -1,0 +1,4 @@
+PASS engineering fixtures, discarded support, orientation, internal edges and disc equality
+PASS lossless CSV round trip and point flags for all 9 displayed traces, including negative zeros
+PASS 6 independent counts of within-excursion segments with two endpoints outside
+PASS 30 cross-language checks covering six primary paths, two secondary rescorings and all planner/scorer combinations

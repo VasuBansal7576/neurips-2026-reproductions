@@ -1,0 +1,27 @@
+heldout 48 lineages, 16896 decision rows, 79488 post-operation states independently verified
+tick 3, difference of means [paired 95% percentile interval]
+inversion delivered_stale 1.229 [1.062, 1.396] issued_stale 1.229 [1.062, 1.396] issued_valid -1.271 [-1.417, -1.146]
+version_check delivered_stale -1.229 [-1.396, -1.062] issued_stale -1.229 [-1.396, -1.062] issued_valid 1.271 [1.125, 1.417]
+legal_order delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid 0.000 [-0.125, 0.125]
+tag_control delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid 0.000 [0.000, 0.000]
+full_inversion delivered_stale 2.000 [2.000, 2.000] issued_stale 2.000 [2.000, 2.000] issued_valid -2.000 [-2.000, -2.000]
+fuzzy_near delivered_stale 0.562 [0.417, 0.688] issued_stale 0.562 [0.417, 0.688] issued_valid -0.562 [-0.688, -0.417]
+exact_near delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid 0.000 [0.000, 0.000]
+inverted_near delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid 0.000 [0.000, 0.000]
+exact_repair delivered_stale -0.562 [-0.688, -0.417] issued_stale -0.562 [-0.688, -0.417] issued_valid 0.562 [0.417, 0.688]
+confirm_late delivered_stale 0.000 [0.000, 0.000] issued_stale -0.542 [-0.688, -0.396] issued_valid 0.000 [0.000, 0.000]
+confirm_steady delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid -0.542 [-0.688, -0.396]
+priority_late delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid 0.479 [0.333, 0.625]
+priority_steady delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid 0.479 [0.333, 0.625]
+gate_recent delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid 0.000 [0.000, 0.000]
+delay delivered_stale 0.000 [0.000, 0.000] issued_stale 0.542 [0.396, 0.688] issued_valid 0.000 [0.000, 0.000]
+history delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid 0.000 [0.000, 0.000]
+shrink delivered_stale 0.000 [0.000, 0.000] issued_stale -0.458 [-0.604, -0.312] issued_valid -0.729 [-0.854, -0.583]
+bitmap delivered_stale 0.000 [0.000, 0.000] issued_stale 0.312 [0.188, 0.438] issued_valid 0.521 [0.375, 0.667]
+twin delivered_stale 0.000 [0.000, 0.000] issued_stale 0.542 [0.396, 0.688] issued_valid -0.542 [-0.688, -0.396]
+wide_twin delivered_stale 0.000 [0.000, 0.000] issued_stale 1.000 [1.000, 1.000] issued_valid -1.000 [-1.000, -1.000]
+wide_confirm delivered_stale 0.000 [0.000, 0.000] issued_stale -1.000 [-1.000, -1.000] issued_valid 0.000 [0.000, 0.000]
+wide_confirm_steady delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid -1.000 [-1.000, -1.000]
+8ab0a064a6613bd8c5cd738f768f6db384572ac57334434d980caa2dec55aecd heldout.jsonl.gz
+cf93105e3d37d6f1908f7bdd639a69a5f45dccf82bd9640cd37558116fe3534e heldout_means.csv
+dbc8310276d6535ea2518845074c3f4065aa997a14c6cc36cfdabbcbcfb160b7 contrasts.json

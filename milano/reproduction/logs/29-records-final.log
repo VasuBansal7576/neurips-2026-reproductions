@@ -1,0 +1,10 @@
+Isolated Python -I -S 3.12.12 NumPy 2.2.6 script reproduction/tests/check_records.py args []
+PASS A 32 pilot updates, worker summary, step digest and failed export retained
+PASS B 32 pilot updates, worker summary, step digest and failed export retained
+PASS all 62 daily receipts and aggregate digest
+PASS 36 assignment receipts and 216 numerical milestones including coalesced lines
+PASS fit 21 61 logged training milestones and worker report
+PASS fit 42 61 logged training milestones and worker report
+PASS fit 63 61 logged training milestones and worker report
+PASS compute receipts, sanitized log digests, full-run code and returned files
+Imported third-party code restricted to NumPy

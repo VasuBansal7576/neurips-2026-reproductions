@@ -1,0 +1,200 @@
+{
+  "metrics": {
+    "ET": "5523/40960",
+    "OW": "124940760087/262144000000",
+    "occupancy": "35939916233/115415900160",
+    "hit": "76521/81920",
+    "repeat": "0",
+    "tokens": "51579/20480"
+  },
+  "regret": "22719/32768",
+  "decisions": [
+    {
+      "t": 2,
+      "state": {
+        "budget": 2,
+        "ready": true,
+        "life": 0,
+        "accepted": false,
+        "hit": false,
+        "repeat": false
+      },
+      "chosen": "send",
+      "Q": {
+        "wait": "2121/2560",
+        "send": "33/128"
+      },
+      "reach": "9/16",
+      "weighted_loss": "13149/40960"
+    },
+    {
+      "t": 3,
+      "state": {
+        "budget": 2,
+        "ready": true,
+        "life": 0,
+        "accepted": false,
+        "hit": false,
+        "repeat": false
+      },
+      "chosen": "send",
+      "Q": {
+        "wait": "2121/2560",
+        "send": "33/128"
+      },
+      "reach": "9/32",
+      "weighted_loss": "13149/81920"
+    },
+    {
+      "t": 4,
+      "state": {
+        "budget": 1,
+        "ready": false,
+        "life": 0,
+        "accepted": false,
+        "hit": true,
+        "repeat": false
+      },
+      "chosen": "send",
+      "Q": {
+        "wait": "15/32",
+        "collect": "0",
+        "send": "0"
+      },
+      "reach": "243/1280",
+      "weighted_loss": "729/8192"
+    },
+    {
+      "t": 4,
+      "state": {
+        "budget": 1,
+        "ready": false,
+        "life": 0,
+        "accepted": false,
+        "hit": true,
+        "repeat": false
+      },
+      "chosen": "send",
+      "Q": {
+        "wait": "15/32",
+        "collect": "0",
+        "send": "0"
+      },
+      "reach": "243/2560",
+      "weighted_loss": "729/16384"
+    },
+    {
+      "t": 4,
+      "state": {
+        "budget": 2,
+        "ready": true,
+        "life": 0,
+        "accepted": false,
+        "hit": false,
+        "repeat": false
+      },
+      "chosen": "send",
+      "Q": {
+        "wait": "279/320",
+        "send": "3/64"
+      },
+      "reach": "27/512",
+      "weighted_loss": "891/20480"
+    },
+    {
+      "t": 3,
+      "state": {
+        "budget": 1,
+        "ready": false,
+        "life": 0,
+        "accepted": false,
+        "hit": false,
+        "repeat": false
+      },
+      "chosen": "send",
+      "Q": {
+        "wait": "15/32",
+        "collect": "0",
+        "send": "0"
+      },
+      "reach": "27/640",
+      "weighted_loss": "81/4096"
+    },
+    {
+      "t": 4,
+      "state": {
+        "budget": 1,
+        "ready": false,
+        "life": 0,
+        "accepted": false,
+        "hit": false,
+        "repeat": false
+      },
+      "chosen": "send",
+      "Q": {
+        "wait": "15/32",
+        "collect": "0",
+        "send": "0"
+      },
+      "reach": "81/5120",
+      "weighted_loss": "243/32768"
+    },
+    {
+      "t": 4,
+      "state": {
+        "budget": 1,
+        "ready": false,
+        "life": 0,
+        "accepted": false,
+        "hit": false,
+        "repeat": false
+      },
+      "chosen": "send",
+      "Q": {
+        "wait": "15/32",
+        "collect": "0",
+        "send": "0"
+      },
+      "reach": "81/5120",
+      "weighted_loss": "243/32768"
+    },
+    {
+      "t": 5,
+      "state": {
+        "budget": 2,
+        "ready": false,
+        "life": 0,
+        "accepted": false,
+        "hit": false,
+        "repeat": false
+      },
+      "chosen": "collect",
+      "Q": {
+        "wait": "3/8",
+        "collect": "27/40",
+        "send": "11/16"
+      },
+      "reach": "27/2048",
+      "weighted_loss": "27/163840"
+    },
+    {
+      "t": 5,
+      "state": {
+        "budget": 3,
+        "ready": false,
+        "life": 0,
+        "accepted": false,
+        "hit": false,
+        "repeat": false
+      },
+      "chosen": "collect",
+      "Q": {
+        "wait": "3/8",
+        "collect": "27/40",
+        "send": "11/16"
+      },
+      "reach": "3/1024",
+      "weighted_loss": "3/81920"
+    }
+  ]
+}

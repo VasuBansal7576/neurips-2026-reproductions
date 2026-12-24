@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two keys, opposite mistakes</title><style>:root{color-scheme:light dark;--fg:var(--foreground,light-dark(#1a2431,#e7ebf1));--sub:var(--muted-foreground,light-dark(#536273,#acb9c6));--edge:var(--border,light-dark(#d6dfe6,#3b424b));--paper:var(--card,light-dark(#fff,#1a2029));--base:var(--background,light-dark(#f8fafc,#11161c));--soft:var(--secondary,light-dark(#eaf0f5,#232e38));--cool:var(--chart-2,light-dark(#137367,#67dfc1));--warm:var(--chart-5,light-dark(#b24925,#ffac82));--highlight:var(--chart-1,light-dark(#3e5eaa,#98b9fa));--curve:var(--radius,12px);--code:var(--font-mono,ui-monospace,monospace)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--fg);font:14px/1.48 var(--font-sans,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif);font-variant-numeric:tabular-nums}
+button,select{font:inherit;color:inherit;max-width:100%;cursor:pointer;min-height:36px}
+button{border:1px solid var(--edge);border-radius:var(--curve);padding:7px 12px;background:var(--paper);font-weight:550}
+button:hover,select:hover{border-color:var(--sub)}
+button:focus-visible,summary:focus-visible,select:focus-visible{outline:2px solid var(--ring,var(--highlight));outline-offset:3px}
+.switch{display:flex;border-radius:var(--curve);background:var(--soft);padding:3px;gap:3px;max-width:100%}
+.switch button{flex:1 1 auto;white-space:nowrap;border:none;font-size:13px;min-height:34px;color:var(--sub);background:transparent}
+button[aria-pressed=true],.switch button[aria-pressed=true]{background:var(--fg);color:var(--base)}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{letter-spacing:-.028em;line-height:1.17;font-weight:630}
+h2{font-size:22px}
+h3{font-size:16px}
+.sub,small{color:var(--sub)}
+small{font-size:12px}
+.mono{font:12px/1.5 var(--code)}
+.eyebrow{font:600 11px/1.5 var(--code);letter-spacing:.085em;text-transform:uppercase;color:var(--sub)}
+.green{color:var(--cool)}
+.red{color:var(--warm)}
+.bold{font-weight:650}
+.flex{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.callout{padding:16px;background:var(--soft);border-radius:var(--curve)}
+.dashes{display:flex;align-items:center;gap:9px;margin:12px 0}
+.dashes>i{height:1px;background:var(--edge);flex:1;min-width:6px}
+.tag{font:550 12px/1.4 var(--code);letter-spacing:-.01em;display:inline-flex;align-items:center;gap:6px}
+.tag b{background:var(--soft);padding:3px 6px;border-radius:5px;color:var(--fg)}
+.track{width:100%;height:7px;background:var(--soft);border-radius:12px;overflow:hidden}
+.track i{display:block;height:7px;border-radius:12px;background:var(--cool)}
+.row-rule{border-top:1px solid var(--edge)}
+@media(max-width:480px){.pair{gap:8px}.switch button{padding:7px 8px;white-space:normal}.tag{font-size:11px}.dashes{gap:5px}.eyebrow{font-size:10px}h2{font-size:19px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{button[aria-pressed=false],select{display:none}*{break-inside:avoid}}
+
+main{display:grid;gap:14px}#question{font-size:15px;font-weight:580}.k{padding:12px 0 2px}.outcome{font-size:14px;margin:7px 0 1px;font-weight:600}
+.foot{font-size:12px;color:var(--sub)}.metric{display:flex;align-items:center;justify-content:space-between;font-size:13px;gap:5px;margin-bottom:7px}
+.seq{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-weight:600}.seq span{color:var(--sub);font-weight:400}
+@media(max-width:480px){.outcome{font-size:13px}.metric{font-size:12px}.wrap{flex-basis:100%;width:100%}.seq{font-size:13px}.callout{padding:16px}}
+</style></head>
+<body><main>
+<div class="flex"><h2>Should it send again?</h2><div class="switch wrap" role="group" aria-label="Delivery agreement"><button id="once">One report</button><button id="subscription">Each approved revision</button></div></div>
+<div class="callout"><div class="seq">A got it <span>→</span> Lost receipt <span>→</span> B approved</div><p class="sub" id="question" style="margin-top:6px" aria-live="polite"></p></div>
+<div class="pair" id="cards" aria-live="polite"></div>
+<p class="foot">Each key matched 732 of 864 scripted histories per runtime. Each key got 24 cases right that the other missed. Mastra and LangGraph produced identical receipts with the same application logic.</p>
+</main><script>
+const evidence={"effects":{"once":[[{"at":1,"to":"A","v":1}],[{"at":1,"to":"A","v":1},{"at":2,"to":"B","v":2}]],"subscription":[[{"at":1,"to":"A","v":1}],[{"at":1,"to":"A","v":1},{"at":2,"to":"B","v":2}]]},"once":[{"at":1,"to":"A","v":1}],"pair":{"guardJob":{"once":378,"subscription":354},"guardVersion":{"once":354,"subscription":378}},"subscription":[{"at":1,"to":"A","v":1},{"at":2,"to":"B","v":2}]};
+function show(mode){
+  const one=mode==='once';
+  for(const key of ['once','subscription'])document.getElementById(key).setAttribute('aria-pressed',String(key===mode));
+  document.getElementById('question').textContent=one?'The first delivery counts. B should get nothing.':'The correction is due. B should get one report.';
+  document.getElementById('cards').innerHTML=['guardJob','guardVersion'].map((p,i)=>{
+    const effects=evidence.effects[mode][i],proper=JSON.stringify(effects)===JSON.stringify(evidence[mode]);
+    const score=evidence.pair[p][mode];
+    return '<div class="k row-rule"><h3>'+(i?'Key by revision':'Key by job')+'</h3><p class="outcome '+(proper?'green':'red')+'">'+(proper?'Correct':one?'Extra delivery':'Missed correction')+'</p><div class="dashes"><span class="tag"><b>A</b>sent</span><i></i><span class="tag"><b>B</b>'+(effects.length===2?'sent':'skipped')+'</span></div><div class="metric"><span class="sub">Exact</span><b>'+score+' / 432</b></div><div class="track"><i style="width:'+100*score/432+'%;background:var(--'+(proper?'cool':'warm')+')"></i></div></div>';
+  }).join('');
+}
+for(const x of ['once','subscription'])document.getElementById(x).onclick=()=>show(x);
+show('once');
+</script></body></html>

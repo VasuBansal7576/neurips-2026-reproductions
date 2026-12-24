@@ -1,0 +1,8 @@
+PASS exact membership and Python result parity 73 records 1858600 sampled positions
+primary 6 153000
+diagnostic 3 76800
+angle_control 64 1628800
+PASS measurement index and 17 artifact files
+PASS identical study files and 10 original source, result and run checksums
+PASS measurement index and 17 artifact files
+Local check only. Supply a reproduction directory to compare the original outputs.

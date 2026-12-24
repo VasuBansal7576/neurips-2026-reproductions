@@ -1,0 +1,12 @@
+l1 reported [0.438, 0.002] measured 0.4357782179115309 0.0038979775687086864
+fourier reported [0.0037, 9e-05] measured 0.0036013231829602004 2.8318381874471588e-05
+max_depth reported [0.008, 0.01] measured 0.023393293822689943 0.0090879938914853
+entries reported [2.67, 2.5] measured 6.666666666666667 0.9428090415820634
+dwell_s reported [0.27, 0.25] measured 0.6666666666666666 0.09428090415820632
+path_inside reported [3.87, 0.3] measured 4.18300253051118 0.5337743642508219
+{"input": "draw 42", "observed_pixels": 18749, "path_points": 3863, "pixels_near_path": 18561, "points_near_foreground": 3863, "precision": 1.0, "recall": 0.9899727985492559, "seed": 21, "threshold": 32, "tolerance_px": 3}
+{"input": "draw 1001", "observed_pixels": 18749, "path_points": 4185, "pixels_near_path": 8392, "points_near_foreground": 2516, "precision": 0.601194743130227, "recall": 0.4475972051842765, "seed": 21, "threshold": 32, "tolerance_px": 3}
+{"input": "draw 42", "observed_pixels": 18749, "path_points": 3882, "pixels_near_path": 15796, "points_near_foreground": 3689, "precision": 0.9502833590932509, "recall": 0.8424982665742173, "seed": 42, "threshold": 32, "tolerance_px": 3}
+{"input": "draw 1001", "observed_pixels": 18749, "path_points": 4184, "pixels_near_path": 8283, "points_near_foreground": 2576, "precision": 0.615678776290631, "recall": 0.44178356178996214, "seed": 42, "threshold": 32, "tolerance_px": 3}
+{"input": "draw 42", "observed_pixels": 18749, "path_points": 3858, "pixels_near_path": 15737, "points_near_foreground": 3730, "precision": 0.966822187662001, "recall": 0.8393514320763774, "seed": 63, "threshold": 32, "tolerance_px": 3}
+{"input": "draw 1001", "observed_pixels": 18749, "path_points": 4182, "pixels_near_path": 8341, "points_near_foreground": 2577, "precision": 0.6162123385939742, "recall": 0.44487706010987255, "seed": 63, "threshold": 32, "tolerance_px": 3}

@@ -1,0 +1,386 @@
+{
+  "v1 n=5": {
+    "population SD": {
+      "Oracle": {
+        "all_pairs_separated": false,
+        "higher_mean": "Ours",
+        "lower_bound_on_support_gap": -0.185347590847803,
+        "lower_mean": "Oracle",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 1,
+        "n": 5,
+        "possible_nonwins": 4
+      },
+      "Progress": {
+        "all_pairs_separated": false,
+        "higher_mean": "Progress",
+        "lower_bound_on_support_gap": -0.19631468082956496,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 3,
+        "n": 5,
+        "possible_nonwins": 2
+      },
+      "Random": {
+        "all_pairs_separated": false,
+        "higher_mean": "Random",
+        "lower_bound_on_support_gap": -0.18561627858540986,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 4,
+        "n": 5,
+        "possible_nonwins": 1
+      },
+      "Uncertainty": {
+        "all_pairs_separated": false,
+        "higher_mean": "Uncertainty",
+        "lower_bound_on_support_gap": -0.14328670327883775,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 4,
+        "n": 5,
+        "possible_nonwins": 1
+      }
+    },
+    "sample SD": {
+      "Oracle": {
+        "all_pairs_separated": false,
+        "higher_mean": "Ours",
+        "lower_bound_on_support_gap": -0.16346197900111714,
+        "lower_mean": "Oracle",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 1,
+        "n": 5,
+        "possible_nonwins": 4
+      },
+      "Progress": {
+        "all_pairs_separated": false,
+        "higher_mean": "Progress",
+        "lower_bound_on_support_gap": -0.15357241423313242,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 3,
+        "n": 5,
+        "possible_nonwins": 2
+      },
+      "Random": {
+        "all_pairs_separated": false,
+        "higher_mean": "Random",
+        "lower_bound_on_support_gap": -0.09319993734815857,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 4,
+        "n": 5,
+        "possible_nonwins": 1
+      },
+      "Uncertainty": {
+        "all_pairs_separated": false,
+        "higher_mean": "Uncertainty",
+        "lower_bound_on_support_gap": -0.10037615173258746,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 4,
+        "n": 5,
+        "possible_nonwins": 1
+      }
+    },
+    "standard error": {
+      "Oracle": {
+        "all_pairs_separated": false,
+        "higher_mean": "Ours",
+        "lower_bound_on_support_gap": -0.39265108171796087,
+        "lower_mean": "Oracle",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 1,
+        "n": 5,
+        "possible_nonwins": 4
+      },
+      "Progress": {
+        "all_pairs_separated": false,
+        "higher_mean": "Progress",
+        "lower_bound_on_support_gap": -0.6011752410558112,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 2,
+        "n": 5,
+        "possible_nonwins": 3
+      },
+      "Random": {
+        "all_pairs_separated": false,
+        "higher_mean": "Random",
+        "lower_bound_on_support_gap": -1.0609964272482884,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 2,
+        "n": 5,
+        "possible_nonwins": 3
+      },
+      "Uncertainty": {
+        "all_pairs_separated": false,
+        "higher_mean": "Uncertainty",
+        "lower_bound_on_support_gap": -0.549741281428938,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 2,
+        "n": 5,
+        "possible_nonwins": 3
+      }
+    }
+  },
+  "v2 n=4": {
+    "population SD": {
+      "Oracle": {
+        "all_pairs_separated": false,
+        "higher_mean": "Ours",
+        "lower_bound_on_support_gap": -0.18635298451057422,
+        "lower_mean": "Oracle",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 1,
+        "n": 4,
+        "possible_nonwins": 3
+      },
+      "Progress": {
+        "all_pairs_separated": false,
+        "higher_mean": "Progress",
+        "lower_bound_on_support_gap": -0.19817545829619698,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 2,
+        "n": 4,
+        "possible_nonwins": 2
+      },
+      "Random": {
+        "all_pairs_separated": true,
+        "higher_mean": "Random",
+        "lower_bound_on_support_gap": 0.06859525263891864,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 4,
+        "n": 4,
+        "possible_nonwins": 0
+      },
+      "Uncertainty": {
+        "all_pairs_separated": false,
+        "higher_mean": "Uncertainty",
+        "lower_bound_on_support_gap": -0.14638732127829684,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 3,
+        "n": 4,
+        "possible_nonwins": 1
+      }
+    },
+    "sample SD": {
+      "Oracle": {
+        "all_pairs_separated": false,
+        "higher_mean": "Ours",
+        "lower_bound_on_support_gap": -0.1586017616411051,
+        "lower_mean": "Oracle",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 1,
+        "n": 4,
+        "possible_nonwins": 3
+      },
+      "Progress": {
+        "all_pairs_separated": false,
+        "higher_mean": "Progress",
+        "lower_bound_on_support_gap": -0.14646723658405647,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 2,
+        "n": 4,
+        "possible_nonwins": 2
+      },
+      "Random": {
+        "all_pairs_separated": true,
+        "higher_mean": "Random",
+        "lower_bound_on_support_gap": 0.13226730968719114,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 4,
+        "n": 4,
+        "possible_nonwins": 0
+      },
+      "Uncertainty": {
+        "all_pairs_separated": false,
+        "higher_mean": "Uncertainty",
+        "lower_bound_on_support_gap": -0.09407294969968777,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 3,
+        "n": 4,
+        "possible_nonwins": 1
+      }
+    },
+    "standard error": {
+      "Oracle": {
+        "all_pairs_separated": false,
+        "higher_mean": "Ours",
+        "lower_bound_on_support_gap": -0.3379884862136885,
+        "lower_mean": "Oracle",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 1,
+        "n": 4,
+        "possible_nonwins": 3
+      },
+      "Progress": {
+        "all_pairs_separated": false,
+        "higher_mean": "Progress",
+        "lower_bound_on_support_gap": -0.48071443606940534,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 1,
+        "n": 4,
+        "possible_nonwins": 3
+      },
+      "Random": {
+        "all_pairs_separated": false,
+        "higher_mean": "Random",
+        "lower_bound_on_support_gap": -0.2793153371176905,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 3,
+        "n": 4,
+        "possible_nonwins": 1
+      },
+      "Uncertainty": {
+        "all_pairs_separated": false,
+        "higher_mean": "Uncertainty",
+        "lower_bound_on_support_gap": -0.4322383635158916,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 2,
+        "n": 4,
+        "possible_nonwins": 2
+      }
+    }
+  },
+  "v2 n=5": {
+    "population SD": {
+      "Oracle": {
+        "all_pairs_separated": false,
+        "higher_mean": "Ours",
+        "lower_bound_on_support_gap": -0.21839733649863288,
+        "lower_mean": "Oracle",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 1,
+        "n": 5,
+        "possible_nonwins": 4
+      },
+      "Progress": {
+        "all_pairs_separated": false,
+        "higher_mean": "Progress",
+        "lower_bound_on_support_gap": -0.2578829697458394,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 3,
+        "n": 5,
+        "possible_nonwins": 2
+      },
+      "Random": {
+        "all_pairs_separated": false,
+        "higher_mean": "Random",
+        "lower_bound_on_support_gap": -0.004926905914436119,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 4,
+        "n": 5,
+        "possible_nonwins": 1
+      },
+      "Uncertainty": {
+        "all_pairs_separated": false,
+        "higher_mean": "Uncertainty",
+        "lower_bound_on_support_gap": -0.20679475430508903,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 3,
+        "n": 5,
+        "possible_nonwins": 2
+      }
+    },
+    "sample SD": {
+      "Oracle": {
+        "all_pairs_separated": false,
+        "higher_mean": "Ours",
+        "lower_bound_on_support_gap": -0.19314618928469682,
+        "lower_mean": "Oracle",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 1,
+        "n": 5,
+        "possible_nonwins": 4
+      },
+      "Progress": {
+        "all_pairs_separated": false,
+        "higher_mean": "Progress",
+        "lower_bound_on_support_gap": -0.21083308207906637,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 3,
+        "n": 5,
+        "possible_nonwins": 2
+      },
+      "Random": {
+        "all_pairs_separated": true,
+        "higher_mean": "Random",
+        "lower_bound_on_support_gap": 0.05300900896407168,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 5,
+        "n": 5,
+        "possible_nonwins": 0
+      },
+      "Uncertainty": {
+        "all_pairs_separated": false,
+        "higher_mean": "Uncertainty",
+        "lower_bound_on_support_gap": -0.1591933241140857,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 3,
+        "n": 5,
+        "possible_nonwins": 2
+      }
+    },
+    "standard error": {
+      "Oracle": {
+        "all_pairs_separated": false,
+        "higher_mean": "Ours",
+        "lower_bound_on_support_gap": -0.45757963592874407,
+        "lower_mean": "Oracle",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 1,
+        "n": 5,
+        "possible_nonwins": 4
+      },
+      "Progress": {
+        "all_pairs_separated": false,
+        "higher_mean": "Progress",
+        "lower_bound_on_support_gap": -0.7035459023929712,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 1,
+        "n": 5,
+        "possible_nonwins": 4
+      },
+      "Random": {
+        "all_pairs_separated": false,
+        "higher_mean": "Random",
+        "lower_bound_on_support_gap": -0.553703768320945,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 3,
+        "n": 5,
+        "possible_nonwins": 2
+      },
+      "Uncertainty": {
+        "all_pairs_separated": false,
+        "higher_mean": "Uncertainty",
+        "lower_bound_on_support_gap": -0.6576819727266942,
+        "lower_mean": "Ours",
+        "max_nonwins_attained_in_synthetic_pair": true,
+        "min_strict_wins": 2,
+        "n": 5,
+        "possible_nonwins": 3
+      }
+    }
+  }
+}

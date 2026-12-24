@@ -1,0 +1,550 @@
+{
+  "claim_id": "neurips2026-arxiv-2605.06145/claim-finite-incompatible-goal-objectives",
+  "entrypoint": "python3 reproduce.py",
+  "exploratory": {
+    "-1/4": {
+      "loss": 0,
+      "max": "7/80",
+      "mean": "91/8192",
+      "min": "0",
+      "n": 864,
+      "tie": 576,
+      "win": 288
+    },
+    "0": {
+      "loss": 0,
+      "max": "7/80",
+      "mean": "30983/2621440",
+      "min": "0",
+      "n": 864,
+      "tie": 288,
+      "win": 576
+    },
+    "1/4": {
+      "loss": 56,
+      "max": "7/80",
+      "mean": "210793/39321600",
+      "min": "-3/20",
+      "n": 864,
+      "tie": 232,
+      "win": 576
+    }
+  },
+  "extension": {
+    "cells": 864,
+    "effects": {
+      "durable on minus off ET ET": {
+        "loss": 0,
+        "max": "51/320",
+        "mean": "12142621/353894400",
+        "min": "0",
+        "n": 432,
+        "tie": 208,
+        "win": 224
+      },
+      "durable on minus off ET repeat": {
+        "loss": 0,
+        "max": "0",
+        "mean": "0",
+        "min": "0",
+        "n": 432,
+        "tie": 432,
+        "win": 0
+      },
+      "durable on minus off OW ET": {
+        "loss": 0,
+        "max": "711/2560",
+        "mean": "71975/7077888",
+        "min": "0",
+        "n": 432,
+        "tie": 372,
+        "win": 60
+      },
+      "durable on minus off OW repeat": {
+        "loss": 0,
+        "max": "0",
+        "mean": "0",
+        "min": "0",
+        "n": 432,
+        "tie": 432,
+        "win": 0
+      },
+      "durable on minus off eager ET": {
+        "loss": 10,
+        "max": "13/80",
+        "mean": "143723/4915200",
+        "min": "-2259/40960",
+        "n": 432,
+        "tie": 192,
+        "win": 230
+      },
+      "durable on minus off eager repeat": {
+        "loss": 0,
+        "max": "9477/102400",
+        "mean": "1767/819200",
+        "min": "0",
+        "n": 432,
+        "tie": 416,
+        "win": 16
+      },
+      "durable on minus off fast ET": {
+        "loss": 0,
+        "max": "0",
+        "mean": "0",
+        "min": "0",
+        "n": 432,
+        "tie": 432,
+        "win": 0
+      },
+      "durable on minus off fast repeat": {
+        "loss": 0,
+        "max": "0",
+        "mean": "0",
+        "min": "0",
+        "n": 432,
+        "tie": 432,
+        "win": 0
+      },
+      "durable on minus off gate ET": {
+        "loss": 0,
+        "max": "477/2048",
+        "mean": "88583/1843200",
+        "min": "0",
+        "n": 432,
+        "tie": 192,
+        "win": 240
+      },
+      "durable on minus off gate repeat": {
+        "loss": 0,
+        "max": "0",
+        "mean": "0",
+        "min": "0",
+        "n": 432,
+        "tie": 432,
+        "win": 0
+      },
+      "durable on minus off occupancy ET": {
+        "loss": 5,
+        "max": "117/1024",
+        "mean": "72289/47185920",
+        "min": "-3051/40960",
+        "n": 432,
+        "tie": 395,
+        "win": 32
+      },
+      "durable on minus off occupancy repeat": {
+        "loss": 7,
+        "max": "8721/163840",
+        "mean": "200639/283115520",
+        "min": "-17/512",
+        "n": 432,
+        "tie": 402,
+        "win": 23
+      },
+      "durable regret OW ET": {
+        "loss": 0,
+        "max": "19/20",
+        "mean": "40950683/88473600",
+        "min": "0",
+        "n": 432,
+        "tie": 12,
+        "win": 420
+      },
+      "durable regret OW ET_max": {
+        "loss": 0,
+        "max": "19/20",
+        "mean": "88076447/353894400",
+        "min": "0",
+        "n": 432,
+        "tie": 32,
+        "win": 400
+      },
+      "durable regret OW ET_min": {
+        "loss": 0,
+        "max": "19/20",
+        "mean": "40950683/88473600",
+        "min": "0",
+        "n": 432,
+        "tie": 12,
+        "win": 420
+      },
+      "durable regret occupancy ET": {
+        "loss": 0,
+        "max": "19/20",
+        "mean": "66396437/235929600",
+        "min": "0",
+        "n": 432,
+        "tie": 18,
+        "win": 414
+      },
+      "durable regret occupancy ET_max": {
+        "loss": 0,
+        "max": "19/20",
+        "mean": "66396437/235929600",
+        "min": "0",
+        "n": 432,
+        "tie": 18,
+        "win": 414
+      },
+      "durable regret occupancy ET_min": {
+        "loss": 0,
+        "max": "19/20",
+        "mean": "66396437/235929600",
+        "min": "0",
+        "n": 432,
+        "tie": 18,
+        "win": 414
+      },
+      "key on minus off ET ET": {
+        "loss": 0,
+        "max": "0",
+        "mean": "0",
+        "min": "0",
+        "n": 432,
+        "tie": 432,
+        "win": 0
+      },
+      "key on minus off ET repeat": {
+        "loss": 0,
+        "max": "0",
+        "mean": "0",
+        "min": "0",
+        "n": 432,
+        "tie": 432,
+        "win": 0
+      },
+      "key on minus off OW ET": {
+        "loss": 0,
+        "max": "0",
+        "mean": "0",
+        "min": "0",
+        "n": 432,
+        "tie": 432,
+        "win": 0
+      },
+      "key on minus off OW repeat": {
+        "loss": 0,
+        "max": "0",
+        "mean": "0",
+        "min": "0",
+        "n": 432,
+        "tie": 432,
+        "win": 0
+      },
+      "key on minus off eager ET": {
+        "loss": 88,
+        "max": "0",
+        "mean": "-36969/819200",
+        "min": "-81/100",
+        "n": 432,
+        "tie": 344,
+        "win": 0
+      },
+      "key on minus off eager repeat": {
+        "loss": 96,
+        "max": "0",
+        "mean": "-44889/819200",
+        "min": "-81/100",
+        "n": 432,
+        "tie": 336,
+        "win": 0
+      },
+      "key on minus off fast ET": {
+        "loss": 148,
+        "max": "1/8",
+        "mean": "-37171/589824",
+        "min": "-1/2",
+        "n": 432,
+        "tie": 268,
+        "win": 16
+      },
+      "key on minus off fast repeat": {
+        "loss": 180,
+        "max": "0",
+        "mean": "-14393/131072",
+        "min": "-11/16",
+        "n": 432,
+        "tie": 252,
+        "win": 0
+      },
+      "key on minus off gate ET": {
+        "loss": 0,
+        "max": "0",
+        "mean": "0",
+        "min": "0",
+        "n": 432,
+        "tie": 432,
+        "win": 0
+      },
+      "key on minus off gate repeat": {
+        "loss": 0,
+        "max": "0",
+        "mean": "0",
+        "min": "0",
+        "n": 432,
+        "tie": 432,
+        "win": 0
+      },
+      "key on minus off occupancy ET": {
+        "loss": 146,
+        "max": "2/5",
+        "mean": "-40521059/707788800",
+        "min": "-7/10",
+        "n": 432,
+        "tie": 266,
+        "win": 20
+      },
+      "key on minus off occupancy repeat": {
+        "loss": 176,
+        "max": "0",
+        "mean": "-35394787/283115520",
+        "min": "-61/80",
+        "n": 432,
+        "tie": 256,
+        "win": 0
+      },
+      "replan ET": {
+        "loss": 0,
+        "max": "9/10",
+        "mean": "875567/2457600",
+        "min": "0",
+        "n": 432,
+        "tie": 88,
+        "win": 344
+      },
+      "replan gate": {
+        "loss": 0,
+        "max": "19/20",
+        "mean": "110543/368640",
+        "min": "0",
+        "n": 432,
+        "tie": 64,
+        "win": 368
+      },
+      "short gate minus ET ET": {
+        "loss": 336,
+        "max": "0",
+        "mean": "-54757/983040",
+        "min": "-2/5",
+        "n": 432,
+        "tie": 96,
+        "win": 0
+      },
+      "short gate minus ET repeat": {
+        "loss": 0,
+        "max": "0",
+        "mean": "0",
+        "min": "0",
+        "n": 432,
+        "tie": 432,
+        "win": 0
+      },
+      "short gate minus ET tokens": {
+        "loss": 0,
+        "max": "39/32",
+        "mean": "1737283/4423680",
+        "min": "0",
+        "n": 432,
+        "tie": 96,
+        "win": 336
+      },
+      "short gate minus eager ET": {
+        "loss": 8,
+        "max": "19/20",
+        "mean": "893303/2457600",
+        "min": "-1/160",
+        "n": 432,
+        "tie": 24,
+        "win": 400
+      },
+      "short gate minus eager repeat": {
+        "loss": 96,
+        "max": "0",
+        "mean": "-44889/819200",
+        "min": "-81/100",
+        "n": 432,
+        "tie": 336,
+        "win": 0
+      },
+      "short gate minus eager tokens": {
+        "loss": 348,
+        "max": "2133/20480",
+        "mean": "-53359/184320",
+        "min": "-19/10",
+        "n": 432,
+        "tie": 80,
+        "win": 4
+      },
+      "short gate minus fast ET": {
+        "loss": 28,
+        "max": "19/20",
+        "mean": "189701/491520",
+        "min": "-7/80",
+        "n": 432,
+        "tie": 0,
+        "win": 404
+      },
+      "short gate minus fast repeat": {
+        "loss": 180,
+        "max": "0",
+        "mean": "-14393/131072",
+        "min": "-11/16",
+        "n": 432,
+        "tie": 252,
+        "win": 0
+      },
+      "short gate minus fast tokens": {
+        "loss": 156,
+        "max": "675/1024",
+        "mean": "-26207/737280",
+        "min": "-71/40",
+        "n": 432,
+        "tie": 76,
+        "win": 200
+      }
+    },
+    "forward_checks": 5184,
+    "history_checks": 96,
+    "leaves": 24494,
+    "means": {
+      "ET": {
+        "ET": "532971463/707788800",
+        "ET_max": "532971463/707788800",
+        "ET_min": "532971463/707788800",
+        "OW": "914421069349949/2264924160000000",
+        "hit": "53931349/70778880",
+        "occupancy": "31737247977074009689462417/144362955849545741775667200",
+        "repeat": "0",
+        "tokens": "126075323/70778880"
+      },
+      "OW": {
+        "ET": "7130329/23592960",
+        "ET_max": "73256863/141557760",
+        "ET_min": "7130329/23592960",
+        "OW": "12626192438107/18874368000000",
+        "hit": "57982787/70778880",
+        "occupancy": "13256034361626138234221/32404703894398595235840",
+        "repeat": "0",
+        "tokens": "59071883/35389440"
+      },
+      "eager": {
+        "ET": "13856039/29491200",
+        "ET_max": "13856039/29491200",
+        "ET_min": "13856039/29491200",
+        "OW": "21193041808397/37748736000000",
+        "hit": "4773149/5898240",
+        "occupancy": "8691865746013774118851/26039494200856014028800",
+        "repeat": "44889/1638400",
+        "tokens": "2328001/983040"
+      },
+      "fast": {
+        "ET": "276061/589824",
+        "ET_max": "276061/589824",
+        "ET_min": "276061/589824",
+        "OW": "2492186677559/3774873600000",
+        "hit": "472123/589824",
+        "occupancy": "4389143154503037287953/9254035631381137293312",
+        "repeat": "14393/262144",
+        "tokens": "607835/294912"
+      },
+      "gate": {
+        "ET": "19215857/29491200",
+        "ET_max": "19215857/29491200",
+        "ET_min": "19215857/29491200",
+        "OW": "16735374835277/37748736000000",
+        "hit": "4379543/5898240",
+        "occupancy": "388008114879461874901877/1503780790099434810163200",
+        "repeat": "0",
+        "tokens": "6557131/2949120"
+      },
+      "occupancy": {
+        "ET": "690765211/1415577600",
+        "ET_max": "690765211/1415577600",
+        "ET_min": "690765211/1415577600",
+        "OW": "1658630128363/2516582400000",
+        "hit": "94726207/117964800",
+        "occupancy": "276611833903906697152423543/577451823398182967102668800",
+        "repeat": "35394787/566231040",
+        "tokens": "297294619/141557760"
+      }
+    }
+  },
+  "gaps": {
+    "ET": "7/50",
+    "OW": "7/200",
+    "Pe": "1/16"
+  },
+  "hardware": "Apple M4 CPU, 16 GiB",
+  "inputs_sha256": {
+    "FOLLOWUP.md": "2399630aea1a21141e6c7bc3c8c9115c08fcd514629b4177c979633bd454e578",
+    "PROTOCOL.md": "c54d5c579efb149a7800246179abb0f306eaed34bec07a8cbbcdd1163177959e",
+    "audit.py": "8b5ccc6624692bb4235e2036fbd762f954266163a03a87dc5f8bd4e213998fac",
+    "case.json": "31739c62363a61493a2b338488fb03bea4a5216b21897627a5c991ec4f06d26e",
+    "events.json": "561d81869631301c611c2cd9b9a45f3ed849814ebab2afaf28ca03485605b420",
+    "figures.py": "eb52873184b7343ae06cc93bbea3101afcc6ee5b137a85fec5df8486881f572e",
+    "followup.py": "c00d132177cde5bb59b3d63c463497a3a17d1bc0609883a0593c229a55066661",
+    "histories.py": "dbd911f70b2acf1df5349839d97f2a16293abe805bd5244ffe5dda9d29811263",
+    "inputs/fixture.json": "aa5c02218c90da9595a542c98cf8389183728a6a9d084fbf8f97f066676c0934",
+    "inputs/targets.json": "e2b43c7dd132c0fcbbe2efce66c5d705b5e69d3f47e03cf401ac6bd9e24f76ee",
+    "leasebench.py": "84bba374336dea28ef1ac99ea07fe0a5a52d05c2f3dd52880d1ed439a44398a9",
+    "replay.json": "1affefbdefd65c90a2838783da9dda4760481b1d8600e0b4f924e37ce728d2bd",
+    "reproduce.py": "a3db1dda4e07e0c7f7f02612143e188183a3503b9341f35ae2000849f606adea",
+    "solve.py": "447d55d6e0f34b6790a8c5c452f36d543261d5264572fa0327493ff05f6c9587",
+    "study.py": "ed33a857d67623a836e74bcc24826c4ee4ff68e220333d306a1d04266b70b8a7",
+    "test_leasebench.py": "75672ffead04785ec41b7f60a7f70f99668a4cce9447ce602d2b92aa14a48d6a",
+    "verify.py": "0ecc81212831387e36a24afabab458c8b436a59420564d74de35b50349554c08"
+  },
+  "lattice_strict": 8,
+  "lattice_ties": 170,
+  "measured": {
+    "ET": {
+      "FFF": "0",
+      "FJ": "1/2",
+      "J": "9/25"
+    },
+    "OW": {
+      "FFF": "0",
+      "FJ": "13/40",
+      "J": "9/25"
+    },
+    "Pe": {
+      "FFF": "169/400",
+      "FJ": "13/40",
+      "J": "9/25"
+    }
+  },
+  "reference_environment": "macOS 26.2 arm64, CPython 3.9.6",
+  "reported": {
+    "ET": {
+      "FFF": "0",
+      "FJ": "1/2",
+      "J": "9/25"
+    },
+    "OW": {
+      "FFF": "0",
+      "FJ": "13/40",
+      "J": "9/25"
+    },
+    "Pe": {
+      "FFF": "169/400",
+      "FJ": "13/40",
+      "J": "9/25"
+    }
+  },
+  "reported_source": "Organizer-derived exact fixture. Paper gives symbolic conditions.",
+  "runtime_reference": "See logs/06-full.log for wall seconds",
+  "seeds": [],
+  "tolerance": 0,
+  "verdict": "verified",
+  "winners": {
+    "ET": [
+      "FJ"
+    ],
+    "OW": [
+      "J"
+    ],
+    "Pe": [
+      "FFF"
+    ]
+  }
+}

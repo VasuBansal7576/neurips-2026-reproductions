@@ -1,0 +1,74 @@
+[
+  {
+    "max_difference": 2.55351295663786e-15,
+    "path": "nov_plain_21"
+  },
+  {
+    "max_difference": 2.55351295663786e-15,
+    "path": "nov_plain_42"
+  },
+  {
+    "max_difference": 2.4980018054066022e-15,
+    "path": "nov_plain_63"
+  },
+  {
+    "max_difference": 2.4980018054066022e-15,
+    "path": "nov_one_21"
+  },
+  {
+    "max_difference": 2.55351295663786e-15,
+    "path": "nov_one_42"
+  },
+  {
+    "max_difference": 2.525757381022231e-15,
+    "path": "nov_one_63"
+  },
+  {
+    "max_difference": 2.9976021664879227e-15,
+    "path": "nov_four_21"
+  },
+  {
+    "max_difference": 9.769962616701378e-15,
+    "path": "nov_four_42"
+  },
+  {
+    "max_difference": 5.329070518200751e-15,
+    "path": "nov_four_63"
+  },
+  {
+    "max_difference": 2.7755575615628914e-15,
+    "path": "both_plain_21"
+  },
+  {
+    "max_difference": 2.7755575615628914e-15,
+    "path": "both_plain_42"
+  },
+  {
+    "max_difference": 2.3869795029440866e-15,
+    "path": "both_plain_63"
+  },
+  {
+    "max_difference": 4.274358644806853e-15,
+    "path": "both_one_21"
+  },
+  {
+    "max_difference": 4.274358644806853e-15,
+    "path": "both_one_42"
+  },
+  {
+    "max_difference": 4.440892098500626e-15,
+    "path": "both_one_63"
+  },
+  {
+    "max_difference": 2.7200464103316335e-15,
+    "path": "both_four_21"
+  },
+  {
+    "max_difference": 5.6066262743570405e-15,
+    "path": "both_four_42"
+  },
+  {
+    "max_difference": 2.609024107869118e-15,
+    "path": "both_four_63"
+  }
+]

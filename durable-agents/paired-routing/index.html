@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When is routing worth it? · Paired outcomes</title>
+<style>
+:root{color-scheme:light dark;--ink:var(--foreground,light-dark(#163335,#ecf3ef));--note:color-mix(in srgb,var(--ink) 38%,var(--muted-foreground,light-dark(#4b6060,#afbfbe)));--faint:var(--border,light-dark(#dce6e6,#3f4b4c));--panel:var(--muted,light-dark(#f3f7f6,#263332));--blue:var(--chart-1,light-dark(#194ccc,#86adff));--good:color-mix(in srgb,var(--ink) 35%,var(--success,light-dark(#006e52,#60ddbd)));--warn:color-mix(in srgb,var(--ink) 30%,var(--destructive,light-dark(#af3823,#ff9780)));--round:var(--radius,12px)}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font-family:var(--font-sans,system-ui,sans-serif);font-size:15px;line-height:1.45;font-variant-numeric:tabular-nums}main{width:min(100%,780px);margin:auto;container-type:inline-size}h1{margin:5px 0 9px;font-size:clamp(22px,4cqw,29px);letter-spacing:-.035em;line-height:1.12}p{margin:7px 0}header{font-size:12px;font-weight:650;color:var(--note);letter-spacing:.08em}.note,small,footer{font-size:13px;color:var(--note)}.item{display:grid;grid-template-columns:185px 1fr 137px;gap:14px;align-items:center;padding:11px 0;border-top:1px solid var(--faint)}.item small{display:block}b,strong{font-weight:630}.bar{position:relative;height:16px}.track,.dots,.q{position:absolute;top:50%;transform:translateY(-50%);display:block}.track{background:var(--faint);height:5px;width:100%;border-radius:4px}.q{width:2px;height:24px;background:var(--blue);z-index:2}.dots{height:10px;border-radius:6px;outline:1px solid var(--ink);background:var(--ink);min-width:0}.dots.one{width:9px!important;height:9px;margin-left:-4.5px}.dots.many{background:repeating-linear-gradient(-50deg,transparent 0 4px,var(--ink) 4px 6px)}.read{display:block;text-align:right}.read strong{font-size:18px}.green{color:var(--good)}.red{color:var(--warn)}.val{font-size:13px;margin-top:3px;color:var(--note)}.control{padding:16px;margin:14px 0;background:var(--panel);border-radius:var(--round)}.line,.tick,.legend{display:flex;gap:5px 12px;align-items:center;justify-content:space-between}.line output{font-size:19px;color:var(--blue);font-weight:650}.line label{font-size:14px;font-weight:600}input{width:100%;margin:9px 0 1px;accent-color:var(--blue)}input:focus-visible{outline:2px solid var(--blue);outline-offset:4px}.tick{color:var(--note);font-size:11px}.legend{flex-wrap:wrap;justify-content:flex-start;color:var(--note);font-size:12px;margin-bottom:9px}.swatch{display:inline-block;width:2px;height:13px;background:var(--blue);vertical-align:-2px;margin-right:4px}.ink{color:var(--ink)}.hint{background:var(--panel);padding:16px;border-radius:var(--round);font-size:14px;margin:5px 0 12px}footer{margin-top:8px}.cap{display:grid;grid-template-columns:185px 1fr 137px;gap:14px;color:var(--note);font-size:12px;font-weight:550;margin-bottom:6px}.cap span:last-child{text-align:right}
+@container(max-width:600px){.cap{display:none}.item{grid-template-columns:1fr auto;gap:9px 7px;padding:12px 0 13px}.item .middle{grid-area:2/1/3/3;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}.val{margin:0;font-size:12px;min-width:76px;text-align:right}.item .read{grid-area:1/2}.read strong{font-size:16px}.item small{font-size:12px}.line label{max-width:78%}.hint{font-size:13px}.legend{gap:3px 10px}.legend span:last-child{flex-basis:100%}}
+</style></head><body><main>
+<header>AGENT ROUTING · SPELL AND CODEX CLI</header>
+<h1>How good must a router be?</h1>
+<p>If both agents get a task right or both miss it, routing cannot improve the result. Suppose a router picks one agent before each task. How often must it pick the winner on cases where the agents disagree?</p>
+<div class="control"><div class="line"><label for="accuracy">Assumed accuracy on disagreements</label><output id="value" for="accuracy"></output></div>
+<input type="range" id="accuracy" min="0" max="100" step="1" value="80"><div class="tick"><span>0%</span><span>50%</span><span>100%</span></div></div>
+<div class="legend"><span><i class="swatch"></i>Assumption</span><span><b class="ink">●</b> Break-even point</span><span><b class="ink">▧</b> Range allowed by the paper</span></div>
+<div class="cap"><span>Benchmark</span><span>Accuracy needed to match Codex</span><span>Extra solves</span></div>
+<section id="results" aria-live="polite"></section>
+<div class="hint"><b>Why the wide range?</b> SWE-bench Lite has 171 versus 172 solves. All 129 possible overlap counts give the same exact p-value of 1.000. Task-level logs would tell us whether switching agents can help on zero tasks or as many as 128.</div>
+<footer>Based on Table 18 of O’Connor, arXiv 2605.06898v3, medium effort. Extra solves are hypothetical expectations relative to always using Codex CLI. The calculation holds each recorded outcome fixed and excludes routing cost. This is a sensitivity analysis.</footer>
+<noscript>JavaScript enables the slider. Break-even accuracy on disagreements is 63.64% for Terminal-Bench, 50.19–100% for SWE-bench Lite, 68.57% for LongBench and 92.86% for AppWorld.</noscript>
+</main>
+<script>
+const panels=[["Terminal-Bench 1.1",80,[[4,7]]],["SWE-bench Lite",300,[[128,129],[127,128],[126,127],[125,126],[124,125],[123,124],[122,123],[121,122],[120,121],[119,120],[118,119],[117,118],[116,117],[115,116],[114,115],[113,114],[112,113],[111,112],[110,111],[109,110],[108,109],[107,108],[106,107],[105,106],[104,105],[103,104],[102,103],[101,102],[100,101],[99,100],[98,99],[97,98],[96,97],[95,96],[94,95],[93,94],[92,93],[91,92],[90,91],[89,90],[88,89],[87,88],[86,87],[85,86],[84,85],[83,84],[82,83],[81,82],[80,81],[79,80],[78,79],[77,78],[76,77],[75,76],[74,75],[73,74],[72,73],[71,72],[70,71],[69,70],[68,69],[67,68],[66,67],[65,66],[64,65],[63,64],[62,63],[61,62],[60,61],[59,60],[58,59],[57,58],[56,57],[55,56],[54,55],[53,54],[52,53],[51,52],[50,51],[49,50],[48,49],[47,48],[46,47],[45,46],[44,45],[43,44],[42,43],[41,42],[40,41],[39,40],[38,39],[37,38],[36,37],[35,36],[34,35],[33,34],[32,33],[31,32],[30,31],[29,30],[28,29],[27,28],[26,27],[25,26],[24,25],[23,24],[22,23],[21,22],[20,21],[19,20],[18,19],[17,18],[16,17],[15,16],[14,15],[13,14],[12,13],[11,12],[10,11],[9,10],[8,9],[7,8],[6,7],[5,6],[4,5],[3,4],[2,3],[1,2],[0,1]]],["LongBench v2",200,[[11,24]]],["AppWorld dev",57,[[1,13]]]], host=document.getElementById('results'), slider=document.getElementById('accuracy');
+function span(a,b,style){return a===b?style(a):style(a)+' to '+style(b)}
+function signed(v){return (v<0?'−':v>0?'+':'')+Math.abs(v/100).toFixed(2).replace(/\.?0+$/,'')}
+function paint(){
+ const q=Number(slider.value);document.getElementById('value').textContent=q+'%';host.replaceChildren();
+ for(const [name,n,pairs] of panels){
+  const ds=pairs.map(([a,b])=>a+b),needs=pairs.map(([a,b])=>100*b/(a+b)),extra=pairs.map(([a,b])=>q*(a+b)-100*b);
+  const min=Math.min(...needs),max=Math.max(...needs),lo=Math.min(...extra),hi=Math.max(...extra);
+  const item=document.createElement('div');item.className='item';
+  item.innerHTML='<div><strong></strong><small></small></div><div class="middle"><div class="bar" aria-hidden="true"><i class="track"></i><i class="dots"></i><i class="q"></i></div><div class="val"></div></div><div class="read"><strong></strong><small></small></div>';
+  item.querySelector('strong').textContent=name;
+  item.querySelector('small').textContent=span(Math.min(...ds),Math.max(...ds),String)+' of '+n+' differ';
+  const dot=item.querySelector('.dots');dot.classList.add(max===min?'one':'many');dot.style.left=min+'%';dot.style.width=(max-min)+'%';
+  item.querySelector('.q').style.left='calc('+q+'% - 1px)';item.querySelector('.val').textContent=span(min,max,v=>v.toFixed(2)+'%');
+  const out=item.querySelector('.read strong');out.textContent=span(lo,hi,signed);out.className=lo>0?'green':hi<0?'red':'';
+  item.querySelector('.read small').textContent=lo>0?'more solves':hi<0?'fewer solves':lo===hi?'break even':'depends on overlap';
+  host.append(item);
+ }
+}
+slider.addEventListener('input',paint);paint();
+</script></body></html>

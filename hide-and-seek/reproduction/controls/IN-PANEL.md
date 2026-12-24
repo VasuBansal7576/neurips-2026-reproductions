@@ -1,0 +1,7 @@
+# Does repetition across panels affect the training comparison?
+
+After seeing the between-panel matches, check the one panel actually used for training. The separate runs have not yet returned any trained scores. This is a provenance diagnostic, with no impact on membership, training, calibration or the primary verdict.
+
+Stream the one public, revision-pinned 409,241,600-byte HnS-labelled four-action archive through a private digest check. Verify its SHA-256, the numeric array header, ZIP CRC, all episode offsets and alignment against the two already recovered index sources. Hash entire pooled trajectories, their first window, their first ten windows and their first 25 windows (100 actions). Each prefix is available for every episode. Check all pairs of records within the panel, and all pairs of roles within each partition. Record cross-role pair counts and unique counts, keeping all input values, individual fingerprints and IDs out of public outputs. Also check how many individual windows match across different episodes, irrespective of their position.
+
+Only exact byte identity on this external pooled stream is tested. Identical prefixes are compatible with repeated starts and do not establish contamination. Lack of exact matches would not rule out related trajectories. The inputs used by the fits are separately reduced from action-level vectors. The pooled archive checks how representative that reduction is.

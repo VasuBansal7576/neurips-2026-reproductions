@@ -1,0 +1,11 @@
+# Supplemental integration test · design before execution
+
+The core reproduction and LeaseBench simulation are frozen. An upstream private integration smoke test at a pre-action checkpoint informed this separate engineering test. No upstream outputs are part of these results.
+
+Can a real persisted workflow replay the same logical decision yet commit a repeated effect? Does suppressing duplicates by itself guarantee validity at handoff?
+
+Use a local LangGraph StateGraph, synchronous SQLite checkpoints and a separate SQLite receiver. No inference or dispatch. Four integer opportunities, one logical write request, lease length two including the commit tick. Compare eager (request at tick 1) with gate (first eligible tick 3). Each workflow is deterministic and a fresh process resumes after a forced exit. Hold the logical request ID stable across retries. The receiver either accepts every request or suppresses repeated IDs. Every first attempt is accepted.
+
+Cross the two policies, two receiver semantics and four interventions. Control is uninterrupted. Cut just before the receiver, immediately after its transaction commits but before the node returns, or after the node result is checkpointed. Exit the process without unwinding. Resume on the same thread ID, without advancing logical time for recovery. Use a fresh checkpoint and ledger per cell. Compare the recovered logical events against uninterrupted events. Verify against LeaseBench replay for logical validity only. Count physical commits from the independent receiver ledger. Surface divergence between these two views explicitly. No estimated crash frequencies or reliability claims.
+
+Expected outcomes are one logical acceptance per cell, two physical commits only in the unprotected post-commit/pre-checkpoint cut, exactly one commit otherwise. The receipt should be valid at tick 4 only under gate. A different result, missing cut evidence or pending-work mismatch fails the test. Preserve every failed attempt and raw ledger row. Limits include fixed logical time, perfect knowledge of acknowledgments after recovery, local SQLite semantics, a single retry, no live service and no model calls. This test cannot rank frameworks.

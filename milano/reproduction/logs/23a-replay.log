@@ -1,0 +1,26 @@
+Isolated Python -I -S 3.12.12 NumPy 2.2.6 script reproduction/reproduce.py args ['replay']
+PASS seed 21, 3000 permutations, 4633.284 s matching, maximum Sinkhorn error 1.3e-10
+PASS seed 42, 3000 permutations, 4580.799 s matching, maximum Sinkhorn error 1.78e-10
+PASS seed 63, 3000 permutations, 4832.860 s matching, maximum Sinkhorn error 1.75e-10
+cfm
+  21    rho 0.86488438    inside    6/25400 = 0.02362205%    outside square 82
+  42    rho 0.86895230    inside    8/25400 = 0.03149606%    outside square 88
+  63    rho 0.86746022    inside    6/25400 = 0.02362205%    outside square 62
+  rho          reported 0.865000 ± 0.001000   measured 0.867099 ± 0.001680   compatible True
+  inside_pct   reported 0.011000 ± 0.010000   measured 0.026247 ± 0.003712   compatible False
+warp
+  21    rho 0.79717728    inside  236/25600 = 0.92187500%    outside square 0
+  42    rho 0.81332778    inside  130/25600 = 0.50781250%    outside square 0
+  63    rho 0.77613407    inside  172/25600 = 0.67187500%    outside square 0
+  rho          reported 0.690000 ± 0.040000   measured 0.795546 ± 0.015228   compatible False
+  inside_pct   reported 9.110000 ± 1.400000   measured 0.700521 ± 0.170250   compatible False
+rho_gain 0.07155259, combined SD 0.01532042, positive pairs 3/3, descriptive interval [0.02644360249587998, 0.11666158629437193]
+reduction_pp 0.67427411, combined SD 0.17029003, positive pairs 3/3, descriptive interval [0.1472185816928825, 1.2013296466535741]
+16 new angles, warp    rho [0.781253, 0.904547]    inside [0.468750, 1.078125]%    zero-hit 0/16
+16 new angles, cfm-21    rho [0.833987, 0.909105]    inside [0.000000, 0.031496]%    zero-hit 1/16
+16 new angles, cfm-42    rho [0.833067, 0.907308]    inside [0.000000, 0.039370]%    zero-hit 2/16
+16 new angles, cfm-63    rho [0.837055, 0.908536]    inside [0.000000, 0.047244]%    zero-hit 1/16
+Directional support True joint verdict inconclusive
+PASS secondary equal-excursion comparisons on all saved angle draws
+PASS all native scores, training logs, controls, model files and decision fields
+Imported third-party code restricted to NumPy

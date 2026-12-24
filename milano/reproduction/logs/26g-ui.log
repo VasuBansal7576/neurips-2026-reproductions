@@ -1,0 +1,16 @@
+Local offline browser 158.0.8127.109
+Native viewer initial ['0.8649', '0.0236%', '0.7972', '0.9219%'] 9 traces checked · SHA-256 + scores
+Screen 1350 890 extent, map and metric [1350, 3441, 349, 814.09375]
+Screen 1024 770 extent, map and metric [1024, 3289, 274, 725.4375]
+Screen 768 1024 extent, map and metric [768, 3787, 223, 761.546875]
+Screen 390 844 extent, map and metric [390, 4607, 163, 1026.40625]
+Screen 320 690 extent, map and metric [320, 4957, 128, 1050.65625]
+PASS lossless native CSV cfm 21 25400 hits 6 outside 82
+Traceback (most recent call last):
+  File "[study]/reproduction/tests/check_ui.py", line 147, in <module>
+    if __name__=="__main__":check()
+                            ^^^^^^^
+  File "[study]/reproduction/tests/check_ui.py", line 61, in check
+    assert stream.hexdigest() == record["pos_sha256_le"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

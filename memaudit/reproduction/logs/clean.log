@@ -1,0 +1,73 @@
+3.12.12 (main, Jan 14 2026, 23:36:32) [Clang 21.1.4 ] Darwin arm64
+test_clipping (test_model.Verification.test_clipping) ... ok
+test_corruption (test_model.Verification.test_corruption) ... ok
+test_independent_product (test_model.Verification.test_independent_product) ... ok
+test_orders (test_model.Verification.test_orders) ... ok
+test_zero_budget (test_model.Verification.test_zero_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.263s
+
+OK
+complete 50 packages
+complete 100 packages
+complete 150 packages
+complete 200 packages
+complete 250 packages
+complete 300 packages
+complete 350 packages
+complete 400 packages
+complete 450 packages
+complete 500 packages
+187 tied alternate witnesses
+mean all candidate cost 81.534 mapped [1, 2, 4, 8, 16]
+2 opt 1.0 2.0 0.0
+2 oracle_gvt 1.0 2.0 0.0
+2 density_only 0.263682 0.0 0.0
+2 no_tombstone_opt 0.522619 0.0 1.0
+2 fact_only 0.522619 0.0 1.0
+2 summary_only 0.0 0.0 0.0
+2 recency_raw 0.0 0.0 0.0
+2 drop_marker 0.522619 0.0 1.0
+2 drop_joint 1.0 2.0 0.0
+2 global_density 1.0 2.0 0.0
+2 gated_density 1.0 2.0 0.0
+2 value 0.263682 0.0 0.0
+4 opt 1.0 2.0 1.0
+4 oracle_gvt 0.996827 2.0 1.0
+4 density_only 0.349371 0.0 0.0
+4 no_tombstone_opt 0.653923 0.0 2.0
+4 fact_only 0.653923 0.0 2.0
+4 summary_only 0.511097 0.75 0.75
+4 recency_raw 0.021875 0.0 0.0
+4 drop_marker 0.682853 0.896 1.104
+4 drop_joint 0.851047 2.0 0.0
+4 global_density 0.851047 2.0 0.0
+4 gated_density 0.768432 2.0 0.0
+4 value 0.349371 0.0 0.0
+8 opt 1.0 2.0 2.0
+8 oracle_gvt 0.958335 2.0 1.704
+8 density_only 0.361237 0.0 0.0
+8 no_tombstone_opt 0.689101 0.51 1.83
+8 fact_only 0.67835 0.0 2.0
+8 summary_only 0.656571 1.5 1.5
+8 recency_raw 0.318486 0.45 1.0
+8 drop_marker 1.0 2.0 2.0
+8 drop_joint 0.783971 1.98 0.02
+8 global_density 0.783971 2.0 0.0
+8 gated_density 0.783971 2.0 0.0
+8 value 0.351733 0.484 0.0
+16 opt 1.0 2.0 2.0
+16 oracle_gvt 0.985134 2.0 2.0
+16 density_only 0.651683 2.0 0.0
+16 no_tombstone_opt 0.814757 1.5 1.5
+16 fact_only 0.649294 0.0 2.0
+16 summary_only 0.690625 1.5 1.5
+16 recency_raw 0.520118 0.9 2.0
+16 drop_marker 1.0 2.0 2.0
+16 drop_joint 0.814757 1.5 1.5
+16 global_density 0.651683 2.0 0.0
+16 gated_density 0.651683 2.0 0.0
+16 value 0.373736 0.36 0.0
+[{'budget': 2, 'orders': 1260, 'hist': [1260, 0, 0], 'min': 0.0333165995872033, 'mean': 0.132648173374613, 'max': 0.2947082077743378, 'delta': -0.13103359477124182, 'ci_delta': [-0.13379048995036613, -0.12799654331908203]}, {'budget': 2, 'orders': 35, 'hist': [35, 0, 0], 'min': 0.0333165995872033, 'mean': 0.13204452896948252, 'max': 0.2636817681458548, 'delta': -0.1316372391763723, 'ci_delta': [-0.1335079748390584, -0.12956793355938867]}, {'budget': 4, 'orders': 1260, 'hist': [1140, 0, 120], 'min': 0.04374995814913056, 'mean': 0.23472946027201527, 'max': 0.6794152926052237, 'delta': -0.11464142566962929, 'ci_delta': [-0.1168712545837669, -0.11236540036743649]}, {'budget': 4, 'orders': 35, 'hist': [25, 0, 10], 'min': 0.19499857909140667, 'mean': 0.3554565410739598, 'max': 0.6794152926052237, 'delta': 0.0060856551323152505, 'ci_delta': [0.00396406949882814, 0.008263794727440066]}, {'budget': 8, 'orders': 1260, 'hist': [576, 0, 684], 'min': 0.24732300936708854, 'mean': 0.4637071905909848, 'max': 0.6958669862614166, 'delta': 0.10246999243765671, 'ci_delta': [0.10097387703441645, 0.10403179851548783]}, {'budget': 8, 'orders': 35, 'hist': [4, 0, 31], 'min': 0.3612371981533281, 'mean': 0.6088413941379012, 'max': 0.68377686785195, 'delta': 0.24760419598457303, 'ci_delta': [0.2454237998331992, 0.24987821092982374]}, {'budget': 16, 'orders': 1260, 'hist': [0, 0, 1260], 'min': 0.6516826576432163, 'mean': 0.6516826576432163, 'max': 0.6516826576432163, 'delta': 0.0, 'ci_delta': [0.0, 0.0]}, {'budget': 16, 'orders': 35, 'hist': [0, 0, 35], 'min': 0.6516826576432163, 'mean': 0.6516826576432163, 'max': 0.6516826576432163, 'delta': 0.0, 'ci_delta': [0.0, 0.0]}]
+PASS, elapsed seconds 54.95503816683777

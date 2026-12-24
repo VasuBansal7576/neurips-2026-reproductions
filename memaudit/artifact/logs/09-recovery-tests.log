@@ -1,0 +1,11 @@
+test_contradiction (test_recovery.Recovery.test_contradiction) ... ok
+test_eviction (test_recovery.Recovery.test_eviction) ... ok
+test_exhaustive (test_recovery.Recovery.test_exhaustive) ... ok
+test_minimal (test_recovery.Recovery.test_minimal) ... ok
+test_prefix_only (test_recovery.Recovery.test_prefix_only) ... ok
+test_timing (test_recovery.Recovery.test_timing) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.313s
+
+OK

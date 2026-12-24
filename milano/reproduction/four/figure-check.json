@@ -1,0 +1,664 @@
+[
+  {
+    "page": 46,
+    "pixel_sha256": "af7749589f8901ea31b52fc39f8b9f0a8bfb47f5483e6f3081feea99ef1fa09b",
+    "scores": [
+      {
+        "distance": 3,
+        "matches": 15077,
+        "path": "nov_four_21",
+        "pixels": 15140,
+        "points": 3109,
+        "reverse": 3109,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 5236,
+        "path": "nov_four_42",
+        "pixels": 15140,
+        "points": 3114,
+        "reverse": 1443,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 6138,
+        "path": "nov_four_63",
+        "pixels": 15140,
+        "points": 3069,
+        "reverse": 1805,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 6620,
+        "path": "nov_plain_21",
+        "pixels": 15140,
+        "points": 2552,
+        "reverse": 1464,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 4909,
+        "path": "nov_plain_42",
+        "pixels": 15140,
+        "points": 2510,
+        "reverse": 1112,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 4975,
+        "path": "nov_plain_63",
+        "pixels": 15140,
+        "points": 2599,
+        "reverse": 1350,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 8444,
+        "path": "both_four_21",
+        "pixels": 15140,
+        "points": 3151,
+        "reverse": 2156,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 4503,
+        "path": "both_four_42",
+        "pixels": 15140,
+        "points": 3169,
+        "reverse": 1284,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 5727,
+        "path": "both_four_63",
+        "pixels": 15140,
+        "points": 3090,
+        "reverse": 1615,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 5504,
+        "path": "both_plain_21",
+        "pixels": 15140,
+        "points": 2622,
+        "reverse": 1397,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 3903,
+        "path": "both_plain_42",
+        "pixels": 15140,
+        "points": 2612,
+        "reverse": 994,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 4415,
+        "path": "both_plain_63",
+        "pixels": 15140,
+        "points": 2636,
+        "reverse": 1188,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 13089,
+        "path": "nov_four_21",
+        "pixels": 13140,
+        "points": 3109,
+        "reverse": 3109,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 4593,
+        "path": "nov_four_42",
+        "pixels": 13140,
+        "points": 3114,
+        "reverse": 1398,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 5332,
+        "path": "nov_four_63",
+        "pixels": 13140,
+        "points": 3069,
+        "reverse": 1771,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 5756,
+        "path": "nov_plain_21",
+        "pixels": 13140,
+        "points": 2552,
+        "reverse": 1441,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 4334,
+        "path": "nov_plain_42",
+        "pixels": 13140,
+        "points": 2510,
+        "reverse": 1098,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 4326,
+        "path": "nov_plain_63",
+        "pixels": 13140,
+        "points": 2599,
+        "reverse": 1332,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 7327,
+        "path": "both_four_21",
+        "pixels": 13140,
+        "points": 3151,
+        "reverse": 2128,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 3917,
+        "path": "both_four_42",
+        "pixels": 13140,
+        "points": 3169,
+        "reverse": 1256,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 4943,
+        "path": "both_four_63",
+        "pixels": 13140,
+        "points": 3090,
+        "reverse": 1586,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 4768,
+        "path": "both_plain_21",
+        "pixels": 13140,
+        "points": 2622,
+        "reverse": 1374,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 3383,
+        "path": "both_plain_42",
+        "pixels": 13140,
+        "points": 2612,
+        "reverse": 972,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 3857,
+        "path": "both_plain_63",
+        "pixels": 13140,
+        "points": 2636,
+        "reverse": 1168,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 11265,
+        "path": "nov_four_21",
+        "pixels": 11313,
+        "points": 3109,
+        "reverse": 3109,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 3958,
+        "path": "nov_four_42",
+        "pixels": 11313,
+        "points": 3114,
+        "reverse": 1352,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 4537,
+        "path": "nov_four_63",
+        "pixels": 11313,
+        "points": 3069,
+        "reverse": 1740,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 4893,
+        "path": "nov_plain_21",
+        "pixels": 11313,
+        "points": 2552,
+        "reverse": 1414,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 3744,
+        "path": "nov_plain_42",
+        "pixels": 11313,
+        "points": 2510,
+        "reverse": 1079,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 3717,
+        "path": "nov_plain_63",
+        "pixels": 11313,
+        "points": 2599,
+        "reverse": 1308,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 6259,
+        "path": "both_four_21",
+        "pixels": 11313,
+        "points": 3151,
+        "reverse": 2112,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 3354,
+        "path": "both_four_42",
+        "pixels": 11313,
+        "points": 3169,
+        "reverse": 1221,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 4158,
+        "path": "both_four_63",
+        "pixels": 11313,
+        "points": 3090,
+        "reverse": 1559,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 4049,
+        "path": "both_plain_21",
+        "pixels": 11313,
+        "points": 2622,
+        "reverse": 1338,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 2872,
+        "path": "both_plain_42",
+        "pixels": 11313,
+        "points": 2612,
+        "reverse": 947,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 3361,
+        "path": "both_plain_63",
+        "pixels": 11313,
+        "points": 2636,
+        "reverse": 1155,
+        "threshold": 44
+      }
+    ],
+    "source": "paper.pdf"
+  },
+  {
+    "page": 50,
+    "pixel_sha256": "af7749589f8901ea31b52fc39f8b9f0a8bfb47f5483e6f3081feea99ef1fa09b",
+    "scores": [
+      {
+        "distance": 3,
+        "matches": 15077,
+        "path": "nov_four_21",
+        "pixels": 15140,
+        "points": 3109,
+        "reverse": 3109,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 5236,
+        "path": "nov_four_42",
+        "pixels": 15140,
+        "points": 3114,
+        "reverse": 1443,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 6138,
+        "path": "nov_four_63",
+        "pixels": 15140,
+        "points": 3069,
+        "reverse": 1805,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 6620,
+        "path": "nov_plain_21",
+        "pixels": 15140,
+        "points": 2552,
+        "reverse": 1464,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 4909,
+        "path": "nov_plain_42",
+        "pixels": 15140,
+        "points": 2510,
+        "reverse": 1112,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 4975,
+        "path": "nov_plain_63",
+        "pixels": 15140,
+        "points": 2599,
+        "reverse": 1350,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 8444,
+        "path": "both_four_21",
+        "pixels": 15140,
+        "points": 3151,
+        "reverse": 2156,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 4503,
+        "path": "both_four_42",
+        "pixels": 15140,
+        "points": 3169,
+        "reverse": 1284,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 5727,
+        "path": "both_four_63",
+        "pixels": 15140,
+        "points": 3090,
+        "reverse": 1615,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 5504,
+        "path": "both_plain_21",
+        "pixels": 15140,
+        "points": 2622,
+        "reverse": 1397,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 3903,
+        "path": "both_plain_42",
+        "pixels": 15140,
+        "points": 2612,
+        "reverse": 994,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 4415,
+        "path": "both_plain_63",
+        "pixels": 15140,
+        "points": 2636,
+        "reverse": 1188,
+        "threshold": 20
+      },
+      {
+        "distance": 3,
+        "matches": 13089,
+        "path": "nov_four_21",
+        "pixels": 13140,
+        "points": 3109,
+        "reverse": 3109,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 4593,
+        "path": "nov_four_42",
+        "pixels": 13140,
+        "points": 3114,
+        "reverse": 1398,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 5332,
+        "path": "nov_four_63",
+        "pixels": 13140,
+        "points": 3069,
+        "reverse": 1771,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 5756,
+        "path": "nov_plain_21",
+        "pixels": 13140,
+        "points": 2552,
+        "reverse": 1441,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 4334,
+        "path": "nov_plain_42",
+        "pixels": 13140,
+        "points": 2510,
+        "reverse": 1098,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 4326,
+        "path": "nov_plain_63",
+        "pixels": 13140,
+        "points": 2599,
+        "reverse": 1332,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 7327,
+        "path": "both_four_21",
+        "pixels": 13140,
+        "points": 3151,
+        "reverse": 2128,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 3917,
+        "path": "both_four_42",
+        "pixels": 13140,
+        "points": 3169,
+        "reverse": 1256,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 4943,
+        "path": "both_four_63",
+        "pixels": 13140,
+        "points": 3090,
+        "reverse": 1586,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 4768,
+        "path": "both_plain_21",
+        "pixels": 13140,
+        "points": 2622,
+        "reverse": 1374,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 3383,
+        "path": "both_plain_42",
+        "pixels": 13140,
+        "points": 2612,
+        "reverse": 972,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 3857,
+        "path": "both_plain_63",
+        "pixels": 13140,
+        "points": 2636,
+        "reverse": 1168,
+        "threshold": 32
+      },
+      {
+        "distance": 3,
+        "matches": 11265,
+        "path": "nov_four_21",
+        "pixels": 11313,
+        "points": 3109,
+        "reverse": 3109,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 3958,
+        "path": "nov_four_42",
+        "pixels": 11313,
+        "points": 3114,
+        "reverse": 1352,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 4537,
+        "path": "nov_four_63",
+        "pixels": 11313,
+        "points": 3069,
+        "reverse": 1740,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 4893,
+        "path": "nov_plain_21",
+        "pixels": 11313,
+        "points": 2552,
+        "reverse": 1414,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 3744,
+        "path": "nov_plain_42",
+        "pixels": 11313,
+        "points": 2510,
+        "reverse": 1079,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 3717,
+        "path": "nov_plain_63",
+        "pixels": 11313,
+        "points": 2599,
+        "reverse": 1308,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 6259,
+        "path": "both_four_21",
+        "pixels": 11313,
+        "points": 3151,
+        "reverse": 2112,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 3354,
+        "path": "both_four_42",
+        "pixels": 11313,
+        "points": 3169,
+        "reverse": 1221,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 4158,
+        "path": "both_four_63",
+        "pixels": 11313,
+        "points": 3090,
+        "reverse": 1559,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 4049,
+        "path": "both_plain_21",
+        "pixels": 11313,
+        "points": 2622,
+        "reverse": 1338,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 2872,
+        "path": "both_plain_42",
+        "pixels": 11313,
+        "points": 2612,
+        "reverse": 947,
+        "threshold": 44
+      },
+      {
+        "distance": 3,
+        "matches": 3361,
+        "path": "both_plain_63",
+        "pixels": 11313,
+        "points": 2636,
+        "reverse": 1155,
+        "threshold": 44
+      }
+    ],
+    "source": "er-conference.pdf"
+  }
+]

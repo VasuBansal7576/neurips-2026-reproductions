@@ -1,0 +1,9 @@
+Validated 20,000 labels and 240 snapshots, maximum independent vs worker loss difference 4.089701182152794e-07
+Random 1.23324 0.30869
+Uncertainty 0.94407 0.08847
+Progress 1.24066 0.147
+Inferred 5.3548 0.14863
+Hard-Oracle 0.89135 0.03323
+WAV 0.96183 0.06661
+Fixed 9.86368 0.99065
+RLIR 1.10762 0.14904

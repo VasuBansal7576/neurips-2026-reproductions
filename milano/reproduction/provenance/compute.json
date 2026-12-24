@@ -1,0 +1,359 @@
+{
+  "as_of_utc": "2026-12-12T03:00:09.850219+00:00",
+  "basis": "Hourly provider workspace report, restricted to the seven attached apps in the private receipts. Identifiers and unrelated usage excluded.",
+  "cash_usd": 0.0,
+  "environment": {
+    "cuda": "12.8",
+    "deterministic": true,
+    "device": "cuda",
+    "hardware": "NVIDIA L4",
+    "packages": {
+      "POT": "0.9.6.post1",
+      "numpy": "2.2.6",
+      "scipy": "1.18.1",
+      "torch": "2.8.0"
+    },
+    "precision": "float32, TF32 off",
+    "python": "3.12.16",
+    "torch_threads": 1
+  },
+  "forecast": {
+    "cpu_provision": 1.302095,
+    "cpu_s_per_seed": 6313.8724207258065,
+    "cpu_seconds_per_update": 2.0046241402419356,
+    "estimate_main_compute": 0.9035121343133975,
+    "gpu_provision_per_seed": 0.9137633333333334,
+    "gpu_s_per_seed": 649.3706634904523,
+    "gpu_seconds_per_update": 0.1819664684354841,
+    "pilot_provision": 0.9289266666666667,
+    "total_provision": 4.972311666666667
+  },
+  "gross_credit_usd": 0.67159854,
+  "jobs": [
+    {
+      "active_tasks": 0,
+      "client_wall_s": 225.56974506378174,
+      "code_sha256": {
+        "experiment.py": "01e9f3dee534823e5773a29ba0bbc5b869471d555a33a993bafd28c23f5febc5",
+        "gpu.lock": "1a1a9aceac9c92464b8e5ca7543c37101d3386db6f589cbcda07ae2cd43a3f28",
+        "learn.py": "3e0e575b667318c14c0aff5629537cd52c8456cab71ccf1bb0b1ed0de5c69b02",
+        "milano.py": "11dda9c4292c088be5eb486be0dc39412823a1a2b7100d724abba84096b38c6e",
+        "score.py": "48fbe21e4c2edc4396bde8c40cb7d55dcd4a7a5558f1848d0ca6ea5f826cb0e8",
+        "warp.py": "67e1f37547bedf078052dd2a14cd471f8ac015789c9243917e663bf748b4acd2"
+      },
+      "completed": false,
+      "conservative_provision_usd": 0.46446333333333334,
+      "end_utc": "2026-12-12T00:38:08.519181+00:00",
+      "in_final_recent_list": false,
+      "last_seen_utc": "2026-12-12T02:28:36.143105+00:00",
+      "log": "logs/05-pilot.log",
+      "log_sha256": "7e075bcc3d3272272133a18d920dd5a90c349637ca37009b47851608fbdcd177",
+      "post_exit_observations": 5,
+      "preflight_checked_utc": "2026-12-12T00:34:22.946596+00:00",
+      "provider_credits_usd": 0.02393528,
+      "rates_usd": {
+        "cpu_hour_cost": 0.0473,
+        "egress_gib_cost": 0.04,
+        "gpu_hour_cost_l4": 0.74,
+        "mem_gib_hour_cost": 0.008
+      },
+      "resources_usd": {
+        "CPU": 0.00531735,
+        "L4": 0.0173168,
+        "Memory": 0.00084883,
+        "Network Egress": 0.0004523
+      },
+      "stage": "Pilot A",
+      "start_utc": "2026-12-12T00:34:22.949436+00:00",
+      "worker_state": "stopped"
+    },
+    {
+      "active_tasks": 0,
+      "client_wall_s": 91.97922015190125,
+      "code_sha256": {
+        "experiment.py": "01e9f3dee534823e5773a29ba0bbc5b869471d555a33a993bafd28c23f5febc5",
+        "gpu.lock": "1a1a9aceac9c92464b8e5ca7543c37101d3386db6f589cbcda07ae2cd43a3f28",
+        "learn.py": "3e0e575b667318c14c0aff5629537cd52c8456cab71ccf1bb0b1ed0de5c69b02",
+        "milano.py": "11dda9c4292c088be5eb486be0dc39412823a1a2b7100d724abba84096b38c6e",
+        "score.py": "48fbe21e4c2edc4396bde8c40cb7d55dcd4a7a5558f1848d0ca6ea5f826cb0e8",
+        "warp.py": "67e1f37547bedf078052dd2a14cd471f8ac015789c9243917e663bf748b4acd2"
+      },
+      "completed": false,
+      "conservative_provision_usd": 0.46446333333333334,
+      "end_utc": "2026-12-12T00:40:26.720669+00:00",
+      "in_final_recent_list": false,
+      "last_seen_utc": "2026-12-12T02:38:21.599847+00:00",
+      "log": "logs/06-pilot-recovery.log",
+      "log_sha256": "e72aab8f9fcc739ec19f16333f7fcd0dfd76799aa4743dc14322cc6a045a47ba",
+      "post_exit_observations": 6,
+      "preflight_checked_utc": "2026-12-12T00:38:54.738811+00:00",
+      "provider_credits_usd": 0.0191336,
+      "rates_usd": {
+        "cpu_hour_cost": 0.0473,
+        "egress_gib_cost": 0.04,
+        "gpu_hour_cost_l4": 0.74,
+        "mem_gib_hour_cost": 0.008
+      },
+      "resources_usd": {
+        "CPU": 0.0011202,
+        "L4": 0.01726674,
+        "Memory": 0.00074667
+      },
+      "stage": "Pilot B",
+      "start_utc": "2026-12-12T00:38:54.741449+00:00",
+      "worker_state": "stopped"
+    },
+    {
+      "active_tasks": 0,
+      "calls": 36,
+      "client_wall_s": 5137.566376924515,
+      "code_sha256": {
+        "coupling_cache.py": "8ab272b99eb30ff9d34046a7e51e586728df1663d1fd6ad405c0196618cc7e60",
+        "experiment.py": "e19110b0c7733052f1d5114964e0100799fe9e8a58e2221748a773314331a6b2",
+        "gpu.lock": "1a1a9aceac9c92464b8e5ca7543c37101d3386db6f589cbcda07ae2cd43a3f28",
+        "learn.py": "a7e1897446edc14551d6c77af9e440c7f63d47fa7aa3cd99f021190c53bfb865",
+        "milano.py": "11dda9c4292c088be5eb486be0dc39412823a1a2b7100d724abba84096b38c6e",
+        "score.py": "48fbe21e4c2edc4396bde8c40cb7d55dcd4a7a5558f1848d0ca6ea5f826cb0e8",
+        "warp.py": "67e1f37547bedf078052dd2a14cd471f8ac015789c9243917e663bf748b4acd2"
+      },
+      "completed": true,
+      "conservative_provision_usd": 1.302095,
+      "end_utc": "2026-12-12T02:08:16.481368+00:00",
+      "in_final_recent_list": true,
+      "last_seen_utc": "2026-12-12T03:00:16.329429+00:00",
+      "log": "logs/10-cpu.log",
+      "log_sha256": "facf7f3e669c10c1d3638520f19110e0884ef8867debc9125e2877818f500a7e",
+      "outputs_sha256": {
+        "block-21-0000.npz": "4493914e252ed7ca51d7e273a1c8b94367b7f488e56be48b5b63d0dbe9e7076b",
+        "block-21-0250.npz": "9a70768183704e491941eb3af01b087754bfbb90685c5c333bfe4ed72c2d4b62",
+        "block-21-0500.npz": "3363acc9e97019b18fbdb6697bbb5bbb97ae7ad233f3218e5f64795c29769b4e",
+        "block-21-0750.npz": "deb37a090ce87c09fbc426860274437eb2f689b4063ccfd92815f6a112400f34",
+        "block-21-1000.npz": "1c3a8bae23c03feae26e7dda374dfcc26d2965cf60f07cc2316e76e81c60888d",
+        "block-21-1250.npz": "dc62c804bb082629044fab2184469cd280ecb87910975416859a64faa6b8b4f6",
+        "block-21-1500.npz": "526da89e5e99d22bbdb4b9c71ee9e464fbe58bf981a7b6a7dcc7fd0674eac52c",
+        "block-21-1750.npz": "936ca1b5caa0ee0b9703fba4674a468de139d0fef001a17e844848ac324a4aea",
+        "block-21-2000.npz": "e4c2f50e828c6500e43a48fcb22e40710c9b380fff7127caa5d2a32ed3d3dc29",
+        "block-21-2250.npz": "c7f474e0c517762021715f9e3751619ebb089ff55c8773e67a5a6bf4637b9a46",
+        "block-21-2500.npz": "b77736aa81e4282afbfc3e4531a2d017431b8cc681b5b54c81ae4d17d6ae6ffc",
+        "block-21-2750.npz": "11c4b7b57083e506672ae05b615b993b72e7a275a723818db20628066d7ef0c4",
+        "block-42-0000.npz": "263a502bdbeb5f48acd356cf2f81c4c5633c891130892dae2de4323727b1a906",
+        "block-42-0250.npz": "dd1452714923969df0b9fc22b207f58e50a82855726f23b619c5a5bca230c290",
+        "block-42-0500.npz": "62a19de51e149a420064e797c59c98ace1b26ebcd25b88f3e974c7881ede3a34",
+        "block-42-0750.npz": "ec062231125f23fe97ba7ddbc0273a64c0998972f3d5b73d5ea7c0c2c61b9ddf",
+        "block-42-1000.npz": "071170003248a4a38a1533a2da9e43ab5843ccab344d7ff2075f5913cb59c122",
+        "block-42-1250.npz": "73387cd14546b63a7edfeb92420a83413642fb1374df6c481dd05fdcf3fd9058",
+        "block-42-1500.npz": "602cef3c8b82f754f468ba42c5a6b0bc0c6c69ed2f277f20e2f4d945559acbec",
+        "block-42-1750.npz": "51878960874109b6a92e9a2abf342c805988582a711d14b45b36c5b111e9e798",
+        "block-42-2000.npz": "695cd819033f4e6891a89ddc3451154fc144b2ed4d68a18d764a5760377b7b2a",
+        "block-42-2250.npz": "57c812803b2829b0fc3522918d68366b33b6d3ede0304992f42c16118dd7fbd1",
+        "block-42-2500.npz": "62d749d457de49e34b24dd06b5187475596b44c3ff5afc93df3d1011632deb98",
+        "block-42-2750.npz": "bb1b10a6d73ffea4d0e551ee8427607d4a529047d79942c2afa59b8698833bda",
+        "block-63-0000.npz": "bdd5d0e6b9ada9c51de7cc92cb6b29cbc4e5d02d08b819aa207d84b2850a71c1",
+        "block-63-0250.npz": "c031ce92a9433d29d82472727833458ebb004e8fee655b980a272d033d78215b",
+        "block-63-0500.npz": "a7ac60564d8b599c1a1bb43ee71b6ba9b53879a395d6f4d66b425be5416af864",
+        "block-63-0750.npz": "7f4d917d0b6827007be292ab8c6290e2692e494615b81e6a6ec0f677fd5f0326",
+        "block-63-1000.npz": "20e405222be3e4d97e6a7342df2ec3f1663543ccf5ed309653cf956eb299bfe0",
+        "block-63-1250.npz": "1267e60d65eb3d04d4a94365ce5faf9b64ca35f6272f8dbaf8a9e93708eb8b3e",
+        "block-63-1500.npz": "71787e7ed3d5799bcebe848d6549539e8b76fde469aef6a76d78badff93987ee",
+        "block-63-1750.npz": "0ed4acce0c3f464a77aa021d06cc0d88311ace3c98b7e5fbe061c7f6dcff5c15",
+        "block-63-2000.npz": "731986ae6e81b800f5faab454286084d2873dc9afb73639142d396d3e722fc05",
+        "block-63-2250.npz": "b8c1b58455fce31074c37c7dbe8a2c02eb500ff11ec5f6865ea792da524dc575",
+        "block-63-2500.npz": "2d24324844823171d973e9456f7072837591d7e0252ef3fe69a22089a6534731",
+        "block-63-2750.npz": "72ec4d67c398e90fd6440c17fa1f11a50b618dd29901a00380eebd37983e6443"
+      },
+      "post_exit_observations": 6,
+      "preflight_checked_utc": "2026-12-12T00:42:38.911175+00:00",
+      "provider_credits_usd": 0.23988169,
+      "rates_usd": {
+        "cpu_hour_cost": 0.0473,
+        "egress_gib_cost": 0.04,
+        "gpu_hour_cost_l4": 0.74,
+        "mem_gib_hour_cost": 0.008
+      },
+      "resources_usd": {
+        "CPU": 0.18958366,
+        "Memory": 0.04920916,
+        "Network Egress": 0.00108887
+      },
+      "stage": "Assignment blocks",
+      "start_utc": "2026-12-12T00:42:38.914991+00:00",
+      "worker_state": "stopped"
+    },
+    {
+      "active_tasks": 0,
+      "client_wall_s": 292.1689872741699,
+      "code_sha256": {
+        "activity.py": "d1710e0b20aa907ed830d0ed0654e59f566f0aaef64737d5dd5c310d09974232"
+      },
+      "completed": true,
+      "conservative_provision_usd": 0.18344,
+      "end_utc": "2026-12-12T00:50:42.477100+00:00",
+      "in_final_recent_list": false,
+      "last_seen_utc": "2026-12-12T02:42:08.711347+00:00",
+      "log": "logs/12-activity-remote.log",
+      "log_sha256": "65b6bbb41f8341d462c7f6ff272390ea45776a17c67ea5376bf488a8ea38b7e0",
+      "manifest_sha256": "ea8e8a7fc126f545d70018c772e147dbf941a8d7635d06a09545a4ab607ab148",
+      "post_exit_observations": 7,
+      "preflight_checked_utc": "2026-12-12T00:45:50.305960+00:00",
+      "provider_credits_usd": 0.00461075,
+      "rates_usd": {
+        "cpu_hour_cost": 0.0473,
+        "egress_gib_cost": 0.04,
+        "gpu_hour_cost_l4": 0.74,
+        "mem_gib_hour_cost": 0.008
+      },
+      "resources_usd": {
+        "CPU": 0.00353446,
+        "Memory": 0.00090333,
+        "Network Egress": 0.00017296
+      },
+      "stage": "Source audit",
+      "start_utc": "2026-12-12T00:45:50.308113+00:00",
+      "worker_state": "stopped"
+    },
+    {
+      "active_tasks": 0,
+      "calls": 1,
+      "client_wall_s": 588.9651050567627,
+      "code_sha256": {
+        "coupling_cache.py": "8ab272b99eb30ff9d34046a7e51e586728df1663d1fd6ad405c0196618cc7e60",
+        "experiment.py": "e19110b0c7733052f1d5114964e0100799fe9e8a58e2221748a773314331a6b2",
+        "gpu.lock": "1a1a9aceac9c92464b8e5ca7543c37101d3386db6f589cbcda07ae2cd43a3f28",
+        "learn.py": "a7e1897446edc14551d6c77af9e440c7f63d47fa7aa3cd99f021190c53bfb865",
+        "milano.py": "11dda9c4292c088be5eb486be0dc39412823a1a2b7100d724abba84096b38c6e",
+        "score.py": "48fbe21e4c2edc4396bde8c40cb7d55dcd4a7a5558f1848d0ca6ea5f826cb0e8",
+        "warp.py": "67e1f37547bedf078052dd2a14cd471f8ac015789c9243917e663bf748b4acd2"
+      },
+      "completed": true,
+      "conservative_provision_usd": 0.9137633333333334,
+      "end_utc": "2026-12-12T02:18:23.582470+00:00",
+      "in_final_recent_list": true,
+      "last_seen_utc": "2026-12-12T03:00:16.329429+00:00",
+      "log": "logs/20-gpu21.log",
+      "log_sha256": "64fe5d403c8bbe4d27008f737ef618f677665a141a159949042c24f88e3aaf8e",
+      "outputs_sha256": {
+        "cfm-21-fresh.npz": "388948b3405e0c61f1ac729ac612f4ce51f5c28edb915c310d79afc70fac1e06",
+        "cfm-21.npz": "141faabb319e9b413d563a3f4821e3b15262e3603ae16239c72c061557684172",
+        "run-21.json": "5153f9b40e38ec7b214f715424b5a26056246edfc65cd88218e6b67f2eae9de5",
+        "steps-21.jsonl": "d6f844eef7ba52a3cf48dcb68a3c566c187f95e7ce4dca0b738368a0a36c630e",
+        "warp-21.npz": "e7d0ca98497edb4dabd8197845237c19ff868ede175325c21d0b071d7742bc7c",
+        "warp-42.npz": "dce12c429dc8a0ec683d88a7ada726be234bcdb5d0cc82193492d3fe0e84f60d",
+        "warp-63.npz": "e1d48a8a6ef6f175ac688c56ecee045152e073795ad9601f70434650d05f088c",
+        "warp-fresh.npz": "d6a5fcab0f2cff24597d3ff8bb11d71563a4cfa408b4236208d6ec33f8791753",
+        "weights-21.npz": "4ef33a0ceb532b7edbac4cf4d5842ed71e0aa13394c89dea4343d52759913bb0"
+      },
+      "post_exit_observations": 5,
+      "preflight_checked_utc": "2026-12-12T02:08:34.613022+00:00",
+      "provider_credits_usd": 0.12802783,
+      "rates_usd": {
+        "cpu_hour_cost": 0.0473,
+        "egress_gib_cost": 0.04,
+        "gpu_hour_cost_l4": 0.74,
+        "mem_gib_hour_cost": 0.008
+      },
+      "resources_usd": {
+        "CPU": 0.00750998,
+        "L4": 0.11552229,
+        "Memory": 0.00499556
+      },
+      "stage": "Fit 21",
+      "start_utc": "2026-12-12T02:08:34.617365+00:00",
+      "worker_state": "stopped"
+    },
+    {
+      "active_tasks": 0,
+      "calls": 1,
+      "client_wall_s": 575.7418911457062,
+      "code_sha256": {
+        "coupling_cache.py": "8ab272b99eb30ff9d34046a7e51e586728df1663d1fd6ad405c0196618cc7e60",
+        "experiment.py": "e19110b0c7733052f1d5114964e0100799fe9e8a58e2221748a773314331a6b2",
+        "gpu.lock": "1a1a9aceac9c92464b8e5ca7543c37101d3386db6f589cbcda07ae2cd43a3f28",
+        "learn.py": "a7e1897446edc14551d6c77af9e440c7f63d47fa7aa3cd99f021190c53bfb865",
+        "milano.py": "11dda9c4292c088be5eb486be0dc39412823a1a2b7100d724abba84096b38c6e",
+        "score.py": "48fbe21e4c2edc4396bde8c40cb7d55dcd4a7a5558f1848d0ca6ea5f826cb0e8",
+        "warp.py": "67e1f37547bedf078052dd2a14cd471f8ac015789c9243917e663bf748b4acd2"
+      },
+      "completed": true,
+      "conservative_provision_usd": 0.9137633333333334,
+      "end_utc": "2026-12-12T02:28:19.461289+00:00",
+      "in_final_recent_list": true,
+      "last_seen_utc": "2026-12-12T03:00:16.329429+00:00",
+      "log": "logs/21-gpu42.log",
+      "log_sha256": "7dfcffcf676726f657ae1cc3138e20873c989ed587ccd1219e9b68437a3671e5",
+      "outputs_sha256": {
+        "cfm-42-fresh.npz": "a1dfeea5eafcd35848e53f864f1093f8bef8375be07a9dc989b9fa0283f747b9",
+        "cfm-42.npz": "72a31832126a253c9011f8506c3fe36213267d6aac4497804de4287de9f1f404",
+        "run-42.json": "9c53279f22c54c5b608bf1006569f929d545d698d4b25ae3cb2fac1a99c45613",
+        "steps-42.jsonl": "598237d671a829d15ca0b005acec6c032a73ee0633483528e1f2ff8caae3cf9d",
+        "weights-42.npz": "ee1848c8853eaf671d567c9c3b0d3a902bcff1f4642a3099000d275bf8d964c0"
+      },
+      "post_exit_observations": 4,
+      "preflight_checked_utc": "2026-12-12T02:18:43.714270+00:00",
+      "provider_credits_usd": 0.12837713,
+      "rates_usd": {
+        "cpu_hour_cost": 0.0473,
+        "egress_gib_cost": 0.04,
+        "gpu_hour_cost_l4": 0.74,
+        "mem_gib_hour_cost": 0.008
+      },
+      "resources_usd": {
+        "CPU": 0.00743053,
+        "L4": 0.11593327,
+        "Memory": 0.00501333
+      },
+      "stage": "Fit 42",
+      "start_utc": "2026-12-12T02:18:43.719398+00:00",
+      "worker_state": "stopped"
+    },
+    {
+      "active_tasks": 0,
+      "calls": 1,
+      "client_wall_s": 567.9135010242462,
+      "code_sha256": {
+        "coupling_cache.py": "8ab272b99eb30ff9d34046a7e51e586728df1663d1fd6ad405c0196618cc7e60",
+        "experiment.py": "e19110b0c7733052f1d5114964e0100799fe9e8a58e2221748a773314331a6b2",
+        "gpu.lock": "1a1a9aceac9c92464b8e5ca7543c37101d3386db6f589cbcda07ae2cd43a3f28",
+        "learn.py": "a7e1897446edc14551d6c77af9e440c7f63d47fa7aa3cd99f021190c53bfb865",
+        "milano.py": "11dda9c4292c088be5eb486be0dc39412823a1a2b7100d724abba84096b38c6e",
+        "score.py": "48fbe21e4c2edc4396bde8c40cb7d55dcd4a7a5558f1848d0ca6ea5f826cb0e8",
+        "warp.py": "67e1f37547bedf078052dd2a14cd471f8ac015789c9243917e663bf748b4acd2"
+      },
+      "completed": true,
+      "conservative_provision_usd": 0.9137633333333334,
+      "end_utc": "2026-12-12T02:38:13.188297+00:00",
+      "in_final_recent_list": true,
+      "last_seen_utc": "2026-12-12T03:00:16.329429+00:00",
+      "log": "logs/22-gpu63.log",
+      "log_sha256": "9883b02761705247588d64f734b8c67755c692d93bcaa6065f7f532bbd8210c1",
+      "outputs_sha256": {
+        "cfm-63-fresh.npz": "f608d7350e55cc2e17722afc7a560f61a51d4c354731a6e394844068e8ad727e",
+        "cfm-63.npz": "f2c7a6fd23b632239a11aabf4b64bfb22297ae98b4652f4b39f08b886f3e2585",
+        "run-63.json": "f1777f4001c2c4c7b94e104a509a9562b22d659860536b60860f61f0c6cdac6d",
+        "steps-63.jsonl": "65a233428496ba0f0f639586e17a106134b145bd1b450780686a8b1a6a4268ef",
+        "weights-63.npz": "233e19f60a1e3f437ea86574bcf566b8ede0cf931422f2e67eb63fdff56c777c"
+      },
+      "post_exit_observations": 3,
+      "preflight_checked_utc": "2026-12-12T02:28:45.269685+00:00",
+      "provider_credits_usd": 0.12763226,
+      "rates_usd": {
+        "cpu_hour_cost": 0.0473,
+        "egress_gib_cost": 0.04,
+        "gpu_hour_cost_l4": 0.74,
+        "mem_gib_hour_cost": 0.008
+      },
+      "resources_usd": {
+        "CPU": 0.00747869,
+        "L4": 0.11494716,
+        "Memory": 0.00497069,
+        "Network Egress": 0.00023572
+      },
+      "stage": "Fit 63",
+      "start_utc": "2026-12-12T02:28:45.274796+00:00",
+      "worker_state": "stopped"
+    }
+  ],
+  "preflight_provision_usd": 5.155751666666667,
+  "provider": "Modal",
+  "published_hours_through_utc": "2026-12-12T03:00:00+00:00",
+  "status_at_utc": "2026-12-12T03:00:16.329429+00:00"
+}

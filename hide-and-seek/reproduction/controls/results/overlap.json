@@ -1,0 +1,405 @@
+{
+  "bytes_read": 36599792,
+  "commitment": "dd5c5ba32d5bd18f94b230e8b30a43ad4a819c17fcffc93d3fed090507707a96",
+  "feature_comparison": [
+    {
+      "first": 7,
+      "matched_count": 4,
+      "matched_tasks": [
+        1,
+        4,
+        6,
+        7
+      ],
+      "second": 101
+    },
+    {
+      "first": 7,
+      "matched_count": 0,
+      "matched_tasks": [],
+      "second": 505
+    },
+    {
+      "first": 7,
+      "matched_count": 0,
+      "matched_tasks": [],
+      "second": 606
+    },
+    {
+      "first": 101,
+      "matched_count": 0,
+      "matched_tasks": [],
+      "second": 505
+    },
+    {
+      "first": 101,
+      "matched_count": 0,
+      "matched_tasks": [],
+      "second": 606
+    },
+    {
+      "first": 505,
+      "matched_count": 4,
+      "matched_tasks": [
+        0,
+        1,
+        4,
+        6
+      ],
+      "second": 606
+    }
+  ],
+  "metadata": {
+    "blocks": [
+      {
+        "all_50_agree": [
+          4,
+          6
+        ],
+        "seeds": [
+          7,
+          101,
+          202,
+          303,
+          404
+        ],
+        "successes_matching": 90
+      },
+      {
+        "all_50_agree": [
+          4,
+          6
+        ],
+        "seeds": [
+          505,
+          606,
+          707,
+          808,
+          909
+        ],
+        "successes_matching": 97
+      }
+    ],
+    "pairs": [
+      {
+        "group": "within",
+        "left": 7,
+        "records_matching": 287,
+        "right": 101,
+        "successes_matching": 95
+      },
+      {
+        "group": "within",
+        "left": 7,
+        "records_matching": 278,
+        "right": 202,
+        "successes_matching": 96
+      },
+      {
+        "group": "within",
+        "left": 7,
+        "records_matching": 284,
+        "right": 303,
+        "successes_matching": 94
+      },
+      {
+        "group": "within",
+        "left": 7,
+        "records_matching": 287,
+        "right": 404,
+        "successes_matching": 95
+      },
+      {
+        "group": "across",
+        "left": 7,
+        "records_matching": 140,
+        "right": 505,
+        "successes_matching": 1
+      },
+      {
+        "group": "across",
+        "left": 7,
+        "records_matching": 136,
+        "right": 606,
+        "successes_matching": 1
+      },
+      {
+        "group": "across",
+        "left": 7,
+        "records_matching": 131,
+        "right": 707,
+        "successes_matching": 0
+      },
+      {
+        "group": "across",
+        "left": 7,
+        "records_matching": 142,
+        "right": 808,
+        "successes_matching": 1
+      },
+      {
+        "group": "across",
+        "left": 7,
+        "records_matching": 138,
+        "right": 909,
+        "successes_matching": 2
+      },
+      {
+        "group": "within",
+        "left": 101,
+        "records_matching": 285,
+        "right": 202,
+        "successes_matching": 98
+      },
+      {
+        "group": "within",
+        "left": 101,
+        "records_matching": 288,
+        "right": 303,
+        "successes_matching": 95
+      },
+      {
+        "group": "within",
+        "left": 101,
+        "records_matching": 289,
+        "right": 404,
+        "successes_matching": 96
+      },
+      {
+        "group": "across",
+        "left": 101,
+        "records_matching": 138,
+        "right": 505,
+        "successes_matching": 0
+      },
+      {
+        "group": "across",
+        "left": 101,
+        "records_matching": 141,
+        "right": 606,
+        "successes_matching": 1
+      },
+      {
+        "group": "across",
+        "left": 101,
+        "records_matching": 142,
+        "right": 707,
+        "successes_matching": 1
+      },
+      {
+        "group": "across",
+        "left": 101,
+        "records_matching": 140,
+        "right": 808,
+        "successes_matching": 0
+      },
+      {
+        "group": "across",
+        "left": 101,
+        "records_matching": 148,
+        "right": 909,
+        "successes_matching": 3
+      },
+      {
+        "group": "within",
+        "left": 202,
+        "records_matching": 286,
+        "right": 303,
+        "successes_matching": 95
+      },
+      {
+        "group": "within",
+        "left": 202,
+        "records_matching": 280,
+        "right": 404,
+        "successes_matching": 95
+      },
+      {
+        "group": "across",
+        "left": 202,
+        "records_matching": 129,
+        "right": 505,
+        "successes_matching": 1
+      },
+      {
+        "group": "across",
+        "left": 202,
+        "records_matching": 138,
+        "right": 606,
+        "successes_matching": 2
+      },
+      {
+        "group": "across",
+        "left": 202,
+        "records_matching": 133,
+        "right": 707,
+        "successes_matching": 0
+      },
+      {
+        "group": "across",
+        "left": 202,
+        "records_matching": 136,
+        "right": 808,
+        "successes_matching": 0
+      },
+      {
+        "group": "across",
+        "left": 202,
+        "records_matching": 141,
+        "right": 909,
+        "successes_matching": 4
+      },
+      {
+        "group": "within",
+        "left": 303,
+        "records_matching": 290,
+        "right": 404,
+        "successes_matching": 95
+      },
+      {
+        "group": "across",
+        "left": 303,
+        "records_matching": 142,
+        "right": 505,
+        "successes_matching": 2
+      },
+      {
+        "group": "across",
+        "left": 303,
+        "records_matching": 141,
+        "right": 606,
+        "successes_matching": 2
+      },
+      {
+        "group": "across",
+        "left": 303,
+        "records_matching": 143,
+        "right": 707,
+        "successes_matching": 3
+      },
+      {
+        "group": "across",
+        "left": 303,
+        "records_matching": 133,
+        "right": 808,
+        "successes_matching": 0
+      },
+      {
+        "group": "across",
+        "left": 303,
+        "records_matching": 135,
+        "right": 909,
+        "successes_matching": 1
+      },
+      {
+        "group": "across",
+        "left": 404,
+        "records_matching": 146,
+        "right": 505,
+        "successes_matching": 4
+      },
+      {
+        "group": "across",
+        "left": 404,
+        "records_matching": 137,
+        "right": 606,
+        "successes_matching": 1
+      },
+      {
+        "group": "across",
+        "left": 404,
+        "records_matching": 140,
+        "right": 707,
+        "successes_matching": 0
+      },
+      {
+        "group": "across",
+        "left": 404,
+        "records_matching": 144,
+        "right": 808,
+        "successes_matching": 0
+      },
+      {
+        "group": "across",
+        "left": 404,
+        "records_matching": 144,
+        "right": 909,
+        "successes_matching": 0
+      },
+      {
+        "group": "within",
+        "left": 505,
+        "records_matching": 273,
+        "right": 606,
+        "successes_matching": 101
+      },
+      {
+        "group": "within",
+        "left": 505,
+        "records_matching": 281,
+        "right": 707,
+        "successes_matching": 101
+      },
+      {
+        "group": "within",
+        "left": 505,
+        "records_matching": 280,
+        "right": 808,
+        "successes_matching": 100
+      },
+      {
+        "group": "within",
+        "left": 505,
+        "records_matching": 279,
+        "right": 909,
+        "successes_matching": 103
+      },
+      {
+        "group": "within",
+        "left": 606,
+        "records_matching": 282,
+        "right": 707,
+        "successes_matching": 105
+      },
+      {
+        "group": "within",
+        "left": 606,
+        "records_matching": 276,
+        "right": 808,
+        "successes_matching": 102
+      },
+      {
+        "group": "within",
+        "left": 606,
+        "records_matching": 277,
+        "right": 909,
+        "successes_matching": 106
+      },
+      {
+        "group": "within",
+        "left": 707,
+        "records_matching": 280,
+        "right": 808,
+        "successes_matching": 106
+      },
+      {
+        "group": "within",
+        "left": 707,
+        "records_matching": 286,
+        "right": 909,
+        "successes_matching": 105
+      },
+      {
+        "group": "within",
+        "left": 808,
+        "records_matching": 281,
+        "right": 909,
+        "successes_matching": 106
+      }
+    ]
+  },
+  "negative_matches": 0,
+  "negative_pairs": 720,
+  "range_count": 75,
+  "stream_count": 40
+}

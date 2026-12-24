@@ -1,0 +1,13 @@
+Local offline browser 158.0.8127.109
+Native viewer initial ['0.8649', '0.0236%', '0.7972', '0.9219%'] 9 traces checked · SHA-256 + scores
+Screen 1350 890 extent, map and metric [1350, 3441, 349, 814.09375]
+Screen 1024 770 extent, map and metric [1024, 3289, 274, 725.4375]
+Screen 768 1024 extent, map and metric [768, 3787, 223, 761.546875]
+Screen 390 844 extent, map and metric [390, 4607, 163, 1026.40625]
+Screen 320 690 extent, map and metric [320, 4957, 128, 1050.65625]
+PASS lossless native CSV cfm 21 25400 hits 6 outside 82
+PASS lossless native CSV warp 21 25600 hits 236 outside 0
+PASS interpolation counts, post-hoc midpoint queries and unchanged point metrics
+CSV count and inside flags verified 200 points
+PASS corrupted evidence hidden Sample checksum failed
+PASS scores, layouts, keyboard, linked cells, cutoff, matched subset, CSV and reset. File-only resources 12

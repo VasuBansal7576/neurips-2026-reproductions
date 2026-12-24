@@ -1,0 +1,45 @@
+{
+  "counts": {
+    "adaptive/clear": 864,
+    "adaptive/heavy": 864,
+    "adaptive/intermittent": 864,
+    "attempts/audit": 62,
+    "conditions/clear": 288,
+    "conditions/heavy": 288,
+    "conditions/intermittent": 288,
+    "deadline/clear": 288,
+    "deadline/heavy": 288,
+    "deadline/intermittent": 288,
+    "dispatches/audit": 279,
+    "effects/audit": 45,
+    "logical/restart": 64,
+    "matched_runs/audit": 117,
+    "outcomes/clear": 1728,
+    "outcomes/heavy": 1728,
+    "outcomes/intermittent": 1728,
+    "replies/audit": 33,
+    "restarts/audit": 16,
+    "revisions/audit": 21
+  },
+  "distinct_by_partition": {
+    "clear": 309,
+    "heavy": 529,
+    "intermittent": 563
+  },
+  "distinct_matched_crash_prefixes": 18,
+  "distinct_matched_ledgers": 29,
+  "extra_score_occurrences": 3783,
+  "repeated_matched_ledgers": 88,
+  "unique_score_vectors": 1401,
+  "unique_workflow_rows_without_case_id": {
+    "attempts": 16,
+    "dispatches": 32,
+    "effects": 9,
+    "logical": 6,
+    "matched_runs": 117,
+    "replies": 15,
+    "restarts": 16,
+    "revisions": 21
+  },
+  "vectors_in_multiple_partitions": 0
+}

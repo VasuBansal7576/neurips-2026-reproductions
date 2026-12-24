@@ -1,0 +1,20 @@
+runtime {"@libsql/client":"0.18.0","@mastra/core":"1.89.0","@mastra/libsql":"1.34.0","engine":"mastra","libsql":"0.5.29","node":"v26.13.0","python":"3.12.12","sqlite":"3.50.4","zod":"4.6.7"}
+mastra version prefix before {"after":null,"attempts":0,"before":{},"cut":"before","effects":0,"exit":-9,"intent":1,"phase":"start","reply":null,"stored":["1"],"tick":1}
+mastra version prefix after {"after":null,"attempts":1,"before":{},"cut":"after","effects":1,"exit":-9,"intent":1,"phase":"start","reply":null,"stored":["1"],"tick":1}
+mastra version prefix none {"after":{"1":{"native":{"activeStepsPath":{},"status":"success"},"prepared":1,"reply":{"attempt":1,"receipt":1,"status":"committed"},"v":1}},"attempts":1,"before":{},"cut":"none","effects":1,"exit":0,"intent":1,"phase":"start","reply":{"attempt":1,"receipt":1,"status":"committed"},"stored":["1"],"tick":1}
+mastra version clean effects [1] 0ba814c008f88a1ecde950a175e2382c64a9b702ce84848bfb2948327fe98b10
+mastra version before_keep effects [1] 837dacb664095ba86ae2eeaa09ca2bd3923055a08a2e8930fe2f3520fe3d8a0b
+mastra version before_old effects [1, 2] b825660f0bd4e0c4463549cd8d536ce7b70f75ae80321b91ad46f65f2299521c
+mastra version before_new effects [2, 1] eba40d8c446a25125c7dd1e60b3f1d6a6be1aa21b5b866837cf7b77bf74382fa
+mastra version before_restore effects [2, 1] a0b3accf2ff65c8bf91f95775fa3fbb1c06fdb3cb5600e72d60c09a66c91e282
+mastra version before_revoke effects [1] 20374c0054eb36d60898c034f2d3a8846686e7d46f0b77edb0df217d45c36483
+mastra version after_keep effects [1] 0b00a80b02bee03c4d1e8d630b6b06d9e8b6179fa6546d17d417484fef73069c
+mastra version after_old effects [1, 2] ff41b82d1b39840cce23a4813c5564f9e05b67e68126c09d6959ebb7246410d6
+mastra version after_new effects [1, 2] e7349b3b0c1832ded225ff86a3b24e17419942c52773ca5f7508de356921a1a6
+mastra version after_restore effects [1, 2] 3dcab19ef740acfb6831c7e29f35d66a104805f68ea2a982edc4bcd170d1b37f
+mastra version after_revoke effects [1] 5249b7a1a1c4f614ae7f675d4ef67e7c037bf31e26a3a81f63055f0ff6e2f031
+mastra version scarce_retry effects [1] 3ef72f4f1aa3b06f2ce8f4d1f3c80b8e1fa4a50a1fa9c4883f3c2b242fbc13e8
+mastra version scarce_current effects [2] 1b08086ff83349bfec1b545329b458751ad0199e3adc1cf412801ea1ce99a7e1
+real 40.93
+user 25.60
+sys 4.52

@@ -1,0 +1,8 @@
+Working directory: artifact. CPython 3.12.12, native arm64.
+01-dev.log: python3.12 -Bu benchmark.py --dev
+02-study.log: python3.12 -Bu benchmark.py
+03-tests.log, 05-tests.log and 07-tests.log: python3.12 -B -m unittest -v
+04-long.log: python3.12 -Bu longitudinal.py
+06-cli.log: compared plugin, minimized trace and observed-action outputs with the example files. Verified intended nonzero stale failure.
+08-first-clean.log and clean.log: python3.12 -B reproduce.py in fresh copies without generated outputs.
+Contrast count labels changed from wins/losses to positive/negative for clarity. No experiment failed. See trace for setup, lint diagnostics and command details.

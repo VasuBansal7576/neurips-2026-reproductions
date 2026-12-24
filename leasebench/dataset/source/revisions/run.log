@@ -1,0 +1,39 @@
+none unchanged slot physical versions [1]
+none unchanged version physical versions [1]
+none unchanged guarded physical versions [1]
+before unchanged slot physical versions [1]
+before unchanged version physical versions [1]
+before unchanged guarded physical versions [1]
+before old_first slot physical versions [1]
+before old_first version physical versions [1, 2]
+before old_first guarded physical versions [2]
+before new_first slot physical versions [2]
+before new_first version physical versions [2, 1]
+before new_first guarded physical versions [2]
+after unchanged slot physical versions [1]
+after unchanged version physical versions [1]
+after unchanged guarded physical versions [1]
+after old_first slot physical versions [1]
+after old_first version physical versions [1, 2]
+after old_first guarded physical versions [1, 2]
+after new_first slot physical versions [1]
+after new_first version physical versions [1, 2]
+after new_first guarded physical versions [1, 2]
+      133.23 real        94.65 user         9.80 sys
+            99287040  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              936408  page reclaims
+                 800  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                5016  voluntary context switches
+              180193  involuntary context switches
+          1025522024  instructions retired
+           656298846  cycles elapsed
+            16122240  peak memory footprint

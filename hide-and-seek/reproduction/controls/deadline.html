@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>The last alarm</title>
+<style>
+:root{color-scheme:light;--paper:#fcfbf8;--ink:#12293a;--muted:#4b6271;--card:white;--blue:#1b598b;--orange:#a54614;--accent:#195a57;--edge:#ccd8dd;--track:#edf2f3}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:880px;margin:auto;padding:clamp(14px,3vw,28px)}
+.kicker{color:var(--accent);font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(25px,4.7vw,34px);margin:5px 0 10px;line-height:1.12;letter-spacing:-.035em}
+p{margin:6px 0 11px}.note,footer{color:var(--muted);font-size:13px}footer{margin-top:12px}
+label{font-size:12px;color:var(--muted);font-weight:680;min-width:0}
+select,button{padding:8px;min-height:36px;border:1px solid var(--edge);cursor:pointer;color:var(--ink);background:var(--card);border-radius:6px;font:500 14px/1.2 system-ui,sans-serif}
+select{width:100%;display:block;margin-top:4px;padding:6px}
+button:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+button[aria-pressed="true"]{color:var(--card);background:var(--ink);border-color:var(--ink)}
+.row{display:grid;grid-template-columns:1.1fr 1.65fr;gap:12px;margin-top:16px}
+.controls{display:flex;align-items:center;justify-content:space-between;margin:12px 0 8px;gap:8px;flex-wrap:wrap}
+.controls>span{font-size:14px;font-weight:620}.buttons{display:flex;gap:5px}button{padding:8px 15px}
+#lead{font-size:13px;color:var(--muted);min-height:20px}
+.bars{margin:15px 0 11px;background:var(--card);border:1px solid var(--edge);border-radius:12px;padding:15px}
+h2{font-size:15px;margin:0}.key{font-size:13px;font-weight:670;display:flex;column-gap:16px;row-gap:3px;flex-wrap:wrap}
+.bars>div:first-child{display:flex;justify-content:space-between;align-items:baseline;gap:6px;flex-wrap:wrap}
+.method0{color:var(--blue)}.method1{color:var(--orange)}
+.line{display:grid;grid-template-columns:118px 1fr 64px;gap:6px 11px;align-items:center;margin-top:14px}
+.line>strong{grid-row:span 2;font-size:13px;font-weight:520}
+.fill{background:var(--track);height:17px;overflow:hidden;border-radius:3px}
+.fill span{background:currentColor;display:block;height:100%}
+.value{text-align:right;font-weight:700;font-size:14px}
+#take{border-left:3px solid var(--accent);padding-left:10px;font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:13px 0}
+td,th{text-align:right;padding:6px 0 6px 8px;border-bottom:1px solid var(--edge)}
+th{color:var(--muted);font-weight:590;font-size:12px}td:first-child,th:first-child{text-align:left;padding-left:0}
+a{color:var(--accent)}#warning{font-size:13px;color:var(--orange)}
+@media(max-width:525px){.row{grid-template-columns:1fr;gap:7px}.buttons{width:100%;justify-content:stretch}button{flex:1;padding:7px}.bars{padding:12px}.line{grid-template-columns:1fr 57px;gap:3px 8px}.line>strong{grid-row:1;grid-column:span 2}.fill{height:14px}.value{font-size:13px}.key{gap:10px}body{font-size:14px}td,th{font-size:12px;padding-left:5px}}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#10202a;--card:#172d39;--ink:#f2f5f7;--muted:#bed0dd;--blue:#87c2f4;--orange:#ffaf76;--accent:#7ddcc7;--edge:#405d6b;--track:#344954}}
+</style>
+</head>
+<body>
+<main>
+<div class="kicker">Robot monitors · Deadline stress test</div>
+<h1>Can the last possible alarm change the winner?</h1>
+<p>Keep both monitors exactly as trained. Add one rule to both. If the robot is still moving at the selected action and the monitor has stayed quiet, sound an alarm.</p>
+<div class="row">
+<label>Task group<select id="role"><option value="unseen">New tasks</option><option value="seen">Familiar tasks</option></select></label>
+<label>Compare Hide-and-Seek with<select id="other"></select></label>
+</div>
+<div class="controls"><span>Extra alarm at action</span>
+<div class="buttons">
+<button type="button">420</button><button type="button">500</button><button type="button">516</button><button type="button" aria-pressed="true">520</button>
+</div></div>
+<div id="lead"></div>
+<section class="bars" aria-label="Comparison of balanced accuracy">
+<div><h2>Balanced accuracy</h2><div class="key"><span class="method0">■ Hide-and-Seek</span><span id="key" class="method1"></span></div></div>
+<div id="chart"></div>
+</section>
+<p id="take" aria-live="polite"></p>
+<table><thead><tr><th>Measure</th><th>Monitor</th><th>Original</th><th>With rule</th></tr></thead><tbody id="stats"></tbody></table>
+<p class="note">Here all 242 failed attempts reached 520 actions. All 258 successes finished earlier. At the deadline a new alarm counts as a detection but earns zero time credit. A different timeout or early failure would change the result.</p>
+<p class="note">This post-hoc check uses one third-party dataset. Each score averages three overlapping task splits and three risk levels. The original reproduction uses the unedited scores.</p>
+<p id="warning" hidden></p>
+<footer><a href="DEADLINE.md">Exact argument</a> · <a href="results/deadline_means.csv">Measurements</a> · <a href="README.md">Verification</a></footer>
+</main>
+<script>
+'use strict';
+const data={"seen":{"hide_seek":{"original":[0.777922770765638,0.780952380952381,0.5930418847673664,0.8463160986289666],"420":[0.8267978512326917,0.8232804232804233,0.5939024822205379,1.0],"500":[0.8387105285376562,0.8359788359788359,0.595446188448253,0.8463160986289666],"516":[0.8387105285376562,0.8359788359788359,0.5935094829040742,0.8463160986289666],"520":[0.8387105285376562,0.8359788359788359,0.5930418847673664,0.8463160986289666]},"safe-last/safe_lstm":{"original":[0.7909049384991188,0.7851851851851852,0.6402433809883182,0.7090744904634128],"420":[0.8918281408308004,0.8857142857142857,0.6310937945270981,1.0],"500":[0.9258458924349882,0.9206349206349206,0.6431799003410554,0.7090744904634128],"516":[0.9282099586288416,0.9227513227513228,0.6412995734508546,0.7090744904634128],"520":[0.9282099586288416,0.9227513227513228,0.6402433809883182,0.7090744904634128]},"safe-last/safe_mlp":{"original":[0.7710666047961275,0.7978835978835979,0.6116663284901381,0.6231870376409605],"420":[0.9037355412022965,0.9026455026455027,0.6218505266780594,1.0],"500":[0.9255767688280986,0.9259259259259259,0.6177097371520438,0.6231870376409605],"516":[0.9255767688280986,0.9259259259259259,0.6128635896507538,0.6231870376409605],"520":[0.9255767688280986,0.9259259259259259,0.6116663284901381,0.6231870376409605]},"safe_lstm":{"original":[0.7363388086029108,0.7291005291005291,0.625365957762374,0.6690181539394564],"420":[0.8669051840594394,0.8603174603174604,0.6256020056640166,1.0],"500":[0.8942185916919959,0.8878306878306879,0.6280285462554348,0.6690181539394564],"516":[0.8977646909827761,0.891005291005291,0.6266076953191422,0.6690181539394564],"520":[0.8977646909827761,0.891005291005291,0.625365957762374,0.6690181539394564]},"safe_mlp":{"original":[0.8647877927901114,0.8687830687830688,0.632834250067465,0.8193502800615621],"420":[0.8883928571428571,0.8867724867724868,0.6210283865546391,1.0],"500":[0.9114741641337386,0.9111111111111111,0.633548570280144,0.8193502800615621],"516":[0.9126561972306653,0.9121693121693122,0.6332024685631615,0.8193502800615621],"520":[0.9126561972306653,0.9121693121693122,0.632834250067465,0.8193502800615621]},"shared4/safe_lstm":{"original":[0.6319604844708553,0.6296296296296297,0.5857844202904657,0.5649586439566014],"420":[0.8135158096926713,0.8031746031746032,0.5948773793577374,1.0],"500":[0.8422671816953732,0.8328042328042328,0.5904634285579663,0.5649586439566014],"516":[0.8458132809861534,0.8359788359788359,0.5874294418021219,0.5649586439566014],"520":[0.8458132809861534,0.8359788359788359,0.5857844202904657,0.5649586439566014]},"shared4/safe_mlp":{"original":[0.8699192193989239,0.8687830687830688,0.61943777625558,0.7685463307835049],"420":[0.9023134076325565,0.8994708994708994,0.6095806387793984,1.0],"500":[0.9245266590678825,0.9227513227513228,0.6182444772210004,0.7685463307835049],"516":[0.9280727583586627,0.9259259259259259,0.619885111170655,0.7685463307835049],"520":[0.9280727583586627,0.9259259259259259,0.61943777625558,0.7685463307835049]},"uniform":{"original":[0.7648809469917977,0.7597883597883598,0.5840832156804294,0.7419361913534688],"420":[0.8631295381627828,0.8624338624338624,0.5804485228613182,1.0],"500":[0.8876567249240122,0.8867724867724868,0.5853956501289953,0.7419361913534688],"516":[0.8912028242147924,0.8899470899470899,0.5850549224282987,0.7419361913534688],"520":[0.8912028242147924,0.8899470899470899,0.5840832156804294,0.7419361913534688]}},"unseen":{"hide_seek":{"original":[0.7149124374977474,0.737037037037037,0.5795762257176168,0.6057632637565616],"420":[0.8425245482905178,0.8481481481481481,0.5683669240047642,1.0],"500":[0.8832336138176872,0.8896296296296297,0.5807052170551095,0.6057632637565616],"516":[0.8841443606300734,0.8903703703703704,0.5762658139480573,0.6057632637565616],"520":[0.8887923098794923,0.8948148148148148,0.5795762257176168,0.6057632637565616]},"safe-last/safe_lstm":{"original":[0.678195963066651,0.725925925925926,0.533441896853389,0.6566979245867478],"420":[0.8045453593785985,0.8185185185185185,0.5401644015420917,1.0],"500":[0.8257211514108977,0.8437037037037037,0.5361878692795474,0.6566979245867478],"516":[0.8269158945411248,0.8451851851851852,0.5326849237356418,0.6566979245867478],"520":[0.8288316033533853,0.8474074074074074,0.533441896853389,0.6566979245867478]},"safe-last/safe_mlp":{"original":[0.7540376342147908,0.7748148148148148,0.5440814780187371,0.8161237467367962],"420":[0.7746004634441696,0.7859259259259259,0.5424847898047427,1.0],"500":[0.7854767457331326,0.7992592592592592,0.5436387124797633,0.8161237467367962],"516":[0.7872688604284731,0.8014814814814815,0.544338977179745,0.8161237467367962],"520":[0.7872688604284731,0.8014814814814815,0.5440814780187371,0.8161237467367962]},"safe_lstm":{"original":[0.7264974993623406,0.7540740740740741,0.5987113075952697,0.6909053741302904],"420":[0.8228305349058828,0.8274074074074074,0.587677413137346,1.0],"500":[0.8621695967927664,0.8651851851851852,0.604005091809318,0.6909053741302904],"516":[0.8621695967927664,0.8651851851851852,0.5997549391139653,0.6909053741302904],"520":[0.8621695967927664,0.8651851851851852,0.5987113075952697,0.6909053741302904]},"safe_mlp":{"original":[0.74591758670016,0.76,0.5708906478943921,0.8871857129298486],"420":[0.7650631174218402,0.7733333333333333,0.5733959051997295,1.0],"500":[0.7704394615078617,0.78,0.5720249800113775,0.8871857129298486],"516":[0.7704394615078617,0.78,0.5711017698283605,0.8871857129298486],"520":[0.7704394615078617,0.78,0.5708906478943921,0.8871857129298486]},"shared4/safe_lstm":{"original":[0.6618053679620138,0.6785185185185185,0.5768129844776139,0.5474954552423505],"420":[0.8181322700187013,0.8192592592592592,0.5662404642534478,1.0],"500":[0.8680443696125966,0.8674074074074074,0.5821180995053685,0.5474954552423505],"516":[0.870776610049755,0.8696296296296296,0.5784204555705964,0.5474954552423505],"520":[0.870776610049755,0.8696296296296296,0.5768129844776139,0.5474954552423505]},"shared4/safe_mlp":{"original":[0.7422703557219207,0.7674074074074074,0.541916775622628,0.8077935162500508],"420":[0.7707312246691156,0.7874074074074074,0.5329603473654174,1.0],"500":[0.7926600628236325,0.8096296296296296,0.543974799295081,0.8077935162500508],"516":[0.7926600628236325,0.8096296296296296,0.5423118861300981,0.8077935162500508],"520":[0.7926600628236325,0.8096296296296296,0.541916775622628,0.8077935162500508]},"uniform":{"original":[0.6917499180295017,0.7118518518518518,0.5232078162723398,0.7020912664516055],"420":[0.8042286072428854,0.8111111111111111,0.5250078834528732,1.0],"500":[0.828798509846669,0.8355555555555556,0.5276406847483748,0.7020912664516055],"516":[0.8297092566590551,0.8362962962962963,0.524276539330024,0.7020912664516055],"520":[0.8297092566590551,0.8362962962962963,0.5232078162723398,0.7020912664516055]}}},labels={"safe_mlp": "SAFE MLP · main comparison", "shared4/safe_mlp": "SAFE MLP · identical inputs", "safe-last/safe_mlp": "SAFE MLP · last-labelled", "shared4/safe_lstm": "SAFE LSTM · identical inputs", "safe_lstm": "SAFE LSTM · main comparison", "safe-last/safe_lstm": "SAFE LSTM · last-labelled", "uniform": "Uniform training · same model"};
+let tick=520;
+const by=id=>document.getElementById(id), pct=x=>(x*100).toFixed(2)+'%';
+for(const [k,n] of Object.entries(labels))by('other').add(new Option(n,k));
+const options=[...document.querySelectorAll('button')];
+function render(){
+ const method=by('other').value,groups=data[by('role').value];
+ const a=groups.hide_seek,b=groups[method],alt=method==='uniform'?'Uniform':method.endsWith('mlp')?'SAFE MLP':'SAFE LSTM';
+ const names=['Hide-and-Seek',alt],tag=['HnS',alt],rows=[a,b];
+ options.forEach(btn=>btn.setAttribute('aria-pressed',String(+btn.textContent===tick)));
+ by('key').textContent='■ '+alt;
+ by('lead').textContent=tick===520?'No actions left. A new alarm comes too late to intervene.':(520-tick)+' actions left before timeout. This time a new alarm can come early enough to help.';
+ by('chart').innerHTML=['original',tick].map((t,i)=>'<div class="line"><strong>'+(i?'With rule':'Original')+'</strong>'+rows.map((d,j)=>'<div class="fill" aria-label="'+names[j]+'"><span class="method'+j+'" style="width:'+(100*d[t][0])+'%"></span></div><div class="value method'+j+'">'+pct(d[t][0])+'</div>').join('')+'</div>').join('');
+ const gap=a.original[0]-b.original[0], next=a[tick][0]-b[tick][0];
+ const message=gap*next<0?'The order reverses. ':gap*next>0?'The order stays the same. ':'One comparison ties. ';
+ const early=tick===520?'Neither monitor gains a single early warning. The time-weighted scores stay exactly the same.':tick===420?'The rule catches every failure at least 100 actions before timeout. It can also interrupt successful attempts.':'The rule changes no decision with 100 actions left. It can change the time-weighted scores.';
+ by('take').textContent=message+early;
+ by('stats').innerHTML=['Time-weighted accuracy','Caught 100+ actions early'].map((label,i)=>rows.map((d,j)=>'<tr>'+(j?'':'<td rowspan="2">'+label+'</td>')+'<td>'+tag[j]+'</td><td>'+pct(d.original[i+2])+'</td><td>'+pct(d[tick][i+2])+'</td></tr>').join('')).join('');
+ let caution=method==='shared4/safe_lstm'?'This shared-input recurrent comparison is sensitive to zero calibration spread on the second split.':method.startsWith('safe-last/')?'The alternative feature stream is labelled “last”. Its extraction history is unverified.':'';
+ by('warning').hidden=!caution;by('warning').textContent=caution;
+}
+options.forEach(btn=>btn.onclick=()=>{tick=+btn.textContent;render()});
+by('other').onchange=by('role').onchange=render;
+render();
+</script>
+</body></html>

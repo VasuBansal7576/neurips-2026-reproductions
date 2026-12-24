@@ -1,0 +1,9 @@
+{'source_array_sha256': 'fa78ffb49ecc062008eff9df6a8a78297ed5bb6721d725734ba9932b13e05155', 'verified_days': 62, 'entries_nov_dec': 314966126, 'entries_plus_jan1': 319896289, 'all_days_have_144_slots': True, 'outside_file_date_rows': 0, 'orientation': {'n_cells': 10000, 'east_increasing': True, 'north_increasing': True}, 'paper_recipe': {'scale_to_deposit': 4723.125780440118, 'relative_l1': 0.07340803622303119, 'total_variation': 0.03670401811151559, 'pearson': 0.9928675007012753, 'max_abs_cell_error_after_scaling': 1166615.4255612986, 'max_abs_pmf_error': 0.0003244733094805201, 'matched_up_to_scale': False}}
+Orientation diagnostic {'original_rot0': 0.07340803622303117, 'original_rot90': 0.9672239594532419, 'original_rot180': 1.0832371185827816, 'original_rot270': 0.967059381829726, 'transposed_rot0': 0.7082629690326848, 'transposed_rot90': 0.8524695980505148, 'transposed_rot180': 1.0511156190808844, 'transposed_rot270': 0.9780063656334875}
+Top pre-specified channel and date diagnostics
+Nov ['sms_in', 'sms_out', 'call_in', 'call_out', 'internet'] 1.0 6.284780763061285e-16 1.0
+Nov ['sms_in', 'sms_out', 'call_out', 'internet'] 1.0397519670733055 0.007179522447994693 0.9999596154222986
+Nov ['sms_in', 'call_in', 'call_out', 'internet'] 1.0323079136081557 0.0077722830269607674 0.9999362969212612
+Nov ['sms_in', 'sms_out', 'call_in', 'internet'] 1.045405520142916 0.009296223833104324 0.9999274181326364
+Nov ['sms_out', 'call_in', 'call_out', 'internet'] 1.0609584769903868 0.010057334139746873 0.9999130632699301
+Nov ['sms_in', 'call_out', 'internet'] 1.0747244557689097 0.013712966866181581 0.999853263913477

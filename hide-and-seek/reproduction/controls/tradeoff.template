@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Miss a failure or interrupt a success?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground,#172635);font:14px/1.45 var(--font-sans,system-ui,sans-serif);font-variant-numeric:tabular-nums}
+main{--a:var(--chart-1,#266eaf);--b:var(--chart-3,#b56618);--ink:var(--foreground,#172635);--dim:color-mix(in srgb,var(--ink) 72%,transparent);--line:var(--border,#ccd6dc);--track:color-mix(in srgb,var(--ink) 8%,transparent);max-width:780px;margin:auto;padding:14px}a{color:inherit}
+h2{font-size:21px;line-height:1.25;letter-spacing:-.025em;margin:2px 0 10px}
+.controls{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:10px}
+label{font-size:12px;color:var(--dim);display:flex;gap:4px;flex-direction:column;min-width:0}
+select{font:inherit;color:var(--ink);background:var(--background,#fff);font-size:14px;padding:6px;border-radius:var(--radius,6px);border:1px solid var(--line);min-width:0}
+select,input{cursor:pointer}
+#key{display:flex;gap:20px;margin:16px 0 8px;flex-wrap:wrap;font-size:13px;font-weight:600}
+#key span:before{content:'';display:inline-block;vertical-align:1px;width:9px;height:9px;border-radius:3px;margin-right:6px;background:var(--a)}#key span+span:before{background:var(--b)}
+.group{display:grid;grid-template-columns:32% 1fr 48px;align-items:center;gap:2px 8px;margin:10px 0}
+.group strong{font-size:13px;grid-row:1/3;font-weight:510}
+.track{height:12px;border-radius:3px;background:var(--track)}
+i{display:block;height:12px;border-radius:3px;background:var(--a)}.track:nth-of-type(2) i{background:var(--b)}
+.group b{text-align:right;font-size:13px}
+#answer{border-top:1px solid var(--line);margin-top:15px;padding-top:12px}
+.hint{display:flex;justify-content:space-between;flex-wrap:wrap;font-size:12px;color:var(--dim)}
+input{width:calc(100% - 8px);margin:9px 4px;accent-color:var(--a)}
+#score{font-size:15px;font-weight:600}
+#take{margin:5px 0}
+small{font-size:12px;line-height:1.45;display:block;color:var(--dim);margin:9px 0 0}
+@media(max-width:526px){.controls{grid-template-columns:1fr 1fr;gap:7px}.controls label:last-child{grid-column:span 2}.group{grid-template-columns:1fr 43px;gap:2px 6px}.group strong{grid-column:1/3;grid-row:auto}h2{font-size:19px}}
+</style>
+<main>
+<h2>Would you rather miss a failure or stop a good run?</h2>
+<div class="controls">
+<label>Robot tasks<select id="role"><option value="unseen">New tasks</option><option value="seen">Familiar tasks</option></select></label>
+<label>Test split<select id="split"><option value="0">Three-split mean</option><option value="1">First split</option><option value="2">Second split</option><option value="3">Third split</option></select></label>
+<label>Compare Hide-and-Seek with<select id="other"><option value="safe_mlp">SAFE-MLP</option><option value="safe_lstm">SAFE-LSTM</option><option value="uniform">Uniform objective</option><option value="shared4/safe_mlp">MLP, shared features</option><option value="shared4/safe_lstm">LSTM, shared features</option><option value="safe-last/safe_mlp">MLP, last-labelled</option><option value="safe-last/safe_lstm">LSTM, last-labelled</option></select></label>
+</div>
+<small id="edge" hidden>SAFE LSTM with shared inputs had zero calibration spread at some positions in the second split. Treat its alarms cautiously.</small>
+<div id="key"><span>Hide-and-Seek</span><span id="name"></span></div><div id="chart"></div>
+<div id="answer">
+<div class="hint"><span>Avoid false alarms</span><span>Catch failures</span></div>
+<input type="range" aria-label="Weight on catching failures" min="0" max="100" value="50" id="priority">
+<div aria-live="polite"><div id="score"></div><p id="take"></p></div>
+</div>
+<small>Independent recreation on 500 robot attempts. Each split averages three calibration settings. Test splits overlap. The slider changes how you value the first two rows. It does not change a single prediction. The early-warning row uses time until timeout. Shared features give the two older detectors the same four-action inputs as Hide-and-Seek. The alternative channel marked last has unverified token semantics.</small>
+<p><a href="balance.html">Explain the time score</a> · <a href="index.html">Compare with timers</a> · <a href="README.md">Study notes</a></p>
+</main>
+<script>
+const D=@@DATA@@;
+const by=id=>document.getElementById(id),pct=x=>(100*x).toFixed(1)+'%';
+function draw(){
+ const g=D[by('role').value],i=+by('split').value,k=by('other').value,h=g.hide_seek[i],r=g[k][i],q=+by('priority').value/100;
+ by('edge').hidden=!(k==='shared4/safe_lstm'&&(i===0||i===2));
+ const name=by('other').selectedOptions[0].textContent;
+ by('name').textContent=name;by('chart').replaceChildren();
+ for(const [idx,label] of ['Failures caught','Successes left alone','Failures caught 100+ moves early'].entries()){
+ const wrap=document.createElement('div');wrap.className='group';
+ const l=document.createElement('strong');l.textContent=label;wrap.append(l);
+ for(const v of [h[idx],r[idx]]){
+   const n=document.createElement('span');n.className='track';const b=document.createElement('i');b.style.width=100*v+'%';n.append(b);
+   const f=document.createElement('b');f.textContent=pct(v);wrap.append(n,f);
+ }by('chart').append(wrap);
+ }
+ by('priority').setAttribute('aria-valuetext',Math.round(q*100)+' percent weight on catching failures');
+ const rate=row=>q*row[0]+(1-q)*row[1],a=rate(h),b=rate(r);
+ by('score').textContent='Hide-and-Seek '+pct(a)+'  ·  '+name+' '+pct(b);
+ const gap0=h[0]-r[0],gap1=h[1]-r[1];
+ const leader=gap0+gap1>0?'Hide-and-Seek':name;
+ let sentence=gap0*gap1<0?'At about '+Math.round(100*gap1/(gap1-gap0))+'% weight on catching failures, the winner switches.':leader+' leads on both the first two measures.';
+ if(Math.abs(gap0)<1e-12||Math.abs(gap1)<1e-12)sentence=Math.max(Math.abs(gap0),Math.abs(gap1))<1e-12?'Tied on both measures.':leader+' leads on one measure and ties on the other.';
+ by('take').textContent=(q===.5?'Equal weight gives balanced accuracy. ':Math.round(100*q)+'% weight on catching failures. ')+sentence;
+}
+for(const opt of Array.from(by('other').options))if(!D.seen[opt.value])opt.remove();
+for(const id of ['role','other','split'])by(id).addEventListener('change',draw);
+by('priority').addEventListener('input',draw);draw();
+</script></html>

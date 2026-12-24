@@ -1,0 +1,688 @@
+Running -m unittest -v
+test_provenance (test_export.Audit.test_provenance) ... ok
+test_reader (test_export.Audit.test_reader) ... ok
+test_exhaustive (test_replay.Checks.test_exhaustive) ... ok
+test_honest_failures (test_replay.Checks.test_honest_failures) ... ok
+test_pairing (test_replay.Checks.test_pairing) ... ok
+test_resurrection (test_replay.Checks.test_resurrection) ... ok
+test_validation (test_replay.Checks.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.700s
+
+OK
+Running benchmark.py --dev
+3.12.12 (main, Jan 14 2026, 23:36:32) [Clang 21.1.4 ]
+dev 16 seeds 2496 cells 39936 tick rows 3.362 seconds
+Running benchmark.py
+3.12.12 (main, Jan 14 2026, 23:36:32) [Clang 21.1.4 ]
+completed through 1024
+completed through 1049
+completed through 1074
+completed through 1099
+completed through 1124
+completed through 1149
+completed through 1174
+completed through 1199
+test 200 seeds 2496 cells 499200 tick rows 45.759 seconds
+{
+  "primary": [
+    5,
+    "mix",
+    8,
+    4,
+    1
+  ],
+  "means": {
+    "original": {
+      "active": 14.32,
+      "revoked": 1.68,
+      "done": 3.0,
+      "stale": 5.0,
+      "miss": 8.0,
+      "cancelled": 0.0,
+      "changes": 5.0,
+      "markers": 0.0,
+      "replacements": 3.32,
+      "retained": 0.0,
+      "exposed": 5.0,
+      "unknown": 0.0,
+      "locked": 0.0,
+      "used": 0.0
+    },
+    "silent": {
+      "active": 14.32,
+      "revoked": 1.68,
+      "done": 0.0,
+      "stale": 0.0,
+      "miss": 14.32,
+      "cancelled": 1.68,
+      "changes": 5.0,
+      "markers": 0.0,
+      "replacements": 3.32,
+      "retained": 0.0,
+      "exposed": 5.0,
+      "unknown": 0.0,
+      "locked": 0.0,
+      "used": 0.0
+    },
+    "append": {
+      "active": 14.32,
+      "revoked": 1.68,
+      "done": 4.745,
+      "stale": 4.245,
+      "miss": 6.725,
+      "cancelled": 0.285,
+      "changes": 5.0,
+      "markers": 0.0,
+      "replacements": 3.32,
+      "retained": 0.0,
+      "exposed": 2.745,
+      "unknown": 0.0,
+      "locked": 0.0,
+      "used": 4.0
+    },
+    "fifo": {
+      "active": 14.32,
+      "revoked": 1.68,
+      "done": 6.265,
+      "stale": 2.675,
+      "miss": 6.325,
+      "cancelled": 0.735,
+      "changes": 5.0,
+      "markers": 0.735,
+      "replacements": 3.32,
+      "retained": 1.59,
+      "exposed": 2.675,
+      "unknown": 0.0,
+      "locked": 0.0,
+      "used": 4.0
+    },
+    "latest": {
+      "active": 14.32,
+      "revoked": 1.68,
+      "done": 6.265,
+      "stale": 2.675,
+      "miss": 6.325,
+      "cancelled": 0.735,
+      "changes": 5.0,
+      "markers": 0.735,
+      "replacements": 3.32,
+      "retained": 1.59,
+      "exposed": 2.675,
+      "unknown": 0.0,
+      "locked": 0.0,
+      "used": 4.0
+    },
+    "stops_first": {
+      "active": 14.32,
+      "revoked": 1.68,
+      "done": 5.33,
+      "stale": 2.115,
+      "miss": 6.885,
+      "cancelled": 1.67,
+      "changes": 5.0,
+      "markers": 1.67,
+      "replacements": 3.32,
+      "retained": 1.215,
+      "exposed": 2.115,
+      "unknown": 0.0,
+      "locked": 0.0,
+      "used": 4.0
+    },
+    "routes": {
+      "active": 14.32,
+      "revoked": 1.68,
+      "done": 7.0,
+      "stale": 3.14,
+      "miss": 5.86,
+      "cancelled": 0.0,
+      "changes": 5.0,
+      "markers": 0.0,
+      "replacements": 3.32,
+      "retained": 1.86,
+      "exposed": 3.14,
+      "unknown": 0.0,
+      "locked": 0.0,
+      "used": 4.0
+    },
+    "masks": {
+      "active": 14.32,
+      "revoked": 1.68,
+      "done": 4.675,
+      "stale": 2.675,
+      "miss": 7.915,
+      "cancelled": 0.735,
+      "changes": 5.0,
+      "markers": 2.325,
+      "replacements": 3.32,
+      "retained": 0.0,
+      "exposed": 2.675,
+      "unknown": 0.0,
+      "locked": 0.0,
+      "used": 4.0
+    },
+    "joint": {
+      "active": 14.32,
+      "revoked": 1.68,
+      "done": 5.18,
+      "stale": 3.51,
+      "miss": 6.75,
+      "cancelled": 0.56,
+      "changes": 5.0,
+      "markers": 1.49,
+      "replacements": 3.32,
+      "retained": 0.93,
+      "exposed": 3.51,
+      "unknown": 0.0,
+      "locked": 0.0,
+      "used": 3.67
+    },
+    "protected": {
+      "active": 14.32,
+      "revoked": 1.68,
+      "done": 5.68,
+      "stale": 1.0,
+      "miss": 8.0,
+      "cancelled": 1.32,
+      "changes": 5.0,
+      "markers": 1.32,
+      "replacements": 3.32,
+      "retained": 2.68,
+      "exposed": 1.0,
+      "unknown": 0.0,
+      "locked": 0.0,
+      "used": 4.0
+    },
+    "closed": {
+      "active": 14.32,
+      "revoked": 1.68,
+      "done": 4.0,
+      "stale": 0.0,
+      "miss": 10.32,
+      "cancelled": 1.68,
+      "changes": 5.0,
+      "markers": 0.0,
+      "replacements": 3.32,
+      "retained": 1.86,
+      "exposed": 3.14,
+      "unknown": 0.0,
+      "locked": 0.0,
+      "used": 4.0
+    },
+    "guard": {
+      "active": 14.32,
+      "revoked": 1.68,
+      "done": 3.0,
+      "stale": 0.0,
+      "miss": 11.32,
+      "cancelled": 1.68,
+      "changes": 5.0,
+      "markers": 0.0,
+      "replacements": 3.32,
+      "retained": 1.415,
+      "exposed": 3.585,
+      "unknown": 0.0,
+      "locked": 1.0,
+      "used": 4.0
+    },
+    "free_guard": {
+      "active": 14.32,
+      "revoked": 1.68,
+      "done": 4.0,
+      "stale": 0.0,
+      "miss": 10.32,
+      "cancelled": 1.68,
+      "changes": 5.0,
+      "markers": 0.0,
+      "replacements": 3.32,
+      "retained": 1.86,
+      "exposed": 3.14,
+      "unknown": 0.0,
+      "locked": 1.0,
+      "used": 4.0
+    }
+  },
+  "guard_minus": {
+    "latest": {
+      "stale": {
+        "mean": -2.675,
+        "ci": [
+          -2.79,
+          -2.56
+        ],
+        "positive": 0,
+        "negative": 200
+      },
+      "done": {
+        "mean": -3.265,
+        "ci": [
+          -3.365,
+          -3.16
+        ],
+        "positive": 0,
+        "negative": 200
+      },
+      "cancelled": {
+        "mean": 0.945,
+        "ci": [
+          0.83,
+          1.065
+        ],
+        "positive": 133,
+        "negative": 0
+      },
+      "retained": {
+        "mean": -0.175,
+        "ci": [
+          -0.245,
+          -0.105
+        ],
+        "positive": 11,
+        "negative": 46
+      }
+    },
+    "protected": {
+      "stale": {
+        "mean": -1.0,
+        "ci": [
+          -1.0,
+          -1.0
+        ],
+        "positive": 0,
+        "negative": 200
+      },
+      "done": {
+        "mean": -2.68,
+        "ci": [
+          -2.81,
+          -2.545
+        ],
+        "positive": 0,
+        "negative": 198
+      },
+      "cancelled": {
+        "mean": 0.36,
+        "ci": [
+          0.295,
+          0.43
+        ],
+        "positive": 72,
+        "negative": 0
+      },
+      "retained": {
+        "mean": -1.265,
+        "ci": [
+          -1.395,
+          -1.13
+        ],
+        "positive": 1,
+        "negative": 155
+      }
+    },
+    "closed": {
+      "stale": {
+        "mean": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "done": {
+        "mean": -1.0,
+        "ci": [
+          -1.0,
+          -1.0
+        ],
+        "positive": 0,
+        "negative": 200
+      },
+      "cancelled": {
+        "mean": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "retained": {
+        "mean": -0.445,
+        "ci": [
+          -0.515,
+          -0.375
+        ],
+        "positive": 0,
+        "negative": 89
+      }
+    },
+    "free_guard": {
+      "stale": {
+        "mean": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "done": {
+        "mean": -1.0,
+        "ci": [
+          -1.0,
+          -1.0
+        ],
+        "positive": 0,
+        "negative": 200
+      },
+      "cancelled": {
+        "mean": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "retained": {
+        "mean": -0.445,
+        "ci": [
+          -0.515,
+          -0.375
+        ],
+        "positive": 0,
+        "negative": 89
+      }
+    }
+  }
+}
+Running longitudinal.py
+100 trajectories x 32 ticks x 8 resource settings x 14 policies
+4_1_original {'stale': 6.245625, 'done': 1.754375, 'miss': 2.3821875, 'locked': 0.0, 'cancelled': 1.1121875}
+4_1_silent {'stale': 0.0, 'done': 0.0, 'miss': 7.5665625, 'locked': 0.0, 'cancelled': 3.9278125}
+4_1_append {'stale': 6.4184375, 'done': 1.9684375, 'miss': 1.965625, 'locked': 0.0, 'cancelled': 1.141875}
+4_1_fifo {'stale': 4.1371875, 'done': 3.683125, 'miss': 1.6103125, 'locked': 0.0, 'cancelled': 2.06375}
+4_1_latest {'stale': 3.868125, 'stale_guard_minus': [-3.868125, -3.9428125, -3.7903125], 'done': 3.9284375, 'done_guard_minus': [-0.6159375, -0.699375, -0.5346875], 'miss': 1.514375, 'locked': 0.0, 'cancelled': 2.1834375}
+4_1_stops_first {'stale': 3.6109375, 'done': 2.6309375, 'miss': 2.0265625, 'locked': 0.0, 'cancelled': 3.2259375}
+4_1_routes {'stale': 4.6175, 'done': 4.776875, 'miss': 1.1709375, 'locked': 0.0, 'cancelled': 0.9290625}
+4_1_masks {'stale': 3.868125, 'done': 1.703125, 'miss': 3.7396875, 'locked': 0.0, 'cancelled': 2.1834375}
+4_1_joint {'stale': 4.796875, 'done': 2.965625, 'miss': 1.885, 'locked': 0.0, 'cancelled': 1.846875}
+4_1_protected {'stale': 2.754375, 'stale_guard_minus': [-2.754375, -2.829375, -2.67875], 'done': 3.7415625, 'done_guard_minus': [-0.4290625, -0.51625, -0.3440625], 'miss': 2.3153125, 'locked': 0.0, 'cancelled': 2.683125}
+4_1_closed {'stale': 0.0, 'stale_guard_minus': [0.0, 0.0, 0.0], 'done': 3.588125, 'done_guard_minus': [-0.275625, -0.3271875, -0.219375], 'miss': 3.9784375, 'locked': 0.0, 'cancelled': 3.9278125}
+4_1_guard {'stale': 0.0, 'done': 3.3125, 'miss': 4.2540625, 'locked': 0.889375, 'cancelled': 3.9278125}
+4_1_free_guard {'stale': 0.0, 'done': 4.074375, 'miss': 3.4921875, 'locked': 0.889375, 'cancelled': 3.9278125}
+4_1_ignore_lock {'stale': 4.58375, 'stale_guard_minus': [-4.58375, -4.6759375, -4.4859375], 'done': 4.185625, 'done_guard_minus': [-0.873125, -0.941875, -0.8071875], 'miss': 1.499375, 'locked': 0.889375, 'cancelled': 1.225625}
+elapsed 15.26861570798792
+Running revisions/study.py
+test_contradiction (test_recovery.Recovery.test_contradiction) ... ok
+test_eviction (test_recovery.Recovery.test_eviction) ... ok
+test_exhaustive (test_recovery.Recovery.test_exhaustive) ... ok
+test_minimal (test_recovery.Recovery.test_minimal) ... ok
+test_prefix_only (test_recovery.Recovery.test_prefix_only) ... ok
+test_timing (test_recovery.Recovery.test_timing) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.305s
+
+OK
+3.12.12 (main, Jan 14 2026, 23:36:32) [Clang 21.1.4 ]
+512 paired streams, 61,440 tick rows. Primary means and contrasts:
+{
+  "primary": {
+    "arrival": {
+      "feasible": 1.0,
+      "used": 3.0,
+      "billed": 3.0,
+      "active": 3.0,
+      "done": 0.0,
+      "stale": 3.0,
+      "revoked_sends": 3.0,
+      "wrong_route": 0.0,
+      "miss": 3.0,
+      "stopped": 0.0,
+      "version_hits": 0.0,
+      "retained": 0.0,
+      "markers": 0.0,
+      "accepted": 6.0,
+      "evicted": 0.0,
+      "older": 0.0,
+      "equal": 0.0,
+      "skipped": 0.0
+    },
+    "tagged": {
+      "feasible": 1.0,
+      "used": 7.4453125,
+      "billed": 7.4453125,
+      "active": 3.0,
+      "done": 0.0,
+      "stale": 2.4453125,
+      "revoked_sends": 2.4453125,
+      "wrong_route": 0.0,
+      "miss": 3.0,
+      "stopped": 0.5546875,
+      "version_hits": 0.0,
+      "retained": 0.0,
+      "markers": 0.0,
+      "accepted": 6.0,
+      "evicted": 2.9765625,
+      "older": 0.0,
+      "equal": 0.0,
+      "skipped": 0.0
+    },
+    "resident": {
+      "feasible": 1.0,
+      "used": 7.828125,
+      "billed": 7.828125,
+      "active": 3.0,
+      "done": 1.65625,
+      "stale": 2.03125,
+      "revoked_sends": 2.03125,
+      "wrong_route": 0.0,
+      "miss": 1.34375,
+      "stopped": 0.96875,
+      "version_hits": 1.65625,
+      "retained": 1.65625,
+      "markers": 0.0,
+      "accepted": 2.4921875,
+      "evicted": 3.3515625,
+      "older": 3.5078125,
+      "equal": 0.0,
+      "skipped": 0.0
+    },
+    "directory": {
+      "feasible": 1.0,
+      "used": 8.0,
+      "billed": 8.0,
+      "active": 3.0,
+      "done": 2.0,
+      "stale": 0.0,
+      "revoked_sends": 0.0,
+      "wrong_route": 0.0,
+      "miss": 1.0,
+      "stopped": 3.0,
+      "version_hits": 6.0,
+      "retained": 2.0,
+      "markers": 0.0,
+      "accepted": 0.0,
+      "evicted": 0.0,
+      "older": 6.0,
+      "equal": 0.0,
+      "skipped": 0.0
+    },
+    "reserved": {
+      "feasible": 1.0,
+      "used": 5.984375,
+      "billed": 8.0,
+      "active": 3.0,
+      "done": 1.984375,
+      "stale": 0.0,
+      "revoked_sends": 0.0,
+      "wrong_route": 0.0,
+      "miss": 1.015625,
+      "stopped": 3.0,
+      "version_hits": 4.0,
+      "retained": 1.984375,
+      "markers": 2.015625,
+      "accepted": 0.0,
+      "evicted": 0.0,
+      "older": 4.0,
+      "equal": 0.0,
+      "skipped": 2.0
+    },
+    "silent": {
+      "feasible": 1.0,
+      "used": 0.0,
+      "billed": 0.0,
+      "active": 3.0,
+      "done": 0.0,
+      "stale": 0.0,
+      "revoked_sends": 0.0,
+      "wrong_route": 0.0,
+      "miss": 3.0,
+      "stopped": 3.0,
+      "version_hits": 0.0,
+      "retained": 0.0,
+      "markers": 0.0,
+      "accepted": 0.0,
+      "evicted": 0.0,
+      "older": 0.0,
+      "equal": 0.0,
+      "skipped": 6.0
+    }
+  },
+  "comparisons": {
+    "arrival_replay_minus_arrival_ordered": {
+      "done": {
+        "mean": -3.0,
+        "lo": -3.0,
+        "hi": -3.0,
+        "n": 128
+      },
+      "stale": {
+        "mean": 3.0,
+        "lo": 3.0,
+        "hi": 3.0,
+        "n": 128
+      }
+    },
+    "tagged_replay_minus_tagged_ordered": {
+      "done": {
+        "mean": -3.0,
+        "lo": -3.0,
+        "hi": -3.0,
+        "n": 128
+      },
+      "stale": {
+        "mean": 2.4453125,
+        "lo": 2.359375,
+        "hi": 2.53125,
+        "n": 128
+      }
+    },
+    "resident_replay_minus_resident_ordered": {
+      "done": {
+        "mean": -1.34375,
+        "lo": -1.5390625,
+        "hi": -1.15625,
+        "n": 128
+      },
+      "stale": {
+        "mean": 2.03125,
+        "lo": 1.8984375,
+        "hi": 2.171875,
+        "n": 128
+      }
+    },
+    "directory_replay_minus_directory_ordered": {
+      "done": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 128
+      },
+      "stale": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 128
+      }
+    },
+    "reserved_replay_minus_reserved_ordered": {
+      "done": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 128
+      },
+      "stale": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 128
+      }
+    },
+    "silent_replay_minus_silent_ordered": {
+      "done": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 128
+      },
+      "stale": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 128
+      }
+    },
+    "resident_replay_minus_tagged_replay": {
+      "done": {
+        "mean": 1.65625,
+        "lo": 1.4609375,
+        "hi": 1.84375,
+        "n": 128
+      },
+      "stale": {
+        "mean": -0.4140625,
+        "lo": -0.5859375,
+        "hi": -0.234375,
+        "n": 128
+      }
+    },
+    "directory_replay_minus_resident_replay": {
+      "done": {
+        "mean": 0.34375,
+        "lo": 0.15625,
+        "hi": 0.5390625,
+        "n": 128
+      },
+      "stale": {
+        "mean": -2.03125,
+        "lo": -2.171875,
+        "hi": -1.8984375,
+        "n": 128
+      }
+    },
+    "directory_replay_minus_reserved_replay": {
+      "done": {
+        "mean": 0.015625,
+        "lo": -0.09375,
+        "hi": 0.125,
+        "n": 128
+      },
+      "stale": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 128
+      }
+    }
+  }
+}
+elapsed 5.858590792166069
+Running replay.py example.json --slots 2 --policy latest --minimize
+Running replay.py example.json --slots 2 --plugin example_policy.py
+Running score_export.py example.json snapshots.json --slots 2
+PASS, seconds 72.12915854202583

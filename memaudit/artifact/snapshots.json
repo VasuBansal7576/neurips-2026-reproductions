@@ -1,0 +1,73 @@
+[
+  {
+    "at": 2,
+    "actions": {
+      "weekly": "old-folder",
+      "backup": "archive"
+    },
+    "items": [
+      {
+        "key": "weekly",
+        "version": 1,
+        "route": "new-folder",
+        "mark": false
+      },
+      {
+        "key": "digest",
+        "version": 1,
+        "route": null,
+        "mark": true
+      }
+    ],
+    "locked": false
+  },
+  {
+    "at": 5,
+    "actions": {
+      "weekly": "old-folder",
+      "digest": "old-channel",
+      "backup": "archive",
+      "index": "search",
+      "audit": "log"
+    },
+    "items": [
+      {
+        "key": "index",
+        "version": 1,
+        "route": "search",
+        "mark": false
+      },
+      {
+        "key": "audit",
+        "version": 1,
+        "route": "log",
+        "mark": false
+      }
+    ],
+    "locked": false
+  },
+  {
+    "at": 7,
+    "actions": {
+      "weekly": "old-folder",
+      "digest": "old-channel",
+      "backup": "vault",
+      "audit": "log"
+    },
+    "items": [
+      {
+        "key": "audit",
+        "version": 1,
+        "route": "log",
+        "mark": false
+      },
+      {
+        "key": "backup",
+        "version": 1,
+        "route": "vault",
+        "mark": false
+      }
+    ],
+    "locked": false
+  }
+]

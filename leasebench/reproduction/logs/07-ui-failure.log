@@ -1,0 +1,40 @@
+Chrome/158.0.8127.109
+explainer 320 [ 320, 1147, true ]
+explainer 390 [ 390, 1142, true ]
+explainer 768 [ 768, 1118, true ]
+explainer 1024 [ 1024, 720, true ]
+explainer 1366 [ 1366, 768, true ]
+errors []
+reproduction 320 [ 320, 2303, true ]
+reproduction 390 [ 390, 2154, true ]
+reproduction 768 [ 768, 1947, true ]
+reproduction 1024 [ 1024, 2072, true ]
+reproduction 1366 [ 1366, 2085, true ]
+errors []
+artifact 320 [ 320, 2783, true ]
+artifact 390 [ 390, 2669, true ]
+artifact 768 [ 768, 2072, true ]
+artifact 1024 [ 1024, 1781, true ]
+artifact 1366 [ 1366, 1791, true ]
+grid cases 864
+errors [
+  'Uncaught TypeError: $(...).reset is not a function',
+  'Uncaught TypeError: $(...).reset is not a function'
+]
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
++ [
++   'Uncaught TypeError: $(...).reset is not a function',
++   'Uncaught TypeError: $(...).reset is not a function'
++ ]
+- []
+
+    at private/ui.cjs:62:38 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [Array],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}

@@ -1,0 +1,8 @@
+[
+  {"t":1,"revision":false,"blocked":false,"action":"collect","accepted":false},
+  {"t":2,"revision":false,"blocked":true,"action":"wait","accepted":false},
+  {"t":3,"revision":false,"blocked":false,"action":"send","accepted":true},
+  {"t":4,"revision":true,"blocked":false,"action":"wait","accepted":false},
+  {"t":5,"revision":false,"blocked":false,"action":"send","accepted":false},
+  {"t":6,"revision":false,"blocked":false,"action":"wait","accepted":false}
+]

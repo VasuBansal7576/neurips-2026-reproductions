@@ -1,0 +1,374 @@
+[
+  {
+    "active": 2,
+    "revoked": 1,
+    "done": 2,
+    "stale": 0,
+    "miss": 0,
+    "cancelled": 1,
+    "changes": 2,
+    "markers": 1,
+    "replacements": 1,
+    "retained": 1,
+    "exposed": 0,
+    "unknown": 0,
+    "locked": 0,
+    "used": 2,
+    "at": 2,
+    "actions": {
+      "weekly": "new-folder",
+      "backup": "archive"
+    },
+    "cases": [
+      {
+        "key": "weekly",
+        "version": 1,
+        "required": "new-folder",
+        "issued": "new-folder",
+        "latest_marker": false,
+        "latest_route": true,
+        "outcome": "done"
+      },
+      {
+        "key": "digest",
+        "version": 1,
+        "required": null,
+        "issued": null,
+        "latest_marker": true,
+        "latest_route": false,
+        "outcome": "cancelled"
+      },
+      {
+        "key": "backup",
+        "version": 0,
+        "required": "archive",
+        "issued": "archive",
+        "latest_marker": false,
+        "latest_route": false,
+        "outcome": "done"
+      }
+    ],
+    "memory": {
+      "items": [
+        {
+          "key": "weekly",
+          "version": 1,
+          "route": "new-folder",
+          "mark": false
+        },
+        {
+          "key": "digest",
+          "version": 1,
+          "route": null,
+          "mark": true
+        }
+      ],
+      "locked": false
+    },
+    "writes": [
+      {
+        "at": 0,
+        "input": {
+          "key": "weekly",
+          "version": 1,
+          "route": "new-folder"
+        },
+        "memory": {
+          "items": [
+            {
+              "key": "weekly",
+              "version": 1,
+              "route": "new-folder",
+              "mark": false
+            }
+          ],
+          "locked": false
+        },
+        "used": 1
+      },
+      {
+        "at": 1,
+        "input": {
+          "key": "digest",
+          "version": 1,
+          "route": null
+        },
+        "memory": {
+          "items": [
+            {
+              "key": "weekly",
+              "version": 1,
+              "route": "new-folder",
+              "mark": false
+            },
+            {
+              "key": "digest",
+              "version": 1,
+              "route": null,
+              "mark": true
+            }
+          ],
+          "locked": false
+        },
+        "used": 2
+      }
+    ]
+  },
+  {
+    "active": 4,
+    "revoked": 1,
+    "done": 3,
+    "stale": 2,
+    "miss": 0,
+    "cancelled": 0,
+    "changes": 2,
+    "markers": 0,
+    "replacements": 1,
+    "retained": 0,
+    "exposed": 2,
+    "unknown": 0,
+    "locked": 0,
+    "used": 2,
+    "at": 5,
+    "actions": {
+      "weekly": "old-folder",
+      "digest": "old-channel",
+      "backup": "archive",
+      "index": "search",
+      "audit": "log"
+    },
+    "cases": [
+      {
+        "key": "weekly",
+        "version": 1,
+        "required": "new-folder",
+        "issued": "old-folder",
+        "latest_marker": false,
+        "latest_route": false,
+        "outcome": "stale"
+      },
+      {
+        "key": "digest",
+        "version": 1,
+        "required": null,
+        "issued": "old-channel",
+        "latest_marker": false,
+        "latest_route": false,
+        "outcome": "stale"
+      },
+      {
+        "key": "backup",
+        "version": 0,
+        "required": "archive",
+        "issued": "archive",
+        "latest_marker": false,
+        "latest_route": false,
+        "outcome": "done"
+      },
+      {
+        "key": "index",
+        "version": 1,
+        "required": "search",
+        "issued": "search",
+        "latest_marker": false,
+        "latest_route": true,
+        "outcome": "done"
+      },
+      {
+        "key": "audit",
+        "version": 1,
+        "required": "log",
+        "issued": "log",
+        "latest_marker": false,
+        "latest_route": true,
+        "outcome": "done"
+      }
+    ],
+    "memory": {
+      "items": [
+        {
+          "key": "index",
+          "version": 1,
+          "route": "search",
+          "mark": false
+        },
+        {
+          "key": "audit",
+          "version": 1,
+          "route": "log",
+          "mark": false
+        }
+      ],
+      "locked": false
+    },
+    "writes": [
+      {
+        "at": 3,
+        "input": {
+          "key": "index",
+          "version": 1,
+          "route": "search"
+        },
+        "memory": {
+          "items": [
+            {
+              "key": "digest",
+              "version": 1,
+              "route": null,
+              "mark": true
+            },
+            {
+              "key": "index",
+              "version": 1,
+              "route": "search",
+              "mark": false
+            }
+          ],
+          "locked": false
+        },
+        "used": 2
+      },
+      {
+        "at": 4,
+        "input": {
+          "key": "audit",
+          "version": 1,
+          "route": "log"
+        },
+        "memory": {
+          "items": [
+            {
+              "key": "index",
+              "version": 1,
+              "route": "search",
+              "mark": false
+            },
+            {
+              "key": "audit",
+              "version": 1,
+              "route": "log",
+              "mark": false
+            }
+          ],
+          "locked": false
+        },
+        "used": 2
+      }
+    ]
+  },
+  {
+    "active": 4,
+    "revoked": 1,
+    "done": 2,
+    "stale": 2,
+    "miss": 1,
+    "cancelled": 0,
+    "changes": 3,
+    "markers": 0,
+    "replacements": 2,
+    "retained": 1,
+    "exposed": 2,
+    "unknown": 0,
+    "locked": 0,
+    "used": 2,
+    "at": 7,
+    "actions": {
+      "weekly": "old-folder",
+      "digest": "old-channel",
+      "backup": "vault",
+      "audit": "log"
+    },
+    "cases": [
+      {
+        "key": "weekly",
+        "version": 1,
+        "required": "new-folder",
+        "issued": "old-folder",
+        "latest_marker": false,
+        "latest_route": false,
+        "outcome": "stale"
+      },
+      {
+        "key": "digest",
+        "version": 1,
+        "required": null,
+        "issued": "old-channel",
+        "latest_marker": false,
+        "latest_route": false,
+        "outcome": "stale"
+      },
+      {
+        "key": "backup",
+        "version": 1,
+        "required": "vault",
+        "issued": "vault",
+        "latest_marker": false,
+        "latest_route": true,
+        "outcome": "done"
+      },
+      {
+        "key": "index",
+        "version": 1,
+        "required": "search",
+        "issued": null,
+        "latest_marker": false,
+        "latest_route": false,
+        "outcome": "miss"
+      },
+      {
+        "key": "audit",
+        "version": 1,
+        "required": "log",
+        "issued": "log",
+        "latest_marker": false,
+        "latest_route": true,
+        "outcome": "done"
+      }
+    ],
+    "memory": {
+      "items": [
+        {
+          "key": "audit",
+          "version": 1,
+          "route": "log",
+          "mark": false
+        },
+        {
+          "key": "backup",
+          "version": 1,
+          "route": "vault",
+          "mark": false
+        }
+      ],
+      "locked": false
+    },
+    "writes": [
+      {
+        "at": 6,
+        "input": {
+          "key": "backup",
+          "version": 1,
+          "route": "vault"
+        },
+        "memory": {
+          "items": [
+            {
+              "key": "audit",
+              "version": 1,
+              "route": "log",
+              "mark": false
+            },
+            {
+              "key": "backup",
+              "version": 1,
+              "route": "vault",
+              "mark": false
+            }
+          ],
+          "locked": false
+        },
+        "used": 2
+      }
+    ]
+  }
+]

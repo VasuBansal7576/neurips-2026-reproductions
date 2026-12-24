@@ -1,0 +1,9 @@
+byte-identical schedules.json
+byte-identical packages.jsonl
+byte-identical outcomes.jsonl
+byte-identical figure2.svg
+byte-identical inputs.js
+view.js metadata refreshed (details in results.json)
+byte-identical order_outcomes.csv
+New metadata fields ['runtime_seconds_first_sweep', 'hardware']
+All comparison, interval and order data identical

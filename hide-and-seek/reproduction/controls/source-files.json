@@ -1,0 +1,862 @@
+{
+  "raw-pro/feature-test/detector-features/libero-10/task_000": [
+    {
+      "path": "raw-pro/feature-test/detector-features/libero-10/task_000/episode_0000.npz",
+      "size": 13933217,
+      "lfs": {
+        "oid": "0782cc2a1c4a360126fec6b9be309c66b829bceee7adef904cb371011c9b1d58",
+        "size": 13933217,
+        "pointerSize": 133
+      }
+    },
+    {
+      "path": "raw-pro/feature-test/detector-features/libero-10/task_000/episode_0001.npz",
+      "size": 7797877,
+      "lfs": {
+        "oid": "aceff9d102ab135d9f0fbd05b44dd6caa0fe6c90c17a1872dd74041ca0e8843f",
+        "size": 7797877,
+        "pointerSize": 132
+      }
+    }
+  ],
+  "dtw-features-1step": [
+    {
+      "path": "dtw-features-1step/s7.npz",
+      "size": 3267130906,
+      "lfs": {
+        "oid": "2af7c762de10adcaed8684836e521f3ab4801a68e8afc77494c88e0545b0b6c1",
+        "size": 3267130906,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "dtw-features": [
+    {
+      "path": "dtw-features/s101.npz",
+      "size": 664417706,
+      "lfs": {
+        "oid": "c685656f32101bbf0c9ee3c1f39bebe638c4cc0d3db82e86dc0de23036aefd06",
+        "size": 664417706,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "dtw-features/s7.npz",
+      "size": 651785642,
+      "lfs": {
+        "oid": "246ef63fe6a16e2c2529d499dc12bd1ef26500eb33a9664b3316f52eb61288df",
+        "size": 651785642,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "dtw-features/s808.npz",
+      "size": 639153578,
+      "lfs": {
+        "oid": "632575eaafd779e621aa62c0fd7f92aba376cd8bbe6f37c64522003929a9e3dc",
+        "size": 639153578,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "dtw-features/s909.npz",
+      "size": 643806634,
+      "lfs": {
+        "oid": "99ea4d7c49686e3c222da5c8f6bbe5e1b6720485a41aa1a5ef5c3d2bbfc524ae",
+        "size": 643806634,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "raw": [
+    {
+      "path": "raw/s101.tar",
+      "size": 6881525760,
+      "lfs": {
+        "oid": "8ca9b63c856922783fe53a5c4e9703007ea33dd8ea05b37ea6010e4fde895a0f",
+        "size": 6881525760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "raw/s202.tar",
+      "size": 6710210560,
+      "lfs": {
+        "oid": "bc4a9b51f22747d3ab8a9fa100c0491dccf6d82a28149bc5665ea3c345201101",
+        "size": 6710210560,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "raw/s303.tar",
+      "size": 6716712960,
+      "lfs": {
+        "oid": "180a46866c4740c306ad238e4f4bf2abb128671761f053f125d295198ed9ce08",
+        "size": 6716712960,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "raw/s404.tar",
+      "size": 6762977280,
+      "lfs": {
+        "oid": "be12532de1a557530cea9798cb6f08e6872bd5e05469e7db6a76eb67598dd0db",
+        "size": 6762977280,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "raw/s505.tar",
+      "size": 6710405120,
+      "lfs": {
+        "oid": "53e03cb69f72a395106eea8cac1eedfa4e4b7b2e927763e131ded26c49c6984e",
+        "size": 6710405120,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "raw/s606.tar",
+      "size": 6641131520,
+      "lfs": {
+        "oid": "096fafd73b612dfc57e8abbe009d3274af4f45e842e9c976461cf8e07d225a9c",
+        "size": 6641131520,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "raw/s7.tar",
+      "size": 6753402880,
+      "lfs": {
+        "oid": "70328991bbcb94822a6ede972b63e064ed0ab217801ca4cbaa9551f3f7a95cff",
+        "size": 6753402880,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "raw/s707.tar",
+      "size": 6703769600,
+      "lfs": {
+        "oid": "cf196e303537a45972e35b43a3951bc24a71e2e0b905adf5b022190bb88bda7a",
+        "size": 6703769600,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "raw/s808.tar",
+      "size": 6624604160,
+      "lfs": {
+        "oid": "ebc4914bf14f524446f61e9126eae711cea9e2dad42632b3ce1e8958896a7ed4",
+        "size": 6624604160,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "raw/s909.tar",
+      "size": 6674216960,
+      "lfs": {
+        "oid": "99c8c5403524b2d744eebb2d737a4bb015661ad06b886fdb966ad789ab220234",
+        "size": 6674216960,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "runs/last/s7/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/last/s7/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1635184640,
+      "lfs": {
+        "oid": "48c27a2b86f9d3b633460ac31f686c978f2567951b49f028ac0514d66dcdd35a",
+        "size": 1635184640,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/last/s7/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 1426503680,
+      "lfs": {
+        "oid": "1ba650d0642519b173c35febef9088d197d2b98ae4b4961812600e9a21c574b9",
+        "size": 1426503680,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/last/s7/LIBERO/hide-and-seek/windows.tar",
+      "size": 1633576960,
+      "lfs": {
+        "oid": "1b9c22911dfec7223703ee8057254c363adf680461b71239e8aee2d0c3d2266d",
+        "size": 1633576960,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "runs/mean/s7/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/mean/s7/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1635184640,
+      "lfs": {
+        "oid": "7d12047014054513a47470189d778d2ede979735ffdb35d967f9c05aa49c1055",
+        "size": 1635184640,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s7/LIBERO/hide-and-seek/lag-labels.tar",
+      "size": 888064000,
+      "lfs": {
+        "oid": "ed9e7d7cf6815e1147d19dff248c2e14b14e287e3af22f7ea234ca76b5c092c1",
+        "size": 888064000,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/mean/s7/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 3653068800,
+      "lfs": {
+        "oid": "442800a14f40fd7c1dd38372e815dc60548b5721e23a261ab4cca06cbcd39967",
+        "size": 3653068800,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s7/LIBERO/hide-and-seek/windows.tar",
+      "size": 1633576960,
+      "lfs": {
+        "oid": "dd61f41ac0a1caf0d907ce108ce39535454389461fd2539781730b7c961f5a4d",
+        "size": 1633576960,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "runs/hns/s7/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/hns/s7/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1635184640,
+      "lfs": {
+        "oid": "b9daed26cc80d3b1c388062d845a8774f163a3157463da86abe3416a8febc764",
+        "size": 1635184640,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/hns/s7/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 362076160,
+      "lfs": {
+        "oid": "22be0cd3ef323ae89fc7c561ac209d96b083aef4d6e6a15cb4814d88ed7e2c2e",
+        "size": 362076160,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/hns/s7/LIBERO/hide-and-seek/windows.tar",
+      "size": 409241600,
+      "lfs": {
+        "oid": "69f4dcf8012c7d48738a78c2f8e4f6f872fa41bac719a60d56fba78a936c1424",
+        "size": 409241600,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "runs/mean/s101/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/mean/s101/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1666754560,
+      "lfs": {
+        "oid": "7480fcc85afbfb2e20e7a5770da9dfbb271575c5cd7a0a4889038e1fdf3d5224",
+        "size": 1666754560,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s101/LIBERO/hide-and-seek/lag-labels.tar",
+      "size": 905144320,
+      "lfs": {
+        "oid": "9dbf5425cfe7568b6fce1d6df7d19769aab90d99fc9fea4801bc3ac6552389e8",
+        "size": 905144320,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/mean/s101/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 3661987840,
+      "lfs": {
+        "oid": "95fdc5bb254b7f96b73b814d8efb7310e7ab7f2a81cdb8861ccc6a109da68c2d",
+        "size": 3661987840,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s101/LIBERO/hide-and-seek/windows.tar",
+      "size": 1665116160,
+      "lfs": {
+        "oid": "4d2d585c739585b0d64e59e5a36f7307744169190584cafe9b815a5662a8e298",
+        "size": 1665116160,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "runs/mean/s202/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/mean/s202/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1624852480,
+      "lfs": {
+        "oid": "e2bad4a106998acb480da764290327083fb313d5d17f235c1ac3931d3354450f",
+        "size": 1624852480,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s202/LIBERO/hide-and-seek/lag-labels.tar",
+      "size": 882462720,
+      "lfs": {
+        "oid": "292bbf3d866d29a250a19e9b42fe762e7020e6649dee67a4a66624f5f08f7d2b",
+        "size": 882462720,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/mean/s202/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 3650099200,
+      "lfs": {
+        "oid": "a06fd16f146fbc246891f7fdd72c786b7065e5d3f9a64b148d1864e0c72e34b0",
+        "size": 3650099200,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s202/LIBERO/hide-and-seek/windows.tar",
+      "size": 1623255040,
+      "lfs": {
+        "oid": "ae28c4e88b903917e345b146e4820551ea0900dcc97daeefc90aab1f139e42d6",
+        "size": 1623255040,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "runs/mean/s303/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/mean/s303/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1626408960,
+      "lfs": {
+        "oid": "884eeb09ef9843cc71ffbb829eb59a7e74d807c5b71b3ab2dddc6e7dfaebf7ca",
+        "size": 1626408960,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s303/LIBERO/hide-and-seek/lag-labels.tar",
+      "size": 883312640,
+      "lfs": {
+        "oid": "946235c2fca11aa7345b74091e36c87bd94ef389875699dd32519f05ebc2a09c",
+        "size": 883312640,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/mean/s303/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 3650549760,
+      "lfs": {
+        "oid": "b3d2de078eb58dddd1b9f79732a9b4c2a8ec4de6da2c0b5d7ad20f7df39ab37b",
+        "size": 3650549760,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s303/LIBERO/hide-and-seek/windows.tar",
+      "size": 1624811520,
+      "lfs": {
+        "oid": "9ef892f52605b60fdde1a424f4504753d9da5ccf9315cb9595627fbf6b942d8d",
+        "size": 1624811520,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "runs/mean/s404/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/mean/s404/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1637898240,
+      "lfs": {
+        "oid": "ce12260e5e0b19ca127e6a5d0a5fc869afbe0e239ffaf43e915bf2e84e2b86da",
+        "size": 1637898240,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s404/LIBERO/hide-and-seek/lag-labels.tar",
+      "size": 889528320,
+      "lfs": {
+        "oid": "72c869fc8159531596d8e1f8a585e618f790f88970a3c5559491eceef2c3e318",
+        "size": 889528320,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/mean/s404/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 3653806080,
+      "lfs": {
+        "oid": "5bd47a049e388a5d967b1cad1c015ab0ee0c342b7ba00f12a575ef3b10aa2a64",
+        "size": 3653806080,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s404/LIBERO/hide-and-seek/windows.tar",
+      "size": 1636290560,
+      "lfs": {
+        "oid": "3ff6c0cbf3b51e683410725b6fee5f2eb0097e46d9ff4d6ff432252948c4a194",
+        "size": 1636290560,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "runs/mean/s505/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/mean/s505/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1624350720,
+      "lfs": {
+        "oid": "6fa50f7a66eeb5eeafd78769f782c87d2056dd10d4fc2742e29396676921caef",
+        "size": 1624350720,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s505/LIBERO/hide-and-seek/lag-labels.tar",
+      "size": 882196480,
+      "lfs": {
+        "oid": "6c80a4e14de77c4b259ca971626cb5aefdf568ab29bd36f615770b922829744d",
+        "size": 882196480,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/mean/s505/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 3649945600,
+      "lfs": {
+        "oid": "7f6b24a184f7fba65448a89ee13735cd1e6a8b603abc9d08840656578c5a90f2",
+        "size": 3649945600,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s505/LIBERO/hide-and-seek/windows.tar",
+      "size": 1622753280,
+      "lfs": {
+        "oid": "9c90f6e3369209a015cafe155abf496edda298d91c4cbbec8f0e48ba4c634383",
+        "size": 1622753280,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "runs/mean/s606/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/mean/s606/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1607362560,
+      "lfs": {
+        "oid": "22d1f5aed2d2844b82c4dcfce2a46fefff1c64270740817cc97275b1cfef8cd3",
+        "size": 1607362560,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s606/LIBERO/hide-and-seek/lag-labels.tar",
+      "size": 873000960,
+      "lfs": {
+        "oid": "5317d56cf19ab56e8c8e19bafe0db2fb7dee8f9f46b702466dd957991af3b8b8",
+        "size": 873000960,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/mean/s606/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 3645194240,
+      "lfs": {
+        "oid": "838a48c88c4e8c6cf7ebedf869bcaefb473b21f05933aeb13d402103542a0773",
+        "size": 3645194240,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s606/LIBERO/hide-and-seek/windows.tar",
+      "size": 1605775360,
+      "lfs": {
+        "oid": "44a0d6f7875e3de710c027a2877e6a116bd8a6b142dfab6ff7270d738465eba5",
+        "size": 1605775360,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "runs/mean/s707/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/mean/s707/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1622528000,
+      "lfs": {
+        "oid": "5271ead48b237c39be43570cbd8bfd86905e348854d92919a260e07da9bff409",
+        "size": 1622528000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s707/LIBERO/hide-and-seek/lag-labels.tar",
+      "size": 881213440,
+      "lfs": {
+        "oid": "0d861c825e4088503f9df10f53f3760f2f07c0bc8adf270c5d83010adb197748",
+        "size": 881213440,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/mean/s707/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 3649505280,
+      "lfs": {
+        "oid": "b1eb2d5b9bb67ce4c1362596d48d88ac5e420e16a34a1d0cba867f6b01ec28fa",
+        "size": 3649505280,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s707/LIBERO/hide-and-seek/windows.tar",
+      "size": 1620930560,
+      "lfs": {
+        "oid": "d2ccb7bae9c77bc09e4abe1aec4584006bb84f2c1cb4e2ecfca0f02abc39a66b",
+        "size": 1620930560,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "runs/mean/s808/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/mean/s808/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1603788800,
+      "lfs": {
+        "oid": "ed9374b9792c8e0656d5d4967fb7ff3ad5c70a488290d72b1612959405e95a24",
+        "size": 1603788800,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s808/LIBERO/hide-and-seek/lag-labels.tar",
+      "size": 871075840,
+      "lfs": {
+        "oid": "83f90029d16620ea15ab9a20e32a5c7d69cade38a488bb3407c54bec9b4f79c7",
+        "size": 871075840,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/mean/s808/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 3644160000,
+      "lfs": {
+        "oid": "d996a7281cd680fda6dfa5540ffb66fcf03be1684cb6c91d3f7578797105a36d",
+        "size": 3644160000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s808/LIBERO/hide-and-seek/windows.tar",
+      "size": 1602211840,
+      "lfs": {
+        "oid": "6671cf444bf4836e0de77a87e7d91878e205ea7b35997710a2f1ceb95e3eeec8",
+        "size": 1602211840,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "runs/mean/s909/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/mean/s909/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1615616000,
+      "lfs": {
+        "oid": "aceed10419a5607e3a082724bb5ee4ea7b24b380bbcc479b9d917b4ae76ca350",
+        "size": 1615616000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s909/LIBERO/hide-and-seek/lag-labels.tar",
+      "size": 877465600,
+      "lfs": {
+        "oid": "6cdc8e5391b4445ae32545ef0604f81d9d02a99a2044a8990e1f1d46c39ead4d",
+        "size": 877465600,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/mean/s909/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 3647569920,
+      "lfs": {
+        "oid": "c886aad53278f8c263837d2cd4cce6ccd83e2b4889dba82df2bad89fc731bcae",
+        "size": 3647569920,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/mean/s909/LIBERO/hide-and-seek/windows.tar",
+      "size": 1614028800,
+      "lfs": {
+        "oid": "ae29b129be343179100ff978af6359be0181e69f2504f99b8e55c6838ace4f88",
+        "size": 1614028800,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "runs/hns/s101/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/hns/s101/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1666754560,
+      "lfs": {
+        "oid": "23a634a5053b77a89a4bf04ab461c4ef3f00c06cdac6ff44355dd2461a854951",
+        "size": 1666754560,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/hns/s101/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 362147840,
+      "lfs": {
+        "oid": "8143afbbb4d6336fc4cbbec29b2c1b072afce023412063ef9f60c71203ad120e",
+        "size": 362147840,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/hns/s101/LIBERO/hide-and-seek/windows.tar",
+      "size": 417075200,
+      "lfs": {
+        "oid": "5091a093092a240a76ade99148d811b32c1ca13c34d299e65ca9a82af3878bb5",
+        "size": 417075200,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "runs/hns/s202/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/hns/s202/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1624852480,
+      "lfs": {
+        "oid": "1a4eb1bd1d270b10e0d9ea0cc638b30749bc551655306f3dd7e23ec0016b5051",
+        "size": 1624852480,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/hns/s202/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 362055680,
+      "lfs": {
+        "oid": "a83cc491e0cd7d958bf83335c6ce7c1706a32af3b49c4f7c79c3fb97b8b4ec7b",
+        "size": 362055680,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/hns/s202/LIBERO/hide-and-seek/windows.tar",
+      "size": 406661120,
+      "lfs": {
+        "oid": "885f9466e413ab16ab16293b781c536f2730895a376726f91088fa80f34e9f27",
+        "size": 406661120,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "runs/hns/s303/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/hns/s303/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1626408960,
+      "lfs": {
+        "oid": "d8dcc4e5eeb283d503f34a5a7f325ea8f02b2fcbc30305c2092bb739402f2af4",
+        "size": 1626408960,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/hns/s303/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 362055680,
+      "lfs": {
+        "oid": "ce6151a4b505aca0c0d308978659da43caa2f2264908e36dc3b52821f93f1c39",
+        "size": 362055680,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/hns/s303/LIBERO/hide-and-seek/windows.tar",
+      "size": 407060480,
+      "lfs": {
+        "oid": "caee202b024fdbb06965e109d86265214351884cc7568eb965d51ba4e3581c92",
+        "size": 407060480,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "runs/hns/s404/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/hns/s404/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1637898240,
+      "lfs": {
+        "oid": "3e1d4ed4bec7afde1b8d0ab04773f7dbcd65b64b176f49cfd4f0ca5200146f93",
+        "size": 1637898240,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/hns/s404/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 362076160,
+      "lfs": {
+        "oid": "41e321b27329079c46dee31e7d1620e0ca07b73a95348430c6e840ee4af891cc",
+        "size": 362076160,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/hns/s404/LIBERO/hide-and-seek/windows.tar",
+      "size": 409876480,
+      "lfs": {
+        "oid": "df9aa29f88b93fbd43531f17fb7d2e92029c81a03b2c23db3dd63b83ba34bac6",
+        "size": 409876480,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "runs/hns/s505/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/hns/s505/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1624350720,
+      "lfs": {
+        "oid": "607a2ecbda4965956ec59c91f8ce53e5132bc0b776c0bf4b2514b4db2763137f",
+        "size": 1624350720,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/hns/s505/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 362055680,
+      "lfs": {
+        "oid": "7f2da8b65cc65b76024a691f3dc7f40968e3e38753ed62a129ddc8166bd81df8",
+        "size": 362055680,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/hns/s505/LIBERO/hide-and-seek/windows.tar",
+      "size": 406487040,
+      "lfs": {
+        "oid": "7a9a09d590c791f5b71af569045695c69938e5d7c59b0fe4cb7560a9b189187c",
+        "size": 406487040,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "runs/hns/s606/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/hns/s606/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1607362560,
+      "lfs": {
+        "oid": "665d0fffeaa5c0627ad51b2b900441b9fac4656ce5ba3bd7de1711f5e240bf4d",
+        "size": 1607362560,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/hns/s606/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 362014720,
+      "lfs": {
+        "oid": "cab0716743b804425e4fd103db2c50fe57e4d040e782582ef208371ddad5ee6d",
+        "size": 362014720,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/hns/s606/LIBERO/hide-and-seek/windows.tar",
+      "size": 402319360,
+      "lfs": {
+        "oid": "abef86756a2ee21c7e441ba1c9efba5d6afb9657e3ab44fb5d80eb417db7dedf",
+        "size": 402319360,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "runs/hns/s707/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/hns/s707/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1622528000,
+      "lfs": {
+        "oid": "d2de0487099cdfe663e60bd15fcb988a98f1cf6468244d489828359c313472b3",
+        "size": 1622528000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/hns/s707/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 362035200,
+      "lfs": {
+        "oid": "d8ed20b5d858e74b9baec1b192c2c804bcb008b9eb3388e0a9199641005f909a",
+        "size": 362035200,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/hns/s707/LIBERO/hide-and-seek/windows.tar",
+      "size": 406067200,
+      "lfs": {
+        "oid": "f35aa8fd9dc29bddc3643003690da05f77e3da4cd3b1e28fb83d7c72f114317d",
+        "size": 406067200,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "runs/hns/s808/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/hns/s808/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1603788800,
+      "lfs": {
+        "oid": "074ed9370d98b03bd09c739e3b6e2d4136e60a9bafeec53fc92d084e3b92d82e",
+        "size": 1603788800,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/hns/s808/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 361994240,
+      "lfs": {
+        "oid": "be2262e270997e621ba27cd13939da8cef7bb1496c45961ed93c6a35f0b0ffb9",
+        "size": 361994240,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/hns/s808/LIBERO/hide-and-seek/windows.tar",
+      "size": 401418240,
+      "lfs": {
+        "oid": "9d0c7032261f771bfaea4f4c3b56d437b70f5d25b7f44c4fa3b016fbdbdbc2de",
+        "size": 401418240,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "runs/hns/s909/LIBERO/hide-and-seek": [
+    {
+      "path": "runs/hns/s909/LIBERO/hide-and-seek/ae-hidden.tar",
+      "size": 1615616000,
+      "lfs": {
+        "oid": "3378cd61a9afa9e14ae0b5bfb82cc1a3fb157e3f2ffdb4b5d95d30cce00a727e",
+        "size": 1615616000,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "runs/hns/s909/LIBERO/hide-and-seek/table-cells-paperhp.tar",
+      "size": 362035200,
+      "lfs": {
+        "oid": "8ba3d3492d74431018b0627530a33169092fd96e63352945d407768557b47837",
+        "size": 362035200,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "runs/hns/s909/LIBERO/hide-and-seek/windows.tar",
+      "size": 404408320,
+      "lfs": {
+        "oid": "4d53a96b0b1319b72b5c70ed4ddd65ae93320f19588bf90901ff559bdaf1f4c0",
+        "size": 404408320,
+        "pointerSize": 134
+      }
+    }
+  ]
+}

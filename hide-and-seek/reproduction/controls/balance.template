@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>How did an alarm win while missing more failures?</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#192d3b;--gray:#425967;--paper:#f9faf8;--card:#fff;--line:#d9e1df;--up:#087369;--down:#af4826;--zero:#8d9eaa;--track:#eef2f3}
+body{background:var(--paper);color:var(--ink);font:15px/1.44 system-ui,sans-serif;margin:0;font-variant-numeric:tabular-nums}
+main{max-width:880px;margin:auto;padding:clamp(14px,3.3vw,32px)}
+h1{font-size:clamp(24px,4.5vw,33px);line-height:1.08;letter-spacing:-.035em;margin:7px 0 10px;max-width:680px}
+.tag{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--up);font-weight:700}
+p{margin:6px 0 12px}.note,footer,summary{font-size:13px;color:var(--gray)}
+.switches{display:grid;grid-template-columns:1.65fr 1fr 1fr .88fr;gap:8px;margin:18px 0 10px}
+label{display:flex;min-width:0;flex-direction:column;font-size:12px;font-weight:650;color:var(--gray);justify-content:space-between}
+select{color:var(--ink);background:var(--card);padding:9px 6px;border:1px solid var(--zero);border-radius:6px;font:500 13px system-ui,sans-serif;cursor:pointer;margin-top:4px;width:100%}
+select:focus-visible,summary:focus-visible{outline:3px solid var(--up);outline-offset:2px}
+#measure{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:14px 16px;margin:16px 0 11px}
+#head{display:flex;justify-content:space-between;font-size:13px;color:var(--gray);margin-bottom:13px;gap:12px}
+.tip{border-left:3px solid var(--up);padding:1px 0 1px 10px;font-size:14px}
+.row{display:grid;grid-template-columns:minmax(130px,1fr) minmax(156px,1.65fr) 76px;gap:12px;margin-bottom:15px;align-items:center;font-weight:550;font-size:14px}
+.row.total{border-top:1px solid var(--line);padding-top:13px;font-weight:740;margin:0}
+.track{height:22px;background:var(--track);position:relative;overflow:hidden;border-radius:4px}
+.bar{position:absolute;top:0;bottom:0;border-radius:3px}
+.track:after{content:"";display:block;width:1px;left:50%;position:absolute;background:var(--zero);height:100%}
+.num{text-align:right;font-weight:750}
+.wins{color:var(--up)}.loses{color:var(--down)}
+.legend{display:flex;justify-content:space-between;gap:4px;font-size:12px;color:var(--gray);font-weight:560}
+summary{cursor:pointer;font-weight:650}
+table{width:100%;border-collapse:collapse;margin:9px 0 13px;font-size:14px}
+th,td{text-align:right;padding:5px 0;border-bottom:1px solid var(--line)}
+th{font-weight:650;font-size:12px;color:var(--gray)}
+th:first-child,td:first-child{text-align:left}details{border-top:1px solid var(--line);padding-top:10px;margin-top:15px}
+footer{margin-top:12px}a{color:var(--up)}#caution{color:var(--down);font-size:13px}
+@media (max-width:675px){.switches{grid-template-columns:1.05fr 1fr .95fr}.switches label:first-child{grid-column:1/-1}.row{font-size:13px;grid-template-columns:135px 1fr 65px;gap:7px}#measure{padding:13px}}
+@media(max-width:435px){body{font-size:14px}.switches{gap:7px 5px}.row{grid-template-columns:1fr 64px;gap:5px;margin-bottom:12px}.track{grid-row:2;grid-column:1/-1;height:16px}.row.total{padding-top:8px}.legend{font-size:11px}select{font-size:12px;padding:8px 3px}th,td{font-size:12px}.tip{font-size:13px}#head{font-size:12px}}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--ink:#f0f1ef;--gray:#bdd1da;--paper:#0e202c;--card:#182f39;--line:#3f515d;--up:#69dbbe;--down:#ffac89;--track:#29414b;--zero:#8fa4ab}}
+</style>
+</head>
+<body>
+<main>
+<div class="tag">OpenVLA · LIBERO-10 · Independent reconstruction</div>
+<h1>How can a robot alarm miss more failures and still score higher?</h1>
+<p>A good monitor warns early when a robot will fail. It also stays quiet when the robot will succeed. The paper’s time-weighted accuracy gives each goal half the score.</p>
+<div class="switches">
+<label>Compare Hide-and-Seek with<select id="method"></select></label>
+<label>Robot tasks<select id="role"><option value="unseen">New</option><option value="seen">Familiar</option></select></label>
+<label>Task split<select id="part"><option value="mean">Mean</option><option value="0">First</option><option value="1">Second</option><option value="2">Third</option></select></label>
+<label>Risk level α<select id="alpha"><option value="mean">Mean</option><option>0.15</option><option>0.20</option><option>0.25</option></select></label>
+</div>
+<div class="note" id="inputs"></div>
+<p id="caution" hidden></p>
+<section id="measure" aria-label="Score contributions in percentage points">
+<div id="head"><strong>Hide-and-Seek’s difference</strong><span>Percentage points</span></div>
+<div class="legend"><span class="loses">← Alternative leads</span><span class="wins">Hide-and-Seek leads →</span></div>
+<div id="rows" style="margin-top:11px"></div>
+</section>
+<p class="tip" id="interpret" aria-live="polite"></p>
+<table><thead><tr><th>Mean score</th><th>Hide-and-Seek</th><th id="ref"></th></tr></thead>
+<tbody id="compare"></tbody></table>
+<p class="note" id="foot"></p>
+<details><summary>How to read these numbers</summary>
+<p>On a successful run, any alarm costs that run’s full point. On a failed run an alarm earns the fraction of actions remaining at the first warning. A missed failure earns zero. The first two bars are each half of the corresponding difference. They sum to the last bar before rounding. All bars in one view share a scale.</p>
+<p>Balanced accuracy gives full credit to any detected failure. Switching to time-weighted accuracy discounts late warnings. A higher time-weighted score can arise from fewer false alarms, even if a monitor earns less credit on failures. Credit alone does not separate missed failures from late alarms.</p>
+<p>The controls reuse one 500-episode dataset. Each split tests 105 familiar or 150 new episodes. The three splits overlap. Each mean weights settings equally. The headline comparison in the paper uses three α values. The default shown here is a separate matched-input test. The fixed protocols, empirical results and original author numbers are in the main report.</p>
+</details>
+@@LINKS@@
+</main>
+<script>
+'use strict';
+const D=@@DATA@@,N=@@NAMES@@,by=id=>document.getElementById(id), pct=x=>(x*100).toFixed(2)+'%';
+for(const [k,label] of Object.entries(N))by('method').add(new Option(label,k));
+const sign=x=>((Math.abs(x)<.00005?'':x>0?'+':'−')+(100*Math.abs(x)).toFixed(2));
+const pp=x=>Math.abs(100*x).toFixed(1);
+function draw(){
+ const [method,role,part,alpha]=['method','role','part','alpha'].map(id=>by(id).value);
+ const val=D[[method,role,part,alpha].join('|')], h=val.slice(0,5), b=val.slice(5);
+ const ref=method==='uniform'?'Uniform':method.endsWith('mlp')?'SAFE MLP':'SAFE LSTM';
+ by('ref').textContent=ref;
+ by('inputs').textContent=method.startsWith('shared4')?'Both monitors see identical feature vectors at the same four-action intervals.':method.startsWith('safe-last')?'The alternative sees a different stream labelled “last”. Its extraction history is unverified.':method==='uniform'?'Both use the same network and draws. The alternative assigns the outcome label to every step.':'The main comparison gives SAFE one feature per action. Hide-and-Seek sees four-action windows.';
+ const sensitive=method==='shared4/safe_lstm'&&(part==='mean'||part==='1');
+ by('caution').hidden=!sensitive;
+ by('caution').textContent=sensitive?'The second split has zero calibration spread at some time points. Interpret its LSTM alarms cautiously.':'';
+ const d=h.map((x,i)=>x-b[i]),terms=[d[1]/2,d[2]/2,d[4]],top=Math.max(.01,Math.ceil(100*Math.max(...terms.map(Math.abs)))/100);
+ const labels=['On successful runs','On failed runs','Time-weighted score'];
+ by('rows').innerHTML=terms.map((x,i)=>{
+  const len=50*Math.abs(x)/top, shade=x>=0?'up':'down';
+  return '<div class="row '+(i===2?'total':'')+'"><span>'+labels[i]+'</span><div class="track" aria-hidden="true"><span class="bar" style="background:var(--'+shade+');left:'+(x>=0?50:50-len)+'%;width:'+len+'%"></span></div><div class="num '+(x>=0?'wins':'loses')+'">'+sign(x)+'</div></div>';
+ }).join('');
+ const words=(x,more,fewer)=>Math.abs(x)<.0005?'the same number of':pp(x)+(x>0?more:fewer);
+ by('interpret').textContent='At these rates, per 100 successes Hide-and-Seek raises '+words(d[1],' fewer',' more')+' false alarms. Per 100 failures, it catches '+words(d[0],' more',' fewer')+' failures. These are averages, rounded for illustration.';
+ const names=['Failures detected','Successes left alone','Credit on failures','Balanced accuracy','Time-weighted accuracy'];
+ by('compare').innerHTML=h.map((x,i)=>'<tr><td>'+names[i]+'</td><td>'+pct(x)+'</td><td>'+pct(b[i])+'</td></tr>').join('');
+ by('foot').textContent='One shared robot dataset. '+(part==='mean'?'Three overlapping task splits':'One task split')+(alpha==='mean'?' averaged across three α values.':' at α = '+alpha+'.')+' The data differ from the authors’ original runs.';
+}
+for(const s of document.querySelectorAll('select'))s.onchange=draw;
+draw();
+</script>
+</body></html>

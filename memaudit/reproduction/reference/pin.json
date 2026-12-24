@@ -1,0 +1,11 @@
+{
+  "commit": "30ac39f10356213bca0c3309ef13b5bd2c99aff2",
+  "blobs": {
+    "LICENSE": "d5d349fec6efa53e6b406249d388f4ea3e440004",
+    "oraclemem/writer_baselines.py": "d51d4463e54f9678bc6fe7f71993648d7cb6baf1",
+    "oraclemem/__init__.py": "cbb8973e160c1df008edc63e1c3a465ea17421ce",
+    "oraclemem/generator.py": "e1da8bfe723d66f6eccfc7234991f1acde42c25b",
+    "oraclemem/evaluate.py": "41beb193905937903e5cd4574b130e5e93a6ffc7",
+    "oraclemem/schema.py": "99a0e758d21f240be6b25365fbcbeabb9f19fce0"
+  }
+}

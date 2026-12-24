@@ -1,0 +1,87 @@
+{
+  "claim_id": "2605.13063/table-1",
+  "evidence_files": {
+    "fields/milano_grid_corrected.npy": {
+      "sha256": "e64a0de34ab0a1bb872564dbd3487904e65701464a5dcf2dfe204e1547fa1a71",
+      "study_path": "data/milano_grid_corrected.npy"
+    },
+    "fields/target.npy": {
+      "sha256": "de749a14fa07cca9d381c6d0db25bfb2ddfbc5415780e89cbb301a90006c33e7",
+      "study_path": "data/target.npy"
+    },
+    "fields/unmasked.npy": {
+      "sha256": "b3546f60712f07a8fcb2b5ec4dbbabfbcec3e49b23637aa7c078df0d84b5f18e",
+      "study_path": "data/unmasked.npy"
+    },
+    "runs/cfm-21-fresh.npz": {
+      "sha256": "388948b3405e0c61f1ac729ac612f4ce51f5c28edb915c310d79afc70fac1e06",
+      "study_path": "results/cfm-21-fresh.npz"
+    },
+    "runs/cfm-21.npz": {
+      "sha256": "141faabb319e9b413d563a3f4821e3b15262e3603ae16239c72c061557684172",
+      "study_path": "results/cfm-21.npz"
+    },
+    "runs/cfm-42-fresh.npz": {
+      "sha256": "a1dfeea5eafcd35848e53f864f1093f8bef8375be07a9dc989b9fa0283f747b9",
+      "study_path": "results/cfm-42-fresh.npz"
+    },
+    "runs/cfm-42.npz": {
+      "sha256": "72a31832126a253c9011f8506c3fe36213267d6aac4497804de4287de9f1f404",
+      "study_path": "results/cfm-42.npz"
+    },
+    "runs/cfm-63-fresh.npz": {
+      "sha256": "f608d7350e55cc2e17722afc7a560f61a51d4c354731a6e394844068e8ad727e",
+      "study_path": "results/cfm-63-fresh.npz"
+    },
+    "runs/cfm-63.npz": {
+      "sha256": "f2c7a6fd23b632239a11aabf4b64bfb22297ae98b4652f4b39f08b886f3e2585",
+      "study_path": "results/cfm-63.npz"
+    },
+    "runs/warp-21.npz": {
+      "sha256": "e7d0ca98497edb4dabd8197845237c19ff868ede175325c21d0b071d7742bc7c",
+      "study_path": "results/warp-21.npz"
+    },
+    "runs/warp-42.npz": {
+      "sha256": "dce12c429dc8a0ec683d88a7ada726be234bcdb5d0cc82193492d3fe0e84f60d",
+      "study_path": "results/warp-42.npz"
+    },
+    "runs/warp-63.npz": {
+      "sha256": "e1d48a8a6ef6f175ac688c56ecee045152e073795ad9601f70434650d05f088c",
+      "study_path": "results/warp-63.npz"
+    },
+    "runs/warp-fresh.npz": {
+      "sha256": "d6a5fcab0f2cff24597d3ff8bb11d71563a4cfa408b4236208d6ec33f8791753",
+      "study_path": "results/warp-fresh.npz"
+    },
+    "runs/warp-unmasked-21.npz": {
+      "sha256": "5ba564d0c97fa041a3dba17da86b913261c51ba968ea92e81f454e0299daa14a",
+      "study_path": "diagnostics/warp-unmasked-21.npz"
+    },
+    "runs/warp-unmasked-42.npz": {
+      "sha256": "f23efd05b7438a4eae9f85fbc2955789960fa4099c1b41f9b0b824a80932f184",
+      "study_path": "diagnostics/warp-unmasked-42.npz"
+    },
+    "runs/warp-unmasked-63.npz": {
+      "sha256": "c866ff42a2ec25abd45a065bfcca0b73928519509f4ec769fcdc651c4b196e92",
+      "study_path": "diagnostics/warp-unmasked-63.npz"
+    },
+    "score.py": {
+      "sha256": "48fbe21e4c2edc4396bde8c40cb7d55dcd4a7a5558f1848d0ca6ea5f826cb0e8",
+      "study_path": "src/score.py"
+    }
+  },
+  "index_sha256": "0c910d45bb889b4febbad2ea402d6861e32f82c2088c3d0af7c7c7ef898c4285",
+  "paper_version": "v1",
+  "study_evidence_sha256": {
+    "PROTOCOL.md": "d0fe490a0652f8108296aad7cdaf051d3841347697ddc458f2ff12d842687daa",
+    "data/source-audit.json": "cefa3b46f22ea28104d27c354a2adfe66bef480ea2cbb7002913d8f11ea39fb1",
+    "diagnostics/sensitivity.json": "39c9d6f2db3d072afffc06ca0fa7fc1031434c408571548e7b2eb4f2743ce7bf",
+    "results.json": "5b466513efc433bd6c34cd0d19a1f7494573c233733cbaa385e952c8781f250c",
+    "results/run-21.json": "5153f9b40e38ec7b214f715424b5a26056246edfc65cd88218e6b67f2eae9de5",
+    "results/run-42.json": "9c53279f22c54c5b608bf1006569f929d545d698d4b25ae3cb2fac1a99c45613",
+    "results/run-63.json": "f1777f4001c2c4c7b94e104a509a9562b22d659860536b60860f61f0c6cdac6d",
+    "results/source-comparison.json": "2850d714545e8e838ce5f1d4ce3bb24ea5f6a9f0aeb11888d52d3c29acba99b3",
+    "src/analysis.py": "55cbcb76a39ba6003a10bb326005889728741f781e4139063a4c2af9d3d076fb",
+    "src/diagnostics.py": "f14ce706c6c1798013400b4eb2b8f2d0d4be10d8f5da8a283802d0f9c3bb0ad2"
+  }
+}

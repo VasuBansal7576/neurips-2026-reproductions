@@ -1,0 +1,1966 @@
+{
+  "source_array_sha256": "fa78ffb49ecc062008eff9df6a8a78297ed5bb6721d725734ba9932b13e05155",
+  "verified_days": 62,
+  "entries_nov_dec": 314966126,
+  "entries_plus_jan1": 319896289,
+  "all_days_have_144_slots": true,
+  "outside_file_date_rows": 0,
+  "orientation": {
+    "n_cells": 10000,
+    "east_increasing": true,
+    "north_increasing": true
+  },
+  "paper_recipe": {
+    "scale_to_deposit": 4723.125780440118,
+    "relative_l1": 0.07340803622303119,
+    "total_variation": 0.03670401811151559,
+    "pearson": 0.9928675007012753,
+    "max_abs_cell_error_after_scaling": 1166615.4255612986,
+    "max_abs_pmf_error": 0.0003244733094805201,
+    "matched_up_to_scale": false
+  },
+  "orientation_relative_l1": {
+    "original_rot0": 0.07340803622303117,
+    "original_rot90": 0.9672239594532419,
+    "original_rot180": 1.0832371185827816,
+    "original_rot270": 0.967059381829726,
+    "transposed_rot0": 0.7082629690326848,
+    "transposed_rot90": 0.8524695980505148,
+    "transposed_rot180": 1.0511156190808844,
+    "transposed_rot270": 0.9780063656334875
+  },
+  "diagnostic_candidates": [
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.0,
+      "relative_l1": 6.284780763061285e-16,
+      "total_variation": 3.1423903815306425e-16,
+      "pearson": 1.0,
+      "max_abs_cell_error_after_scaling": 1.30385160446167e-08,
+      "max_abs_pmf_error": 3.62643109204229e-18,
+      "matched_up_to_scale": true
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.0397519670733055,
+      "relative_l1": 0.007179522447994693,
+      "total_variation": 0.0035897612239973466,
+      "pearson": 0.9999596154222986,
+      "max_abs_cell_error_after_scaling": 111883.6311663026,
+      "max_abs_pmf_error": 3.111843996384784e-05,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_in",
+        "call_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.0323079136081557,
+      "relative_l1": 0.0077722830269607674,
+      "total_variation": 0.0038861415134803837,
+      "pearson": 0.9999362969212612,
+      "max_abs_cell_error_after_scaling": 152758.63562043337,
+      "max_abs_pmf_error": 4.2487094689017107e-05,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_in",
+        "internet"
+      ],
+      "scale_to_deposit": 1.045405520142916,
+      "relative_l1": 0.009296223833104324,
+      "total_variation": 0.004648111916552162,
+      "pearson": 0.9999274181326364,
+      "max_abs_cell_error_after_scaling": 133619.4231719384,
+      "max_abs_pmf_error": 3.7163863512791216e-05,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_out",
+        "call_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.0609584769903868,
+      "relative_l1": 0.010057334139746873,
+      "total_variation": 0.005028667069873437,
+      "pearson": 0.9999130632699301,
+      "max_abs_cell_error_after_scaling": 154929.59401099617,
+      "max_abs_pmf_error": 4.309090811227224e-05,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.0747244557689097,
+      "relative_l1": 0.013712966866181581,
+      "total_variation": 0.006856483433090791,
+      "pearson": 0.999853263913477,
+      "max_abs_cell_error_after_scaling": 184448.83511941833,
+      "max_abs_pmf_error": 5.130115944783533e-05,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_in",
+        "call_in",
+        "internet"
+      ],
+      "scale_to_deposit": 1.080765829043815,
+      "relative_l1": 0.015498856093595805,
+      "total_variation": 0.007749428046797902,
+      "pearson": 0.9998039745355686,
+      "max_abs_cell_error_after_scaling": 188834.10415256908,
+      "max_abs_pmf_error": 5.252084395137621e-05,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.0889279159187726,
+      "relative_l1": 0.016736003500161377,
+      "total_variation": 0.008368001750080688,
+      "pearson": 0.9997727700832674,
+      "max_abs_cell_error_after_scaling": 256357.53849721234,
+      "max_abs_pmf_error": 7.130128498553756e-05,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "call_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.0973970908594286,
+      "relative_l1": 0.017268445612074947,
+      "total_variation": 0.008634222806037473,
+      "pearson": 0.9997509606002773,
+      "max_abs_cell_error_after_scaling": 322641.03790015914,
+      "max_abs_pmf_error": 8.973686019223119e-05,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_out",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.1058132916218923,
+      "relative_l1": 0.017390494121070334,
+      "total_variation": 0.008695247060535167,
+      "pearson": 0.9997588404659444,
+      "max_abs_cell_error_after_scaling": 213497.6769741634,
+      "max_abs_pmf_error": 5.9380577606266084e-05,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_out",
+        "call_in",
+        "internet"
+      ],
+      "scale_to_deposit": 1.11221028122195,
+      "relative_l1": 0.019423993875351986,
+      "total_variation": 0.009711996937675993,
+      "pearson": 0.9996846505627958,
+      "max_abs_cell_error_after_scaling": 252409.56029193662,
+      "max_abs_pmf_error": 7.020322513997496e-05,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_in",
+        "internet"
+      ],
+      "scale_to_deposit": 1.1273478603847213,
+      "relative_l1": 0.02305074692673698,
+      "total_variation": 0.01152537346336849,
+      "pearson": 0.9995903682130721,
+      "max_abs_cell_error_after_scaling": 262366.66235242225,
+      "max_abs_pmf_error": 7.297261579572308e-05,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.1454556743392448,
+      "relative_l1": 0.02459891719191038,
+      "total_variation": 0.01229945859595519,
+      "pearson": 0.9995326879075077,
+      "max_abs_cell_error_after_scaling": 363856.5778988842,
+      "max_abs_pmf_error": 0.00010120022881602485,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "call_in",
+        "internet"
+      ],
+      "scale_to_deposit": 1.1523209611182759,
+      "relative_l1": 0.02646894839562778,
+      "total_variation": 0.01323447419781389,
+      "pearson": 0.9994352525416822,
+      "max_abs_cell_error_after_scaling": 369607.4659878649,
+      "max_abs_pmf_error": 0.0001027997359456223,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.1616042557188246,
+      "relative_l1": 0.027777718379807335,
+      "total_variation": 0.013888859189903667,
+      "pearson": 0.9993775043695132,
+      "max_abs_cell_error_after_scaling": 339704.0454161018,
+      "max_abs_pmf_error": 9.448263193249866e-05,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "internet"
+      ],
+      "scale_to_deposit": 1.2054269157081232,
+      "relative_l1": 0.03510451685971256,
+      "total_variation": 0.01755225842985628,
+      "pearson": 0.9990406288621007,
+      "max_abs_cell_error_after_scaling": 415145.37681475375,
+      "max_abs_pmf_error": 0.00011546529505711808,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5376964686293395,
+      "relative_l1": 0.07340803622303117,
+      "total_variation": 0.036704018111515586,
+      "pearson": 0.992867500701275,
+      "max_abs_cell_error_after_scaling": 1166615.425561299,
+      "max_abs_pmf_error": 0.00032447330948052024,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5599269321350262,
+      "relative_l1": 0.07399630117980358,
+      "total_variation": 0.03699815058990179,
+      "pearson": 0.9928052160632737,
+      "max_abs_cell_error_after_scaling": 1152226.8047012896,
+      "max_abs_pmf_error": 0.0003204713707721739,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_in",
+        "call_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5556409695043523,
+      "relative_l1": 0.07511091720579863,
+      "total_variation": 0.037555458602899314,
+      "pearson": 0.9926352545845157,
+      "max_abs_cell_error_after_scaling": 1156536.8254022277,
+      "max_abs_pmf_error": 0.00032167012629187743,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5323372552542917,
+      "relative_l1": 0.07527096055388346,
+      "total_variation": 0.03763548027694173,
+      "pearson": 0.9926538991825952,
+      "max_abs_cell_error_after_scaling": 1185892.1325052101,
+      "max_abs_pmf_error": 0.00032983478230260945,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_out",
+        "call_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5719104107285305,
+      "relative_l1": 0.07570613520365232,
+      "total_variation": 0.03785306760182616,
+      "pearson": 0.9926419942930402,
+      "max_abs_cell_error_after_scaling": 1168714.6851873952,
+      "max_abs_pmf_error": 0.0003250571811690079,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5543011336148612,
+      "relative_l1": 0.07588227846244386,
+      "total_variation": 0.03794113923122193,
+      "pearson": 0.9925883666500033,
+      "max_abs_cell_error_after_scaling": 1171830.4311975245,
+      "max_abs_pmf_error": 0.00032592377044706497,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5794127827050025,
+      "relative_l1": 0.07651812083657132,
+      "total_variation": 0.03825906041828566,
+      "pearson": 0.9925173370336489,
+      "max_abs_cell_error_after_scaling": 1141216.280841459,
+      "max_abs_pmf_error": 0.0003174089895987083,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_in",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5634401953377493,
+      "relative_l1": 0.07672038570459423,
+      "total_variation": 0.038360192852297116,
+      "pearson": 0.9922879114512488,
+      "max_abs_cell_error_after_scaling": 1181860.9221719494,
+      "max_abs_pmf_error": 0.0003287135729225639,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_in",
+        "call_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5502508930783447,
+      "relative_l1": 0.07692146700121105,
+      "total_variation": 0.038460733500605526,
+      "pearson": 0.9924200772540027,
+      "max_abs_cell_error_after_scaling": 1175403.3534435001,
+      "max_abs_pmf_error": 0.00032691751515527545,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_out",
+        "call_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5663228885990365,
+      "relative_l1": 0.07752396759406985,
+      "total_variation": 0.038761983797034924,
+      "pearson": 0.9924259342040522,
+      "max_abs_cell_error_after_scaling": 1187703.9264883394,
+      "max_abs_pmf_error": 0.0003303387005407212,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_out",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5971262933111774,
+      "relative_l1": 0.07798099815930688,
+      "total_variation": 0.03899049907965344,
+      "pearson": 0.9924401540198466,
+      "max_abs_cell_error_after_scaling": 1153462.698136473,
+      "max_abs_pmf_error": 0.00032081511252656246,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5737504795347904,
+      "relative_l1": 0.07830771210437007,
+      "total_variation": 0.039153856052185035,
+      "pearson": 0.992298437578603,
+      "max_abs_cell_error_after_scaling": 1160400.309758049,
+      "max_abs_pmf_error": 0.0003227446856775948,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_in",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5577990309169728,
+      "relative_l1": 0.0785899764328236,
+      "total_variation": 0.0392949882164118,
+      "pearson": 0.9920643409107163,
+      "max_abs_cell_error_after_scaling": 1201460.09023791,
+      "max_abs_pmf_error": 0.00033416473256445476,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "call_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5922544057408984,
+      "relative_l1": 0.07879523743026469,
+      "total_variation": 0.039397618715132345,
+      "pearson": 0.9922923916519208,
+      "max_abs_cell_error_after_scaling": 1161618.480930673,
+      "max_abs_pmf_error": 0.00032308349830019055,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.587898723528889,
+      "relative_l1": 0.07899484067133491,
+      "total_variation": 0.03949742033566746,
+      "pearson": 0.9920712507148901,
+      "max_abs_cell_error_after_scaling": 1167415.297167581,
+      "max_abs_pmf_error": 0.00032469577952640096,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_in",
+        "call_in",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5831756504855362,
+      "relative_l1": 0.07954073047821875,
+      "total_variation": 0.03977036523910937,
+      "pearson": 0.9919605557015981,
+      "max_abs_cell_error_after_scaling": 1175037.3593304227,
+      "max_abs_pmf_error": 0.0003268157204091075,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_out",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5912463878470852,
+      "relative_l1": 0.0797803554548775,
+      "total_variation": 0.03989017772743875,
+      "pearson": 0.9922201157700243,
+      "max_abs_cell_error_after_scaling": 1172784.7211634447,
+      "max_abs_pmf_error": 0.0003261891892103195,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "call_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5866404844581578,
+      "relative_l1": 0.0805313628148917,
+      "total_variation": 0.04026568140744585,
+      "pearson": 0.9920739753268403,
+      "max_abs_cell_error_after_scaling": 1179928.219772541,
+      "max_abs_pmf_error": 0.00032817602616119193,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5819619121728377,
+      "relative_l1": 0.0808183156862,
+      "total_variation": 0.0404091578431,
+      "pearson": 0.991843861330667,
+      "max_abs_cell_error_after_scaling": 1187371.0575904031,
+      "max_abs_pmf_error": 0.00033024611898336306,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_out",
+        "call_in",
+        "internet"
+      ],
+      "scale_to_deposit": 0.601123544470921,
+      "relative_l1": 0.08126151268124233,
+      "total_variation": 0.04063075634062117,
+      "pearson": 0.9918329684657247,
+      "max_abs_cell_error_after_scaling": 1188294.0939664952,
+      "max_abs_pmf_error": 0.0003305028451170651,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_in",
+        "call_in",
+        "internet"
+      ],
+      "scale_to_deposit": 0.577498982139212,
+      "relative_l1": 0.08128962255797502,
+      "total_variation": 0.04064481127898751,
+      "pearson": 0.9917346111878277,
+      "max_abs_cell_error_after_scaling": 1194036.8416432776,
+      "max_abs_pmf_error": 0.00033210008813594645,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.6193386328957048,
+      "relative_l1": 0.0819630601360712,
+      "total_variation": 0.0409815300680356,
+      "pearson": 0.9920088037555692,
+      "max_abs_cell_error_after_scaling": 1174588.2315155189,
+      "max_abs_pmf_error": 0.00032669080350394017,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_in",
+        "internet"
+      ],
+      "scale_to_deposit": 0.6094174898567037,
+      "relative_l1": 0.08262235408899712,
+      "total_variation": 0.04131117704449856,
+      "pearson": 0.9916662838125888,
+      "max_abs_cell_error_after_scaling": 1188403.1733957143,
+      "max_abs_pmf_error": 0.00033053318361818504,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_out",
+        "call_in",
+        "internet"
+      ],
+      "scale_to_deposit": 0.5952277824797814,
+      "relative_l1": 0.08304461272258247,
+      "total_variation": 0.041522306361291235,
+      "pearson": 0.991605375487481,
+      "max_abs_cell_error_after_scaling": 1207187.6515937252,
+      "max_abs_pmf_error": 0.0003357577517785458,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.6134266837898499,
+      "relative_l1": 0.08368841529611143,
+      "total_variation": 0.041844207648055715,
+      "pearson": 0.9917857207150255,
+      "max_abs_cell_error_after_scaling": 1192987.3551299316,
+      "max_abs_pmf_error": 0.0003318081921479634,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_in",
+        "internet"
+      ],
+      "scale_to_deposit": 0.6034384214085178,
+      "relative_l1": 0.08434651331853953,
+      "total_variation": 0.04217325665926976,
+      "pearson": 0.9914358987574204,
+      "max_abs_cell_error_after_scaling": 1207517.0535503952,
+      "max_abs_pmf_error": 0.0003358493690679183,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.629044150662982,
+      "relative_l1": 0.08533305693806414,
+      "total_variation": 0.04266652846903207,
+      "pearson": 0.9914246044639737,
+      "max_abs_cell_error_after_scaling": 1202706.1026262972,
+      "max_abs_pmf_error": 0.0003345112887255129,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "call_in",
+        "internet"
+      ],
+      "scale_to_deposit": 0.6236398716322714,
+      "relative_l1": 0.08547195470802287,
+      "total_variation": 0.04273597735401143,
+      "pearson": 0.9913512415732467,
+      "max_abs_cell_error_after_scaling": 1218614.788009273,
+      "max_abs_pmf_error": 0.00033893600631675763,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_out",
+        "internet"
+      ],
+      "scale_to_deposit": 0.6228223628209293,
+      "relative_l1": 0.08703377026347163,
+      "total_variation": 0.043516885131735815,
+      "pearson": 0.9911922459162381,
+      "max_abs_cell_error_after_scaling": 1221710.5489805997,
+      "max_abs_pmf_error": 0.0003397970371120977,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "call_in",
+        "internet"
+      ],
+      "scale_to_deposit": 0.617713484340408,
+      "relative_l1": 0.08716259044060017,
+      "total_variation": 0.04358129522030008,
+      "pearson": 0.9911201607114704,
+      "max_abs_cell_error_after_scaling": 1236979.1835444951,
+      "max_abs_pmf_error": 0.0003440437359638741,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "internet"
+      ],
+      "scale_to_deposit": 0.6537436736409444,
+      "relative_l1": 0.09049827848396481,
+      "total_variation": 0.04524913924198241,
+      "pearson": 0.9908295495197533,
+      "max_abs_cell_error_after_scaling": 1235056.3007785263,
+      "max_abs_pmf_error": 0.00034350892035870864,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "internet"
+      ],
+      "scale_to_deposit": 0.6474844431711767,
+      "relative_l1": 0.09210999774159022,
+      "total_variation": 0.04605499887079511,
+      "pearson": 0.9905927879286314,
+      "max_abs_cell_error_after_scaling": 1253512.963671187,
+      "max_abs_pmf_error": 0.0003486423125285117,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.163081032574314,
+      "relative_l1": 0.158787530792567,
+      "total_variation": 0.0793937653962835,
+      "pearson": 0.965575066072575,
+      "max_abs_cell_error_after_scaling": 2523483.699340256,
+      "max_abs_pmf_error": 0.0007018620613139281,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.2133279564698038,
+      "relative_l1": 0.16037167529402904,
+      "total_variation": 0.08018583764701452,
+      "pearson": 0.9650868697945044,
+      "max_abs_cell_error_after_scaling": 2527695.9375169966,
+      "max_abs_pmf_error": 0.0007030336203655065,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_in",
+        "call_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.2033403554397515,
+      "relative_l1": 0.16050806389761077,
+      "total_variation": 0.08025403194880538,
+      "pearson": 0.9649099692511756,
+      "max_abs_cell_error_after_scaling": 2525492.844533833,
+      "max_abs_pmf_error": 0.0007024208692774636,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_out",
+        "call_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.2407230294958316,
+      "relative_l1": 0.16184969350101938,
+      "total_variation": 0.08092484675050969,
+      "pearson": 0.9646306599843718,
+      "max_abs_cell_error_after_scaling": 2548544.883056326,
+      "max_abs_pmf_error": 0.0007088323833598073,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.25720656593094,
+      "relative_l1": 0.16253309490420784,
+      "total_variation": 0.08126654745210392,
+      "pearson": 0.9643235137626152,
+      "max_abs_cell_error_after_scaling": 2529947.350637329,
+      "max_abs_pmf_error": 0.0007036598108393815,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_in",
+        "call_in"
+      ],
+      "scale_to_deposit": 10.450608564123947,
+      "relative_l1": 0.16435075267493465,
+      "total_variation": 0.08217537633746733,
+      "pearson": 0.9782444089384643,
+      "max_abs_cell_error_after_scaling": 2017682.9744325094,
+      "max_abs_pmf_error": 0.0005611825952683807,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_in",
+        "internet"
+      ],
+      "scale_to_deposit": 1.2221283568783652,
+      "relative_l1": 0.16439697071523748,
+      "total_variation": 0.08219848535761874,
+      "pearson": 0.9629445699460802,
+      "max_abs_cell_error_after_scaling": 2601055.0420836573,
+      "max_abs_pmf_error": 0.0007234371491700563,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_out",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.298067758981887,
+      "relative_l1": 0.16445028058289504,
+      "total_variation": 0.08222514029144752,
+      "pearson": 0.9639108627579382,
+      "max_abs_cell_error_after_scaling": 2554209.605179236,
+      "max_abs_pmf_error": 0.0007104079249600941,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "call_in",
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.2866429249712594,
+      "relative_l1": 0.16461977700709207,
+      "total_variation": 0.08230988850354604,
+      "pearson": 0.9637816286736671,
+      "max_abs_cell_error_after_scaling": 2551620.642831064,
+      "max_abs_pmf_error": 0.0007096878511784298,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_in"
+      ],
+      "scale_to_deposit": 17.404609323781205,
+      "relative_l1": 0.16498663740127475,
+      "total_variation": 0.08249331870063738,
+      "pearson": 0.9774644107288886,
+      "max_abs_cell_error_after_scaling": 2541559.462442394,
+      "max_abs_pmf_error": 0.0007068895129887718,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_in",
+        "call_in",
+        "internet"
+      ],
+      "scale_to_deposit": 1.2666574673988413,
+      "relative_l1": 0.16687418364012865,
+      "total_variation": 0.08343709182006433,
+      "pearson": 0.962070909467193,
+      "max_abs_cell_error_after_scaling": 2605996.2707628263,
+      "max_abs_pmf_error": 0.0007248114639504891,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.2777286064510476,
+      "relative_l1": 0.1670491999617266,
+      "total_variation": 0.0835245999808633,
+      "pearson": 0.962154602432646,
+      "max_abs_cell_error_after_scaling": 2609019.9339192472,
+      "max_abs_pmf_error": 0.0007256524420222871,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "call_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.3484165984082217,
+      "relative_l1": 0.16790890121573349,
+      "total_variation": 0.08395445060786674,
+      "pearson": 0.9629247681791498,
+      "max_abs_cell_error_after_scaling": 2557652.757401615,
+      "max_abs_pmf_error": 0.0007113655764467466,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_out",
+        "call_in",
+        "internet"
+      ],
+      "scale_to_deposit": 1.308145444538954,
+      "relative_l1": 0.16910938647075044,
+      "total_variation": 0.08455469323537522,
+      "pearson": 0.9615280994193515,
+      "max_abs_cell_error_after_scaling": 2632937.786901607,
+      "max_abs_pmf_error": 0.0007323047669811491,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_in"
+      ],
+      "scale_to_deposit": 7.874946642973244,
+      "relative_l1": 0.16911624316930127,
+      "total_variation": 0.08455812158465063,
+      "pearson": 0.977755912184238,
+      "max_abs_cell_error_after_scaling": 2501494.558749653,
+      "max_abs_pmf_error": 0.0006957461733668504,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_in",
+        "internet"
+      ],
+      "scale_to_deposit": 1.3264823659029232,
+      "relative_l1": 0.1701628543086084,
+      "total_variation": 0.0850814271543042,
+      "pearson": 0.9611447026079717,
+      "max_abs_cell_error_after_scaling": 2614498.45249605,
+      "max_abs_pmf_error": 0.0007271761944215067,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 5.8679112790693395,
+      "relative_l1": 0.1708856735676748,
+      "total_variation": 0.0854428367838374,
+      "pearson": 0.9763306543703097,
+      "max_abs_cell_error_after_scaling": 2020890.8622500175,
+      "max_abs_pmf_error": 0.0005620748121496107,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_in",
+        "call_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 7.187955852721485,
+      "relative_l1": 0.17188729502357805,
+      "total_variation": 0.08594364751178903,
+      "pearson": 0.9750624742245866,
+      "max_abs_cell_error_after_scaling": 2102073.636025736,
+      "max_abs_pmf_error": 0.0005846543552472359,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "call_in",
+        "internet"
+      ],
+      "scale_to_deposit": 1.3592944982572546,
+      "relative_l1": 0.17287280568025534,
+      "total_variation": 0.08643640284012767,
+      "pearson": 0.960407396466601,
+      "max_abs_cell_error_after_scaling": 2639487.0216220864,
+      "max_abs_pmf_error": 0.0007341263200120429,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 9.911839352955687,
+      "relative_l1": 0.17310351300993235,
+      "total_variation": 0.08655175650496617,
+      "pearson": 0.9742765960216342,
+      "max_abs_cell_error_after_scaling": 2249433.4524718393,
+      "max_abs_pmf_error": 0.0006256398645068139,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_out",
+        "internet"
+      ],
+      "scale_to_deposit": 1.3720523852768405,
+      "relative_l1": 0.1732615421171416,
+      "total_variation": 0.0866307710585708,
+      "pearson": 0.9604178537561033,
+      "max_abs_cell_error_after_scaling": 2643048.229050153,
+      "max_abs_pmf_error": 0.0007351168064522298,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_out"
+      ],
+      "scale_to_deposit": 7.565084625638022,
+      "relative_l1": 0.17377088616894235,
+      "total_variation": 0.08688544308447117,
+      "pearson": 0.9751357401845757,
+      "max_abs_cell_error_after_scaling": 2426504.2924779453,
+      "max_abs_pmf_error": 0.0006748889659762493,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_in"
+      ],
+      "scale_to_deposit": 8.987979442110422,
+      "relative_l1": 0.17475478248823922,
+      "total_variation": 0.08737739124411961,
+      "pearson": 0.9712201586305792,
+      "max_abs_cell_error_after_scaling": 2806800.3586104754,
+      "max_abs_pmf_error": 0.0007806615457456919,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_in"
+      ],
+      "scale_to_deposit": 8.870653344793705,
+      "relative_l1": 0.17527492639060305,
+      "total_variation": 0.08763746319530152,
+      "pearson": 0.9710072516526758,
+      "max_abs_cell_error_after_scaling": 2796306.2376281004,
+      "max_abs_pmf_error": 0.0007777427928382358,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 5.095962611917675,
+      "relative_l1": 0.1767941028530569,
+      "total_variation": 0.08839705142652846,
+      "pearson": 0.9709065569002218,
+      "max_abs_cell_error_after_scaling": 2609424.0708625093,
+      "max_abs_pmf_error": 0.0007257648455175524,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 5.0383092328086,
+      "relative_l1": 0.17704642881153157,
+      "total_variation": 0.08852321440576578,
+      "pearson": 0.9707432798866968,
+      "max_abs_cell_error_after_scaling": 2597584.3458540253,
+      "max_abs_pmf_error": 0.0007224718368081968,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_in",
+        "call_in"
+      ],
+      "scale_to_deposit": 5.402551681046248,
+      "relative_l1": 0.17705752004517308,
+      "total_variation": 0.08852876002258654,
+      "pearson": 0.9716642763669937,
+      "max_abs_cell_error_after_scaling": 2415512.7110878974,
+      "max_abs_pmf_error": 0.0006718318533134903,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_in",
+        "sms_out"
+      ],
+      "scale_to_deposit": 11.267247113605075,
+      "relative_l1": 0.17729939836702288,
+      "total_variation": 0.08864969918351144,
+      "pearson": 0.9745544851947562,
+      "max_abs_cell_error_after_scaling": 3312635.26511093,
+      "max_abs_pmf_error": 0.0009213505187926611,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_in",
+        "call_in"
+      ],
+      "scale_to_deposit": 5.342846948047492,
+      "relative_l1": 0.17752073462203138,
+      "total_variation": 0.08876036731101569,
+      "pearson": 0.9714647947262901,
+      "max_abs_cell_error_after_scaling": 2404863.174412759,
+      "max_abs_pmf_error": 0.0006688698742982088,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 3.0290748033987964,
+      "relative_l1": 0.17772075445202062,
+      "total_variation": 0.08886037722601031,
+      "pearson": 0.9724876428733558,
+      "max_abs_cell_error_after_scaling": 2223179.6935690288,
+      "max_abs_pmf_error": 0.0006183378489060859,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "internet"
+      ],
+      "scale_to_deposit": 1.428428779579898,
+      "relative_l1": 0.17785250807956407,
+      "total_variation": 0.08892625403978204,
+      "pearson": 0.9591067044686895,
+      "max_abs_cell_error_after_scaling": 2650345.9895055145,
+      "max_abs_pmf_error": 0.000737146548589068,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_out"
+      ],
+      "scale_to_deposit": 3.901741669010794,
+      "relative_l1": 0.17804109022382994,
+      "total_variation": 0.08902054511191497,
+      "pearson": 0.9721417258141059,
+      "max_abs_cell_error_after_scaling": 2337629.730702406,
+      "max_abs_pmf_error": 0.0006501700889958034,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 2.9933869643989297,
+      "relative_l1": 0.17817965853259674,
+      "total_variation": 0.08908982926629837,
+      "pearson": 0.9723197038041062,
+      "max_abs_cell_error_after_scaling": 2208722.5995789897,
+      "max_abs_pmf_error": 0.0006143168656157596,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_out"
+      ],
+      "scale_to_deposit": 3.8515627160770434,
+      "relative_l1": 0.1784578632546812,
+      "total_variation": 0.0892289316273406,
+      "pearson": 0.971977123069157,
+      "max_abs_cell_error_after_scaling": 2322452.220480185,
+      "max_abs_pmf_error": 0.0006459487347572299,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_in",
+        "call_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 3.7027192249810836,
+      "relative_l1": 0.17853705214258414,
+      "total_variation": 0.08926852607129207,
+      "pearson": 0.9708779757063826,
+      "max_abs_cell_error_after_scaling": 2435496.4234150057,
+      "max_abs_pmf_error": 0.0006773899670949567,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_in",
+        "call_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 3.664155970538193,
+      "relative_l1": 0.17885643772517823,
+      "total_variation": 0.08942821886258912,
+      "pearson": 0.9707114180851338,
+      "max_abs_cell_error_after_scaling": 2453954.9143759273,
+      "max_abs_pmf_error": 0.0006825238677093986,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_in"
+      ],
+      "scale_to_deposit": 4.078973148081258,
+      "relative_l1": 0.17990592014754767,
+      "total_variation": 0.08995296007377383,
+      "pearson": 0.9722469787963046,
+      "max_abs_cell_error_after_scaling": 2178879.0803304464,
+      "max_abs_pmf_error": 0.0006060164220891694,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_in"
+      ],
+      "scale_to_deposit": 4.027033893884662,
+      "relative_l1": 0.18050857782040006,
+      "total_variation": 0.09025428891020003,
+      "pearson": 0.9720408366774851,
+      "max_abs_cell_error_after_scaling": 2164658.9893382527,
+      "max_abs_pmf_error": 0.0006020613569629465,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "call_in"
+      ],
+      "scale_to_deposit": 26.15598783214744,
+      "relative_l1": 0.18060797934238526,
+      "total_variation": 0.09030398967119263,
+      "pearson": 0.9727108124898411,
+      "max_abs_cell_error_after_scaling": 2814543.2642359217,
+      "max_abs_pmf_error": 0.0007828150970859506,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_out",
+        "call_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 8.852507274005008,
+      "relative_l1": 0.18100615791345132,
+      "total_variation": 0.09050307895672566,
+      "pearson": 0.9729684922270428,
+      "max_abs_cell_error_after_scaling": 2060236.1245788033,
+      "max_abs_pmf_error": 0.000573017996339086,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_out",
+        "call_in"
+      ],
+      "scale_to_deposit": 14.382499607525572,
+      "relative_l1": 0.18351377370468738,
+      "total_variation": 0.09175688685234369,
+      "pearson": 0.9728900522337111,
+      "max_abs_cell_error_after_scaling": 2468386.4635941326,
+      "max_abs_pmf_error": 0.0006865377461762541,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_in",
+        "sms_out"
+      ],
+      "scale_to_deposit": 5.836971105521881,
+      "relative_l1": 0.18575206380382558,
+      "total_variation": 0.09287603190191279,
+      "pearson": 0.969813139783685,
+      "max_abs_cell_error_after_scaling": 2439922.0545228547,
+      "max_abs_pmf_error": 0.0006786208775909437,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_out",
+        "call_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 4.568836675904485,
+      "relative_l1": 0.18608944677316158,
+      "total_variation": 0.09304472338658079,
+      "pearson": 0.9702087715958064,
+      "max_abs_cell_error_after_scaling": 2534905.1257111873,
+      "max_abs_pmf_error": 0.0007050387277048951,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_in",
+        "sms_out"
+      ],
+      "scale_to_deposit": 5.750865830558573,
+      "relative_l1": 0.18625563300135595,
+      "total_variation": 0.09312781650067797,
+      "pearson": 0.9696032725729595,
+      "max_abs_cell_error_after_scaling": 2363378.6392650134,
+      "max_abs_pmf_error": 0.0006573316894630703,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_out",
+        "call_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 4.517967430672021,
+      "relative_l1": 0.1864772899266322,
+      "total_variation": 0.0932386449633161,
+      "pearson": 0.9700355617848924,
+      "max_abs_cell_error_after_scaling": 2554523.656670734,
+      "max_abs_pmf_error": 0.0007104952727908881,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "call_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 12.245062809224136,
+      "relative_l1": 0.18819741053471,
+      "total_variation": 0.094098705267355,
+      "pearson": 0.9686252550160965,
+      "max_abs_cell_error_after_scaling": 2882756.6220192118,
+      "max_abs_pmf_error": 0.0008017874280407497,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "call_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 6.296750378756726,
+      "relative_l1": 0.19110198330844444,
+      "total_variation": 0.09555099165422222,
+      "pearson": 0.9663993297097793,
+      "max_abs_cell_error_after_scaling": 3106850.3464762294,
+      "max_abs_pmf_error": 0.0008641151075958181,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "call_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 6.24286445943866,
+      "relative_l1": 0.1913751268445787,
+      "total_variation": 0.09568756342228935,
+      "pearson": 0.9662419858631305,
+      "max_abs_cell_error_after_scaling": 3117097.263662265,
+      "max_abs_pmf_error": 0.0008669651051686911,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_out",
+        "call_out"
+      ],
+      "scale_to_deposit": 13.381473846538576,
+      "relative_l1": 0.1918986813741219,
+      "total_variation": 0.09594934068706094,
+      "pearson": 0.9683363151423342,
+      "max_abs_cell_error_after_scaling": 2338044.521899549,
+      "max_abs_pmf_error": 0.0006502854557820909,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_out",
+        "call_out"
+      ],
+      "scale_to_deposit": 6.894835726117301,
+      "relative_l1": 0.19227713512500516,
+      "total_variation": 0.09613856756250258,
+      "pearson": 0.9671712062902965,
+      "max_abs_cell_error_after_scaling": 2288901.2121842876,
+      "max_abs_pmf_error": 0.0006366171191625361,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_out",
+        "call_out"
+      ],
+      "scale_to_deposit": 6.80718485029378,
+      "relative_l1": 0.19250952729902074,
+      "total_variation": 0.09625476364951037,
+      "pearson": 0.9669828704940268,
+      "max_abs_cell_error_after_scaling": 2314753.7545357025,
+      "max_abs_pmf_error": 0.000643807543523,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "call_in"
+      ],
+      "scale_to_deposit": 13.543160448384132,
+      "relative_l1": 0.19307022423848605,
+      "total_variation": 0.09653511211924302,
+      "pearson": 0.9665649461420933,
+      "max_abs_cell_error_after_scaling": 3018117.5769092655,
+      "max_abs_pmf_error": 0.0008394356675936318,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "call_in"
+      ],
+      "scale_to_deposit": 13.434564661522106,
+      "relative_l1": 0.193441889772762,
+      "total_variation": 0.096720944886381,
+      "pearson": 0.9663935507000458,
+      "max_abs_cell_error_after_scaling": 3027730.176687725,
+      "max_abs_pmf_error": 0.000842109241073365,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_out",
+        "call_in"
+      ],
+      "scale_to_deposit": 7.468258259205438,
+      "relative_l1": 0.19482383416653115,
+      "total_variation": 0.09741191708326558,
+      "pearson": 0.9672917588846884,
+      "max_abs_cell_error_after_scaling": 2123013.0375807364,
+      "max_abs_pmf_error": 0.000590478276971761,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_out",
+        "call_in"
+      ],
+      "scale_to_deposit": 7.375150348296102,
+      "relative_l1": 0.19531934031834772,
+      "total_variation": 0.09765967015917386,
+      "pearson": 0.9670214289522808,
+      "max_abs_cell_error_after_scaling": 2149689.878760595,
+      "max_abs_pmf_error": 0.0005978979653750326,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 10.488300567906455,
+      "relative_l1": 0.19955454653734125,
+      "total_variation": 0.09977727326867063,
+      "pearson": 0.960061707752453,
+      "max_abs_cell_error_after_scaling": 2990351.3309660517,
+      "max_abs_pmf_error": 0.0008317129806518661,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "call_out"
+      ],
+      "scale_to_deposit": 11.768296282370159,
+      "relative_l1": 0.20035696629272118,
+      "total_variation": 0.10017848314636059,
+      "pearson": 0.9619642146435339,
+      "max_abs_cell_error_after_scaling": 3183954.47045077,
+      "max_abs_pmf_error": 0.0008855602468700382,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "call_out"
+      ],
+      "scale_to_deposit": 11.662077658513851,
+      "relative_l1": 0.20056382827710406,
+      "total_variation": 0.10028191413855203,
+      "pearson": 0.961790211050197,
+      "max_abs_cell_error_after_scaling": 3194673.719220758,
+      "max_abs_pmf_error": 0.000888541615063305,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "call_out"
+      ],
+      "scale_to_deposit": 23.023753870728726,
+      "relative_l1": 0.20473774562749303,
+      "total_variation": 0.10236887281374651,
+      "pearson": 0.9614294640644965,
+      "max_abs_cell_error_after_scaling": 2942801.2882874897,
+      "max_abs_pmf_error": 0.0008184877828910619,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_in",
+        "call_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 7.63649220037107,
+      "relative_l1": 0.20485376928924517,
+      "total_variation": 0.10242688464462259,
+      "pearson": 0.9582483904471789,
+      "max_abs_cell_error_after_scaling": 2949553.1806729077,
+      "max_abs_pmf_error": 0.0008203657015432165,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_out"
+      ],
+      "scale_to_deposit": 8.057396280642136,
+      "relative_l1": 0.20530859402362073,
+      "total_variation": 0.10265429701181036,
+      "pearson": 0.959597280070908,
+      "max_abs_cell_error_after_scaling": 2700125.001937784,
+      "max_abs_pmf_error": 0.0007509916946009161,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 6.261136333965897,
+      "relative_l1": 0.2072995938110401,
+      "total_variation": 0.10364979690552005,
+      "pearson": 0.9588469478251683,
+      "max_abs_cell_error_after_scaling": 2819747.022223827,
+      "max_abs_pmf_error": 0.0007842624297193751,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "call_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 12.9623493693695,
+      "relative_l1": 0.209805769181795,
+      "total_variation": 0.1049028845908975,
+      "pearson": 0.9580288975653495,
+      "max_abs_cell_error_after_scaling": 3344070.946578576,
+      "max_abs_pmf_error": 0.0009300937938926582,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_out",
+        "call_in",
+        "call_out"
+      ],
+      "scale_to_deposit": 9.441823076947106,
+      "relative_l1": 0.2112407140892364,
+      "total_variation": 0.1056203570446182,
+      "pearson": 0.9586636317605441,
+      "max_abs_cell_error_after_scaling": 3041173.077838559,
+      "max_abs_pmf_error": 0.0008458481446827804,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_in"
+      ],
+      "scale_to_deposit": 18.586093602711152,
+      "relative_l1": 0.21162240415888597,
+      "total_variation": 0.10581120207944299,
+      "pearson": 0.9514790683528419,
+      "max_abs_cell_error_after_scaling": 3185835.9598092884,
+      "max_abs_pmf_error": 0.000886083549635915,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_out",
+        "call_out"
+      ],
+      "scale_to_deposit": 14.223556522253853,
+      "relative_l1": 0.21248749470136608,
+      "total_variation": 0.10624374735068304,
+      "pearson": 0.9569860009629907,
+      "max_abs_cell_error_after_scaling": 2942146.177126171,
+      "max_abs_pmf_error": 0.0008183055753855435,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "call_out"
+      ],
+      "scale_to_deposit": 24.07279801430235,
+      "relative_l1": 0.21279413503116817,
+      "total_variation": 0.10639706751558409,
+      "pearson": 0.9577215833037728,
+      "max_abs_cell_error_after_scaling": 3436095.4496028875,
+      "max_abs_pmf_error": 0.0009556887709479564,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_in",
+        "call_in"
+      ],
+      "scale_to_deposit": 11.184492206363903,
+      "relative_l1": 0.21339208375506621,
+      "total_variation": 0.10669604187753311,
+      "pearson": 0.9521228350962698,
+      "max_abs_cell_error_after_scaling": 2841279.647221828,
+      "max_abs_pmf_error": 0.0007902513459824553,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_in",
+        "sms_out",
+        "call_in"
+      ],
+      "scale_to_deposit": 8.462044306285266,
+      "relative_l1": 0.21759696649359228,
+      "total_variation": 0.10879848324679614,
+      "pearson": 0.9525288187822517,
+      "max_abs_cell_error_after_scaling": 2603088.8798054787,
+      "max_abs_pmf_error": 0.0007240028249206817,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_in",
+        "sms_out"
+      ],
+      "scale_to_deposit": 12.111096331566074,
+      "relative_l1": 0.2228177202207849,
+      "total_variation": 0.11140886011039244,
+      "pearson": 0.9493165219940352,
+      "max_abs_cell_error_after_scaling": 2631194.5497915596,
+      "max_abs_pmf_error": 0.0007318199166166563,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "call_in"
+      ],
+      "scale_to_deposit": 28.085276133467723,
+      "relative_l1": 0.2267002976628981,
+      "total_variation": 0.11335014883144905,
+      "pearson": 0.947929055487011,
+      "max_abs_cell_error_after_scaling": 3236707.707085296,
+      "max_abs_pmf_error": 0.0009002326203888248,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_out",
+        "call_in"
+      ],
+      "scale_to_deposit": 15.534925101799981,
+      "relative_l1": 0.23210371220405973,
+      "total_variation": 0.11605185610202987,
+      "pearson": 0.945362261139252,
+      "max_abs_cell_error_after_scaling": 2786317.3912358214,
+      "max_abs_pmf_error": 0.000774964573061795,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 30,
+      "period": "Nov",
+      "channels": [
+        "sms_out"
+      ],
+      "scale_to_deposit": 31.952168936949555,
+      "relative_l1": 0.24056901727627494,
+      "total_variation": 0.12028450863813747,
+      "pearson": 0.9427354426540329,
+      "max_abs_cell_error_after_scaling": 4728211.096301522,
+      "max_abs_pmf_error": 0.0013150677324546152,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 62,
+      "period": "Nov-Dec-Jan1",
+      "channels": [
+        "sms_out"
+      ],
+      "scale_to_deposit": 16.351734527603288,
+      "relative_l1": 0.2472591066209574,
+      "total_variation": 0.1236295533104787,
+      "pearson": 0.9356499315066257,
+      "max_abs_cell_error_after_scaling": 3532179.6278470834,
+      "max_abs_pmf_error": 0.0009824128743847083,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 61,
+      "period": "Nov-Dec",
+      "channels": [
+        "sms_out"
+      ],
+      "scale_to_deposit": 16.649456522042126,
+      "relative_l1": 0.2473381858943989,
+      "total_variation": 0.12366909294719945,
+      "pearson": 0.9359861111006629,
+      "max_abs_cell_error_after_scaling": 3646683.548825147,
+      "max_abs_pmf_error": 0.0010142601013064443,
+      "matched_up_to_scale": false
+    },
+    {
+      "days": 31,
+      "period": "Dec",
+      "channels": [
+        "sms_out"
+      ],
+      "scale_to_deposit": 34.764179909859784,
+      "relative_l1": 0.2822995928988708,
+      "total_variation": 0.1411497964494354,
+      "pearson": 0.8997968688520905,
+      "max_abs_cell_error_after_scaling": 5467096.989778297,
+      "max_abs_pmf_error": 0.0015205756881457796,
+      "matched_up_to_scale": false
+    }
+  ]
+}

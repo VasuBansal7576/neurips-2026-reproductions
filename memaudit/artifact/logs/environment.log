@@ -1,0 +1,7 @@
+Computer: Apple M4, 16 GiB
+ProductName:		macOS
+ProductVersion:		26.2
+BuildVersion:		25C56
+Darwin arm64
+Python 3.12.12 (main, Jan 14 2026, 23:36:32) [Clang 21.1.4 ]
+Rerun: python3.12 -B reproduce.py

@@ -1,0 +1,5 @@
+Isolated Python -I -S 3.12.12 NumPy 2.2.6 script reproduction/tests/check_records.py args ['--pilots-and-source']
+PASS A 32 pilot updates, worker summary, step digest and failed export retained
+PASS B 32 pilot updates, worker summary, step digest and failed export retained
+PASS all 62 daily receipts and aggregate digest
+Imported third-party code restricted to NumPy

@@ -1,0 +1,36 @@
+# When does an alarm earn credit?
+
+The paper already measures timeliness. [Table 1, Figure 3, Appendix B.3 and D.2](https://arxiv.org/abs/2605.30834v2) include time-weighted scores, a timing trade-off and an onset analysis. Here we address the narrower, complementary question of what can be learned from elapsed time and continued activity alone. We have no failure-onset labels and do not estimate intervention value.
+
+## Two clocks, one unit
+
+An action clock counts commands, starting at one. The step stored by the environment also includes waiting and differs from that clock by 9 for successes and 10 for failures in these files. The primary HnS score covers four commands at a time. Window j ends at min(4j, T), with the final short window using only actual commands. The main SAFE clocks count single actions. A first crossing is an alarm, including one on the last possible step. A clock-only monitor can sound at t if the t-th command was actually produced. It never knows the completed length or the outcome in advance.
+
+A failure gets one hit in ordinary recall for any alarm. In the timed variant require a warning at least L moves before that failure's time limit. Full-length false alarms on successes are always retained. For the published TWA definition, a hit at t earns (T−t)/T, a miss earns zero. Give the successful trajectories equal total weight by averaging failure credit and the fraction of successes never alarmed. Balanced accuracy replaces credit by ordinary recall. Weighted accuracy here is ordinary per-trajectory accuracy.
+
+## Two different uses of timers
+
+* **Runnable timers** include waiting until a fixed move, never warning, and a clock fitted only on successful calibration lengths. The latter uses rank ceil((m+1)(1−α)) among m calibration successes. Warn one command after that length, or never if the rank does not exist. The width-four version uses the first multiple of four strictly after the length. The fixed split protocol uses calibration examples for both tests. An additional comparison uses successful seen-test episodes to fit the timer for the unseen test because that is the reference scoring convention. No test labels from the scored role select the fitted trigger.
+* **Hindsight ceilings** use labels on the scored sample. They answer whether any common time-only rule could have achieved a given recall at at most the observed number of false alarms. They are intentionally generous and are unsuitable deployment estimates. A negative gap does not establish that a detector internally uses a clock. A positive gap means the benchmark record beats that restricted family at the same empirical cost. There is no statistical guarantee for a new population.
+
+## A proof anyone can check
+
+Here all observed failures in the scored panel reach D=520. For a required lead L, the latest useful warning is D−L. Earlier warnings catch exactly the same failures and can only add false alarms. Let c be the number of successful trajectories still issuing a command at D−L. A deterministic shared timer gets 100% timely recall iff the budget b allows c mistakes. Otherwise it gets zero. If c is positive a randomized timer can warn at D−L with probability min(1,b/c), and otherwise stay silent. This is optimal in expectation because each useful deterministic choice costs at least c. If c is zero, a deterministic warning gets full recall for free.
+
+For a task-specific clock, each task i has cost cᵢ and value fᵢ equal to its number of failures. A deterministic task clock can take a subset of tasks. The optimal fractional allocation uses the best fᵢ/cᵢ first, including any zero-cost tasks, with at most one fractional task. These task clocks use information beyond a shared timer. The fractional bounds are on expected counts, not the realized allowance in every draw. We never condition the clock on a future outcome during a rollout.
+
+The first implementation in [timers.py](timers.py) builds all useful thresholds from durations. It computes a discrete dynamic program, then the upper concave envelope over the costs. It works even if failures end at different times. [verify.py](verify.py) checks the five registered lead targets separately with the closed form above and explicit subset enumeration. In addition [test_timers.py](test_timers.py) brute-forces 1,125 small combinations of arbitrary deadlines, ties, costs and benefits, including time credit. This last benefit needs more duration information than five counts. Its full envelope is replayable on the locally restored record, outside the aggregate-only check.
+
+### An independent time-credit calculation
+
+For the duration-weighted failure credit a checker can avoid searching over times. Sort successful lengths in descending order. For a budget of b false alarms, the earliest feasible shared trigger is one action after the (b+1)th longest successful attempt. When b covers every success, use action 1. Clamp negative credit to zero. The rule still works with tied lengths. For task-specific clocks split the integer allowance over tasks and add their best total credited failure steps. Divide by 520 times the number of failures to express the result as mean credit. For randomized thresholds evaluate every chord over the resulting budget curve, keeping the largest value at each budget.
+
+The [second reader](check_summaries.py) checks every mixture this way on the released aggregate curves. With the timing index restored it uses the order-statistic formula for both deterministic curves. It also cross-checks partial endings, source relationships and calibration timers. [Tests](test_summaries.py) enumerate all 461 nonempty multisets of one to five success lengths from 1 to 6, and corrupt five parts of the evidence deliberately.
+
+## Which one will fail?
+
+Two episodes doing the same task at the same action have identical readings on every task-aware clock. Compare the detector's highest score available so far on all failure/success pairs within the same task. A correct ordering earns one, a tie half. Current score alone provides a sensitivity. Only runs still active after the action qualify. Every trajectory is still active at 100. Results later in a trial refer to selected survivors.
+
+Nine held-out task appearances represent seven distinct tasks. Matching across folds is preserved. The main mean weights each task within a partition equally and the three partitions equally. Separately give each distinct task equal weight. The 4,095 blocked shuffle draws use the same reassignment across repeated predictions for an episode. The 4,095 bootstrap draws resample tasks and within-task episodes by class, reusing draws across methods and repeated appearances. Intervals are descriptive and conditional on these fits. A rollout held out in one partition can enter a different partition's training set. The labels are not jointly exchangeable across independently retrained models. Neither the shuffle tail area nor the interval certifies a population effect. A good ranking alone does not yield a usable alarm threshold.
+
+[Clock plan](CLOCK-PLAN.md) · [Prefix plan](LANDMARK-PLAN.md) · [Between-panel check](OVERLAP.md) · [Within-panel check](IN-PANEL.md) · [Short endings](TAIL-PLAN.md)

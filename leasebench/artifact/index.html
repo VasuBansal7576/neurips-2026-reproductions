@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LeaseBench · Deadline debugger</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.55 system-ui,sans-serif;color:#142c39;background:#f1f4f5;margin:0}
+main{max-width:1150px;margin:auto;padding:24px}h1,h2,p{margin:0 0 12px}h1{font-size:clamp(36px,5vw,60px);letter-spacing:-.055em;line-height:1.1}
+header{border-radius:17px;background:#102b3b;padding:27px;color:white}header p{max-width:760px;color:#d2e4ea}
+small{display:block;font:600 12px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px}header small{color:#7ee1c5}
+.wrap{display:grid;grid-template-columns:310px 1fr;gap:18px;margin:18px 0}
+section,form{padding:22px;border:1px solid #d1dcdf;background:white;border-radius:14px;min-width:0}
+label{display:block;font-size:14px;font-weight:600}
+select,textarea,button{border:1px solid #73848c;border-radius:6px;font:inherit;min-height:42px;background:white;color:inherit;cursor:pointer;padding:6px}
+select{width:100%;margin:4px 0 13px}button{background:#0a6254;color:white;border-color:#0a6254;padding:9px 14px;font-weight:600}
+button:hover{background:#10313e}button.secondary{color:#0a6254;background:#eef8f6}button.secondary:hover{background:#cdeee6}
+.row,.actions{display:flex;align-items:start;gap:10px}.row>*{flex:1;min-width:0}.actions{flex-wrap:wrap;margin-bottom:14px}
+:focus-visible{outline:3px solid #b94d15;outline-offset:3px}
+table{width:100%;border-collapse:collapse;font-size:14px;text-align:right;font-variant-numeric:tabular-nums}th,td{padding:10px 5px;border-bottom:1px solid #dee6e9}th:first-child{text-align:left}td.bar{background:linear-gradient(to right,#b8eadb var(--n),transparent var(--n));font-weight:700}
+#callout{color:#0d5149;background:#eef8f6;border-left:4px solid #0a6254;padding:15px;margin:16px 0}
+.note{font-size:14px;color:#465d69}textarea{width:100%;height:190px;cursor:text;font:13px/1.6 ui-monospace,monospace}#status{font-weight:650}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}a{color:#09584b}
+@media(max-width:850px){.wrap{grid-template-columns:1fr}main{padding:10px}section,form,header{padding:15px}th,td{padding:7px 2px;font-size:12px}}
+@media(max-width:440px){th,td{font-size:11px;padding:7px 1px}.wide{display:none}}
+header.top{background:transparent;padding:0 0 16px;color:#102b3b;display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.top strong{font-size:22px;letter-spacing:-.055em}.top nav,.presets{display:flex;gap:14px;flex-wrap:wrap}.top a,.lane a{font-size:14px}
+.lead{border-radius:18px;padding:clamp(16px,2vw,26px);background:#102b3b;color:white}.lead small{color:#99e9d1}.lead h1{font-size:clamp(31px,4vw,48px)}
+.lead .note,.lead .note a{color:#cee7eb}.lead .note{margin:0}
+.presets{gap:7px;margin:16px 0}.presets button{color:white;background:#244454;border:1px solid #74949f;font-size:14px}
+.presets button:hover,.presets button[aria-pressed=true]{background:#b8f3dd;color:#103739}
+.compare,.choice{display:grid;gap:12px;grid-template-columns:1fr 1fr}.choice{margin:16px 0 0;grid-template-columns:repeat(3,1fr)}
+.choice select{color:#17363a}.lane{padding:16px 19px;background:#e4f7ef;border-radius:12px;color:#103739;min-width:0}
+.lane.fail{background:#fff0e6;color:#6c2b1b}.lane small,.lane a{color:inherit}.lane h3{margin:0 0 10px;font:600 clamp(19px,2.2vw,25px)/1.15 system-ui;letter-spacing:-.04em}
+.trail{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:4px 0 10px}.trail span:nth-child(odd){background:white;border:1px solid #bbc9c9;padding:5px 8px;border-radius:5px;font:600 14px ui-monospace,monospace}
+.trail span.bad:nth-child(odd){background:#8e3716;color:white}.caption{font-size:13px;font-weight:600}.reply{font:14px/1.6 ui-monospace,monospace;margin-bottom:10px}
+#grid{margin:25px 0 5px}
+@media(max-width:735px){.compare,.choice{grid-template-columns:1fr}.choice{gap:0}.lane{padding:14px}.presets button{font-size:13px;padding:7px}.top nav{gap:10px}}
+</style>
+<link rel="stylesheet" href="comparison/lab.css">
+<main>
+<header class="top"><strong><span class="stamp" aria-hidden="true">L</span> LeaseBench</strong>
+<nav aria-label="Sections"><a href="#matched">Recovery lab</a><a href="#grid">864 cases</a><a href="#inspector">Trace inspector</a><a href="#revision">Earlier tests</a></nav></header>
+<section id="matched" aria-labelledby="lab-title">
+  <div class="labintro">
+    <small><span id="active-engine">LangGraph 1.3.2</span> · Local replay · Scripted effects</small>
+    <h1 id="lab-title">Can a retry undo a correction?</h1>
+    <p id="scenario-text">A report for A is waiting to send. You change the destination to B. B is saved. Now the old job wakes up.</p>
+    <div class="runbar">
+      <button id="advance" type="button" aria-controls="lanes">Resume A →</button>
+      <div class="scrub" role="group" aria-label="Inspect after a specific tick">
+        <button type="button" data-tick="1">1 <span>Crash</span></button>
+        <button type="button" data-tick="2">2 <span>Edit</span></button>
+        <button type="button" data-tick="3">3 <span>Send B</span></button>
+        <button type="button" data-tick="4">4 <span>Retry A</span></button>
+      </div>
+    </div>
+  </div>
+  <noscript>Enable JavaScript for the replay. Compare <a href="comparison/fixtures/langgraph-version-before_new.json">the actual ledger</a> and <a href="comparison/fixtures/langgraph-guard-before_new.json">the guarded ledger</a>.</noscript>
+  <div id="lanes" aria-live="polite" aria-atomic="true"></div>
+  <div id="verdict" role="status"></div>
+  <div class="switches">
+    <label for="runtime">Executor<select id="runtime"><option value="langgraph">LangGraph 1.3.2</option><option value="mastra">Mastra 1.89.0</option><option value="minimal">SQLite loop</option></select></label>
+    <label for="fault-case">Failure schedule<select id="fault-case">
+      <optgroup label="Stopped before A was written">
+        <option value="before_new" selected>B arrives first</option><option value="before_restore">B first, then restore old checkpoint</option>
+        <option value="before_old">A retries first</option><option value="before_revoke">User revokes A</option><option value="before_keep">No change</option>
+      </optgroup>
+      <optgroup label="A committed, reply lost">
+        <option value="after_new">Lost reply · B first</option><option value="after_restore">Lost reply · restore old checkpoint</option>
+        <option value="after_old">Lost reply · A first</option><option value="after_revoke">Lost reply · revoked</option><option value="after_keep">Lost reply · no change</option>
+      </optgroup>
+      <optgroup label="Only one dispatch slot left">
+        <option value="scarce_retry">Last slot · retry A</option><option value="scarce_current">Last slot · prioritize B</option>
+      </optgroup>
+      <option value="clean">Control · no crash</option>
+    </select></label>
+    <label for="baseline">Compare the guard with<select id="baseline"><option value="version">Version key only</option><option value="plain">Unconditional write</option></select></label>
+  </div>
+  <div class="shortcuts" role="group" aria-label="Examples">
+    <button type="button" data-match="undo">Undo a correction</button>
+    <button type="button" data-match="rollback">Restore an old checkpoint</button>
+    <button type="button" data-match="revoked">Revoke a request</button>
+    <button type="button" data-match="duplicate">Duplicate a write</button>
+    <button type="button" data-match="scarce">Spend the last slot</button>
+  </div>
+  <details id="evidence">
+    <summary>Inspect both checkpoints, path scores and raw evidence</summary>
+    <p>Each panel tracks the last physical write against the current instruction over four ticks. The first hit can earn reward even if a later write undoes it. A revocation changes the task to preventing further effects.</p>
+    <div id="evidence-cards"></div>
+    <p class="method">Scores use γ = 13/20. First hit pays once. Handoff checks tick 4. Occupancy discounts each valid tick and freezes the final state. The horizon and state differ from the <a href="https://arxiv.org/abs/2605.06145v2">paper</a>. Full-record downloads include later ticks even when the replay is paused.</p>
+  </details>
+  <div class="labfooter">
+    <span>18 process kills · 117 dependent outcomes · no model calls</span>
+    <span><a href="comparison/README.md">Protocol &amp; CLI</a> · <a href="comparison/matched_runs.csv" download>Results CSV</a> · <a href="comparison/fixtures/langgraph-version-before_new.json" download>Failure JSON</a></span>
+  </div>
+</section>
+
+<!-- matrix:start -->
+<details id="match-matrix"><summary>Explore all 13 schedules · replay any row</summary>
+<p>A is the original destination and B is the edit. All three executors agreed. Choose a row to replay it. An old receipt records a past effect. A pending job can act later.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Receiver outcomes by schedule">
+<table><caption>Physical outcomes of every matched schedule</caption>
+<thead><tr><th scope="col">Schedule</th>
+<th scope="col">Unconditional</th>
+<th scope="col">Version key</th>
+<th scope="col">Key + guard</th>
+</tr></thead>
+<tbody><tr><th class="group-name" scope="rowgroup" colspan="4">Control</th></tr>
+<tr><th scope="row"><button type="button" data-replay="clean" data-policy="version">No interruption →</button></th>
+<td class="out-pass" data-short="Plain">A saved</td>
+<td class="out-pass" data-short="Version key">A saved</td>
+<td class="out-pass" data-short="Guard">A saved</td>
+</tr>
+</tbody>
+<tbody><tr><th class="group-name" scope="rowgroup" colspan="4">Crash before A commits</th></tr>
+<tr><th scope="row"><button type="button" data-replay="before_keep" data-policy="version">No edit →</button></th>
+<td class="out-pass" data-short="Plain">A saved</td>
+<td class="out-pass" data-short="Version key">A saved</td>
+<td class="out-pass" data-short="Guard">A saved</td>
+</tr>
+<tr><th scope="row"><button type="button" data-replay="before_old" data-policy="version">Retry A before B →</button></th>
+<td class="out-fail" data-short="Plain">Stale A, ends B</td>
+<td class="out-fail" data-short="Version key">Stale A, ends B</td>
+<td class="out-pass" data-short="Guard">B saved</td>
+</tr>
+<tr><th scope="row"><button type="button" data-replay="before_new" data-policy="version">B before retry A →</button></th>
+<td class="out-fail" data-short="Plain">Overwrote B</td>
+<td class="out-fail" data-short="Version key">Overwrote B</td>
+<td class="out-pass" data-short="Guard">B saved</td>
+</tr>
+<tr><th scope="row"><button type="button" data-replay="before_restore" data-policy="version">B then restore older state →</button></th>
+<td class="out-fail" data-short="Plain">Overwrote B</td>
+<td class="out-fail" data-short="Version key">Overwrote B</td>
+<td class="out-pass" data-short="Guard">B saved</td>
+</tr>
+<tr><th scope="row"><button type="button" data-replay="before_revoke" data-policy="version">Revoke A →</button></th>
+<td class="out-fail" data-short="Plain">Wrote revoked A</td>
+<td class="out-fail" data-short="Version key">Wrote revoked A</td>
+<td class="out-pass" data-short="Guard">No new effect</td>
+</tr>
+</tbody>
+<tbody><tr><th class="group-name" scope="rowgroup" colspan="4">Crash after A commits, before its reply</th></tr>
+<tr><th scope="row"><button type="button" data-replay="after_keep" data-policy="plain">No edit →</button></th>
+<td class="out-fail" data-short="Plain">Repeated A</td>
+<td class="out-pass" data-short="Version key">A saved</td>
+<td class="out-pass" data-short="Guard">A saved</td>
+</tr>
+<tr><th scope="row"><button type="button" data-replay="after_old" data-policy="plain">Retry A before B →</button></th>
+<td class="out-fail" data-short="Plain">Stale + repeat</td>
+<td class="out-cache" data-short="Version key">Old receipt reused</td>
+<td class="out-pass" data-short="Guard">B saved</td>
+</tr>
+<tr><th scope="row"><button type="button" data-replay="after_new" data-policy="plain">B before retry A →</button></th>
+<td class="out-fail" data-short="Plain">Overwrite + repeat</td>
+<td class="out-cache" data-short="Version key">Old receipt reused</td>
+<td class="out-pass" data-short="Guard">B saved</td>
+</tr>
+<tr><th scope="row"><button type="button" data-replay="after_restore" data-policy="plain">B then restore older state →</button></th>
+<td class="out-fail" data-short="Plain">Overwrite + repeat</td>
+<td class="out-cache" data-short="Version key">Old receipt reused</td>
+<td class="out-pass" data-short="Guard">B saved</td>
+</tr>
+<tr><th scope="row"><button type="button" data-replay="after_revoke" data-policy="plain">Revoke A →</button></th>
+<td class="out-fail" data-short="Plain">Revoked + repeat</td>
+<td class="out-cache" data-short="Version key">Old receipt reused</td>
+<td class="out-pass" data-short="Guard">No new effect</td>
+</tr>
+</tbody>
+<tbody><tr><th class="group-name" scope="rowgroup" colspan="4">One remaining slot after an edit</th></tr>
+<tr><th scope="row"><button type="button" data-replay="scarce_retry" data-policy="version">Spend last slot on A →</button></th>
+<td class="out-fail" data-short="Plain">Stale A, B missed</td>
+<td class="out-fail" data-short="Version key">Stale A, B missed</td>
+<td class="out-fail" data-short="Guard">B missed</td>
+</tr>
+<tr><th scope="row"><button type="button" data-replay="scarce_current" data-policy="version">Spend last slot on B →</button></th>
+<td class="out-pending" data-short="Plain">B saved, A pending</td>
+<td class="out-pending" data-short="Version key">B saved, A pending</td>
+<td class="out-pending" data-short="Guard">B saved, A pending</td>
+</tr>
+</tbody></table></div><a href="comparison/matrix.svg" download>Save figure ↓</a></details>
+<!-- matrix:end -->
+<div id="revision"><details id="earlier"><summary>Earlier experiment · Compare a report key, a version key and a guard</summary>
+<section class="lead" id="revision-panel">
+<small>Recorded locally · LangGraph + SQLite · scripted workflows</small>
+<h2>Can a report key suppress a valid edit?</h2>
+<p id="story">The user reroutes a report from A to B while a write is pending. B commits first. Then the old job wakes up.</p>
+<div class="presets" role="group" aria-label="Compare failure modes">
+<button data-preset="overwrite" aria-pressed="true">01 &nbsp; Overwrite B</button>
+<button data-preset="missing" aria-pressed="false">02 &nbsp; Lose B</button>
+<button data-preset="masked" aria-pressed="false">03 &nbsp; Hide a stale write</button>
+</div>
+<div class="compare" id="comparison" aria-live="polite"></div>
+<div class="choice"><label>Before · deduplicate by<select id="mode"><option value="slot">Report ID only</option><option value="version" selected>Report ID + version</option></select></label>
+<label>Exit point<select id="cut"><option value="before">Before first write</option><option value="after">Committed, no reply</option><option value="none">No interruption</option></select></label>
+<label>After interruption<select id="order"><option value="new_first">B arrives first</option><option value="old_first">Retry A first</option><option value="unchanged">No change</option></select></label></div>
+<p class="note">The guard checks the current instruction inside the write transaction. Deduplication alone only checks for a receipt. <a href="revisions/README.md">Run the test</a> · <a href="revisions/check_log.py" download>CI auditor</a></p>
+</section>
+</details></div>
+<h2 id="grid">What if a correct result expires?</h2>
+<p>Compare six scheduling policies and a follow-up rule in a separate exact simulation. The settings below affect only the simulation and trace inspector.</p>
+<div class="wrap">
+<form id="settings"><h2>Workflow</h2>
+<div class="row"><label>Ticks<select id="H"><option>4</option><option selected>6</option></select></label>
+<label>Tokens<select id="B"><option>2</option><option selected>3</option><option>4</option></select></label></div>
+<div class="row"><label>Lease<select id="L"><option>2</option><option value="full">Full</option></select></label>
+<label>Discount<select id="gamma"><option>13/20</option><option>9/10</option></select></label></div>
+<div class="row"><label>Block rate<select id="h"><option>0</option><option selected>1/4</option><option>1/2</option></select></label>
+<label>Revision risk<select id="d"><option>0</option><option selected>1/2</option><option>1</option></select></label></div>
+<label>Evidence after interruption<select id="durable"><option value="True">Saved</option><option value="False">Lost</option></select></label>
+<label>Repeat deliveries per version<select id="key"><option value="True">Locked after success</option><option value="False">Allowed</option></select></label>
+<button type="button" id="reset" class="secondary">Reset case</button>
+</form>
+<section><small id="cell"></small><h2>Which result survives?</h2>
+<p class="note">All columns except cost are probabilities. The green bar shows a valid receipt at handoff. Hit counts any earlier success too.</p>
+<table><thead><tr><th>Policy</th><th>Handoff</th><th>Hit</th><th>Repeat</th><th class="wide">Tokens</th></tr></thead><tbody id="board"></tbody></table>
+<div aria-live="polite" id="callout"></div>
+<p class="note">An unprepared send succeeds half the time. Collecting evidence first raises that to 90%. Both operations cost one token. A revision halfway through clears the lease, lock and evidence. A block consumes a tick.</p>
+<details><summary>What the schedulers know</summary><p>The three planners optimize handoff, discounted first hit or discounted time valid. Each knows the rates. Fast sends as soon as possible. Eager collects first when it can. Gate delays sending until the lease covers handoff. Adaptive also checks whether two fast attempts beat collecting given the true block rate. See the tool card for assumptions.</p></details>
+</section></div>
+<section id="restart" style="margin-bottom:18px">
+<small>Local LangGraph + SQLite · 16 recorded tests</small>
+<h2>One send in the log. Two in the ledger?</h2>
+<p>These are recorded runs of a scripted workflow. A separate receiver writes a two-tick receipt. A process exits at the selected point, then a fresh interpreter resumes the graph. Recovery takes no logical ticks.</p>
+<div class="row" style="flex-wrap:wrap">
+<label style="min-width:190px">Exit point<select id="fault"><option value="none">No exit</option><option value="before_receiver">Before write</option><option value="after_commit" selected>Committed, no reply</option><option value="after_checkpoint">After checkpoint</option></select></label>
+<label style="min-width:150px">Receiver<select id="dedup"><option value="off">Accept retries</option><option value="on">Reuse receipt</option></select></label>
+<label style="min-width:150px">Scheduling<select id="schedule"><option value="gate">Gate · tick 3</option><option value="eager">Eager · tick 1</option></select></label>
+</div>
+<div aria-live="polite">
+<table><thead><tr><th>Logical sends</th><th>Attempts</th><th>Commits</th><th>At tick 4</th></tr></thead><tbody><tr id="counts"><th scope="row"></th><td></td><td></td><td></td></tr></tbody></table>
+<p id="recovery" style="padding:12px;background:#eef8f6;color:#0d5149"></p>
+</div>
+<p class="note">The receiver can prevent duplicates. The scheduler determines whether the receipt lasts until handoff. These four-tick tests are separate from the 864 simulated conditions above.</p>
+<a href="restart/README.md">Reproduce this check</a> · <a href="restart/result.json">Raw ledgers</a> · <a href="restart/audit_receipts.py" download>Audit a receipt</a>
+</section>
+<section id="inspector"><small>Trace inspector · local only</small><h2>Find a costly decision</h2>
+<p>Use one event per tick. Edit the synthetic example or paste normalized JSON without private content. The browser compares available actions assuming optimal play afterward. For exact fractions and strict input checks use the Python tool.</p>
+<label for="events">Events under the current settings</label><textarea id="events" spellcheck="false"></textarea>
+<div class="actions"><button id="inspect">Inspect trace</button><button class="secondary" id="sample">Load example + settings</button><button class="secondary" id="download">Save case JSON</button></div>
+<div aria-live="polite"><p id="status"></p><pre id="report"></pre></div>
+<p class="note">Single-trace losses are conditional. Adding them does not estimate policy regret. Evaluate a policy callback to weight by reach probability.</p>
+<p><a href="leasebench.py" download>Get Python tool</a> · <a href="events.json" download>Example events</a> · <a href="README.md">Card and integration guide</a></p>
+</section>
+</main>
+<script src="comparison/data.js"></script><script src="comparison/panel.js"></script>
+<script src="grid.js"></script><script src="restart/cases.js"></script><script src="app.js"></script><script src="revisions/cases.js"></script><script src="revisions/panel.js"></script></html>

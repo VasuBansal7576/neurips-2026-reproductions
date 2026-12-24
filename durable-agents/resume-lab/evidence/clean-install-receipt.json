@@ -1,0 +1,667 @@
+{
+  "began": "2026-12-12T01:21:07.543Z",
+  "env": {
+    "node": "v26.13.0",
+    "platform": "darwin",
+    "arch": "arm64"
+  },
+  "inputs": {
+    "PLAN.md": "15629a9614b2cbb642a903d9fe7553d4039ea1ea9930960cad58b79217b805f5",
+    "protocol.ts": "48d32f9c2c52e266362678455871efecd04b0d47de191617029d1e1294ec0abd",
+    "worker.ts": "13ff72675eea4433124ad4ea16ffe660d1e89d9581dd18d68901917bf0f3ed79",
+    "receiver.ts": "3eff594cd5daeded00cde34a96153d0fd9cb0a212be213892a756ad640dfbb3e",
+    "run.ts": "d41e683b10a68af61a8a12632cc62f62e04ba0a3e08298fd353d1e8d6c88a06b",
+    "package-lock.json": "7dd3df769abbb01a75d44975cd1340f10110b22370d06b78148460b4b04955df"
+  },
+  "finished": "2026-12-12T01:21:27.080Z",
+  "expected": {
+    "inline": "e47fc3303b3004f246dfb39fc2ee1ce50cbebe2f71ad34d21a287b04186adcb0",
+    "reopen": "ef4d446d723246d70afcaa01afbdd30783d86bccd52c70acee6e0641ad15892a",
+    "before": "908af8975b9d430f11cde1c989ded73f0616ba29d96908aa8af7f6e9faa9c908",
+    "lost": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04"
+  },
+  "receipts": {
+    "mastra": {
+      "stages": [
+        {
+          "action": "boot",
+          "batch": "inline",
+          "exit": 0,
+          "inventory": {
+            "inline": [
+              {
+                "at": 1,
+                "digest": "e47fc3303b3004f246dfb39fc2ee1ce50cbebe2f71ad34d21a287b04186adcb0",
+                "arms": 864,
+                "effects": 464
+              }
+            ]
+          }
+        },
+        {
+          "action": "resume",
+          "batch": "reopen",
+          "exit": 0,
+          "inventory": {
+            "reopen": [
+              {
+                "at": 1,
+                "digest": "ef4d446d723246d70afcaa01afbdd30783d86bccd52c70acee6e0641ad15892a",
+                "arms": 864,
+                "effects": 464
+              }
+            ]
+          }
+        },
+        {
+          "action": "resume",
+          "batch": "before",
+          "exit": 85,
+          "inventory": {
+            "before": []
+          }
+        },
+        {
+          "action": "resume",
+          "batch": "lost",
+          "exit": 86,
+          "inventory": {
+            "lost": [
+              {
+                "at": 1,
+                "digest": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04",
+                "arms": 2592,
+                "effects": 1392
+              }
+            ]
+          }
+        },
+        {
+          "action": "recover",
+          "batch": "before",
+          "exit": 0,
+          "inventory": {
+            "before": [
+              {
+                "at": 1,
+                "digest": "908af8975b9d430f11cde1c989ded73f0616ba29d96908aa8af7f6e9faa9c908",
+                "arms": 2592,
+                "effects": 1232
+              }
+            ],
+            "lost": [
+              {
+                "at": 1,
+                "digest": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04",
+                "arms": 2592,
+                "effects": 1392
+              },
+              {
+                "at": 2,
+                "digest": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04",
+                "arms": 2592,
+                "effects": 666
+              }
+            ]
+          }
+        }
+      ],
+      "log": [
+        {
+          "name": "paused",
+          "batch": "inline",
+          "digest": "e47fc3303b3004f246dfb39fc2ee1ce50cbebe2f71ad34d21a287b04186adcb0"
+        },
+        {
+          "name": "paused",
+          "batch": "reopen",
+          "digest": "ef4d446d723246d70afcaa01afbdd30783d86bccd52c70acee6e0641ad15892a"
+        },
+        {
+          "name": "paused",
+          "batch": "before",
+          "digest": "908af8975b9d430f11cde1c989ded73f0616ba29d96908aa8af7f6e9faa9c908"
+        },
+        {
+          "name": "paused",
+          "batch": "lost",
+          "digest": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04"
+        },
+        {
+          "name": "open",
+          "batch": "inline",
+          "status": "suspended",
+          "method": "resume"
+        },
+        {
+          "name": "entered",
+          "batch": "inline",
+          "phase": "try",
+          "digest": "e47fc3303b3004f246dfb39fc2ee1ce50cbebe2f71ad34d21a287b04186adcb0"
+        },
+        {
+          "name": "planned",
+          "batch": "inline",
+          "phase": "try",
+          "count": 864,
+          "digest": "bfe0dba08b9061dc0a5f1f1a767de9b7107c1ac7bb114e4fbbfd013e9c70a623"
+        },
+        {
+          "name": "committed",
+          "batch": "inline",
+          "at": 1,
+          "digest": "e47fc3303b3004f246dfb39fc2ee1ce50cbebe2f71ad34d21a287b04186adcb0",
+          "rows": 864
+        },
+        {
+          "name": "returned",
+          "batch": "inline",
+          "at": 1
+        },
+        {
+          "name": "complete",
+          "batch": "inline",
+          "digest": "e47fc3303b3004f246dfb39fc2ee1ce50cbebe2f71ad34d21a287b04186adcb0",
+          "rows": 864
+        },
+        {
+          "name": "open",
+          "batch": "reopen",
+          "status": "suspended",
+          "method": "resume"
+        },
+        {
+          "name": "entered",
+          "batch": "reopen",
+          "phase": "try",
+          "digest": "ef4d446d723246d70afcaa01afbdd30783d86bccd52c70acee6e0641ad15892a"
+        },
+        {
+          "name": "planned",
+          "batch": "reopen",
+          "phase": "try",
+          "count": 864,
+          "digest": "30189982b440f5f61c79f7b4a5b274e2220c72ab2b8c30359ee176bb6b218d37"
+        },
+        {
+          "name": "committed",
+          "batch": "reopen",
+          "at": 1,
+          "digest": "ef4d446d723246d70afcaa01afbdd30783d86bccd52c70acee6e0641ad15892a",
+          "rows": 864
+        },
+        {
+          "name": "returned",
+          "batch": "reopen",
+          "at": 1
+        },
+        {
+          "name": "complete",
+          "batch": "reopen",
+          "digest": "ef4d446d723246d70afcaa01afbdd30783d86bccd52c70acee6e0641ad15892a",
+          "rows": 864
+        },
+        {
+          "name": "open",
+          "batch": "before",
+          "status": "suspended",
+          "method": "resume"
+        },
+        {
+          "name": "entered",
+          "batch": "before",
+          "phase": "try",
+          "digest": "908af8975b9d430f11cde1c989ded73f0616ba29d96908aa8af7f6e9faa9c908"
+        },
+        {
+          "name": "planned",
+          "batch": "before",
+          "phase": "try",
+          "count": 2592,
+          "digest": "fcb28d1aa2630aeec637fe2c071063649551f4fd0f1fc408c6984c201ffef47c"
+        },
+        {
+          "name": "exitBeforeCommit",
+          "batch": "before"
+        },
+        {
+          "name": "whileDown",
+          "batch": "before"
+        },
+        {
+          "name": "open",
+          "batch": "lost",
+          "status": "suspended",
+          "method": "resume"
+        },
+        {
+          "name": "entered",
+          "batch": "lost",
+          "phase": "try",
+          "digest": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04"
+        },
+        {
+          "name": "planned",
+          "batch": "lost",
+          "phase": "try",
+          "count": 2592,
+          "digest": "326c1163fea90b2a01826a98f3c319537bd7bea251d76698d098d68f5a663730"
+        },
+        {
+          "name": "committed",
+          "batch": "lost",
+          "at": 1,
+          "digest": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04",
+          "rows": 2592
+        },
+        {
+          "name": "exitAfterCommit",
+          "batch": "lost"
+        },
+        {
+          "name": "whileDown",
+          "batch": "lost"
+        },
+        {
+          "name": "open",
+          "batch": "before",
+          "status": "running",
+          "method": "restart"
+        },
+        {
+          "name": "entered",
+          "batch": "before",
+          "phase": "recover",
+          "digest": "908af8975b9d430f11cde1c989ded73f0616ba29d96908aa8af7f6e9faa9c908"
+        },
+        {
+          "name": "planned",
+          "batch": "before",
+          "phase": "recover",
+          "count": 2592,
+          "digest": "483abbb68af13ccb96fb866a7e3f0ce4f0fee40fe45563b332aadc3c793e4558"
+        },
+        {
+          "name": "committed",
+          "batch": "before",
+          "at": 1,
+          "digest": "908af8975b9d430f11cde1c989ded73f0616ba29d96908aa8af7f6e9faa9c908",
+          "rows": 2592
+        },
+        {
+          "name": "returned",
+          "batch": "before",
+          "at": 1
+        },
+        {
+          "name": "complete",
+          "batch": "before",
+          "digest": "908af8975b9d430f11cde1c989ded73f0616ba29d96908aa8af7f6e9faa9c908",
+          "rows": 2592
+        },
+        {
+          "name": "open",
+          "batch": "lost",
+          "status": "running",
+          "method": "restart"
+        },
+        {
+          "name": "entered",
+          "batch": "lost",
+          "phase": "recover",
+          "digest": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04"
+        },
+        {
+          "name": "planned",
+          "batch": "lost",
+          "phase": "recover",
+          "count": 2592,
+          "digest": "4d4353cb567a9f3eaa1080adc340c61d9f7154b91802356d78d69f29be535fed"
+        },
+        {
+          "name": "committed",
+          "batch": "lost",
+          "at": 2,
+          "digest": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04",
+          "rows": 2592
+        },
+        {
+          "name": "returned",
+          "batch": "lost",
+          "at": 2
+        },
+        {
+          "name": "complete",
+          "batch": "lost",
+          "digest": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04",
+          "rows": 2592
+        }
+      ],
+      "digest": "1be235a9d4e9c0d2b39892294a0dbc7108ab79ac7fd6b9de31e3a38fdea1f9ef",
+      "compressedSha256": "ed3e8a852a70abbe99580cbf4fc3c1e025c2b41b99cffe3f7e3167298025d5be",
+      "nativeBytes": 925696,
+      "nativeSHA256": "623d52ea25a21600cebaee29f1bb60415ea427d1ac5281b93c2dd3159398b05b"
+    },
+    "langgraph": {
+      "stages": [
+        {
+          "action": "boot",
+          "batch": "inline",
+          "exit": 0,
+          "inventory": {
+            "inline": [
+              {
+                "at": 1,
+                "digest": "e47fc3303b3004f246dfb39fc2ee1ce50cbebe2f71ad34d21a287b04186adcb0",
+                "arms": 864,
+                "effects": 464
+              }
+            ]
+          }
+        },
+        {
+          "action": "resume",
+          "batch": "reopen",
+          "exit": 0,
+          "inventory": {
+            "reopen": [
+              {
+                "at": 1,
+                "digest": "ef4d446d723246d70afcaa01afbdd30783d86bccd52c70acee6e0641ad15892a",
+                "arms": 864,
+                "effects": 464
+              }
+            ]
+          }
+        },
+        {
+          "action": "resume",
+          "batch": "before",
+          "exit": 85,
+          "inventory": {
+            "before": []
+          }
+        },
+        {
+          "action": "resume",
+          "batch": "lost",
+          "exit": 86,
+          "inventory": {
+            "lost": [
+              {
+                "at": 1,
+                "digest": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04",
+                "arms": 2592,
+                "effects": 1392
+              }
+            ]
+          }
+        },
+        {
+          "action": "recover",
+          "batch": "before",
+          "exit": 0,
+          "inventory": {
+            "before": [
+              {
+                "at": 1,
+                "digest": "908af8975b9d430f11cde1c989ded73f0616ba29d96908aa8af7f6e9faa9c908",
+                "arms": 2592,
+                "effects": 1232
+              }
+            ],
+            "lost": [
+              {
+                "at": 1,
+                "digest": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04",
+                "arms": 2592,
+                "effects": 1392
+              },
+              {
+                "at": 2,
+                "digest": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04",
+                "arms": 2592,
+                "effects": 666
+              }
+            ]
+          }
+        }
+      ],
+      "log": [
+        {
+          "name": "paused",
+          "batch": "inline",
+          "digest": "e47fc3303b3004f246dfb39fc2ee1ce50cbebe2f71ad34d21a287b04186adcb0"
+        },
+        {
+          "name": "paused",
+          "batch": "reopen",
+          "digest": "ef4d446d723246d70afcaa01afbdd30783d86bccd52c70acee6e0641ad15892a"
+        },
+        {
+          "name": "paused",
+          "batch": "before",
+          "digest": "908af8975b9d430f11cde1c989ded73f0616ba29d96908aa8af7f6e9faa9c908"
+        },
+        {
+          "name": "paused",
+          "batch": "lost",
+          "digest": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04"
+        },
+        {
+          "name": "open",
+          "batch": "inline",
+          "status": "gate",
+          "method": "Command(resume)"
+        },
+        {
+          "name": "entered",
+          "batch": "inline",
+          "phase": "try",
+          "digest": "e47fc3303b3004f246dfb39fc2ee1ce50cbebe2f71ad34d21a287b04186adcb0"
+        },
+        {
+          "name": "planned",
+          "batch": "inline",
+          "phase": "try",
+          "count": 864,
+          "digest": "bfe0dba08b9061dc0a5f1f1a767de9b7107c1ac7bb114e4fbbfd013e9c70a623"
+        },
+        {
+          "name": "committed",
+          "batch": "inline",
+          "at": 1,
+          "digest": "e47fc3303b3004f246dfb39fc2ee1ce50cbebe2f71ad34d21a287b04186adcb0",
+          "rows": 864
+        },
+        {
+          "name": "returned",
+          "batch": "inline",
+          "at": 1
+        },
+        {
+          "name": "complete",
+          "batch": "inline",
+          "digest": "e47fc3303b3004f246dfb39fc2ee1ce50cbebe2f71ad34d21a287b04186adcb0",
+          "rows": 864
+        },
+        {
+          "name": "open",
+          "batch": "reopen",
+          "status": "gate",
+          "method": "Command(resume)"
+        },
+        {
+          "name": "entered",
+          "batch": "reopen",
+          "phase": "try",
+          "digest": "ef4d446d723246d70afcaa01afbdd30783d86bccd52c70acee6e0641ad15892a"
+        },
+        {
+          "name": "planned",
+          "batch": "reopen",
+          "phase": "try",
+          "count": 864,
+          "digest": "30189982b440f5f61c79f7b4a5b274e2220c72ab2b8c30359ee176bb6b218d37"
+        },
+        {
+          "name": "committed",
+          "batch": "reopen",
+          "at": 1,
+          "digest": "ef4d446d723246d70afcaa01afbdd30783d86bccd52c70acee6e0641ad15892a",
+          "rows": 864
+        },
+        {
+          "name": "returned",
+          "batch": "reopen",
+          "at": 1
+        },
+        {
+          "name": "complete",
+          "batch": "reopen",
+          "digest": "ef4d446d723246d70afcaa01afbdd30783d86bccd52c70acee6e0641ad15892a",
+          "rows": 864
+        },
+        {
+          "name": "open",
+          "batch": "before",
+          "status": "gate",
+          "method": "Command(resume)"
+        },
+        {
+          "name": "entered",
+          "batch": "before",
+          "phase": "try",
+          "digest": "908af8975b9d430f11cde1c989ded73f0616ba29d96908aa8af7f6e9faa9c908"
+        },
+        {
+          "name": "planned",
+          "batch": "before",
+          "phase": "try",
+          "count": 2592,
+          "digest": "fcb28d1aa2630aeec637fe2c071063649551f4fd0f1fc408c6984c201ffef47c"
+        },
+        {
+          "name": "exitBeforeCommit",
+          "batch": "before"
+        },
+        {
+          "name": "whileDown",
+          "batch": "before"
+        },
+        {
+          "name": "open",
+          "batch": "lost",
+          "status": "gate",
+          "method": "Command(resume)"
+        },
+        {
+          "name": "entered",
+          "batch": "lost",
+          "phase": "try",
+          "digest": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04"
+        },
+        {
+          "name": "planned",
+          "batch": "lost",
+          "phase": "try",
+          "count": 2592,
+          "digest": "326c1163fea90b2a01826a98f3c319537bd7bea251d76698d098d68f5a663730"
+        },
+        {
+          "name": "committed",
+          "batch": "lost",
+          "at": 1,
+          "digest": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04",
+          "rows": 2592
+        },
+        {
+          "name": "exitAfterCommit",
+          "batch": "lost"
+        },
+        {
+          "name": "whileDown",
+          "batch": "lost"
+        },
+        {
+          "name": "open",
+          "batch": "before",
+          "status": "dispatch",
+          "method": "invoke(null)"
+        },
+        {
+          "name": "entered",
+          "batch": "before",
+          "phase": "recover",
+          "digest": "908af8975b9d430f11cde1c989ded73f0616ba29d96908aa8af7f6e9faa9c908"
+        },
+        {
+          "name": "planned",
+          "batch": "before",
+          "phase": "recover",
+          "count": 2592,
+          "digest": "483abbb68af13ccb96fb866a7e3f0ce4f0fee40fe45563b332aadc3c793e4558"
+        },
+        {
+          "name": "committed",
+          "batch": "before",
+          "at": 1,
+          "digest": "908af8975b9d430f11cde1c989ded73f0616ba29d96908aa8af7f6e9faa9c908",
+          "rows": 2592
+        },
+        {
+          "name": "returned",
+          "batch": "before",
+          "at": 1
+        },
+        {
+          "name": "complete",
+          "batch": "before",
+          "digest": "908af8975b9d430f11cde1c989ded73f0616ba29d96908aa8af7f6e9faa9c908",
+          "rows": 2592
+        },
+        {
+          "name": "open",
+          "batch": "lost",
+          "status": "dispatch",
+          "method": "invoke(null)"
+        },
+        {
+          "name": "entered",
+          "batch": "lost",
+          "phase": "recover",
+          "digest": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04"
+        },
+        {
+          "name": "planned",
+          "batch": "lost",
+          "phase": "recover",
+          "count": 2592,
+          "digest": "4d4353cb567a9f3eaa1080adc340c61d9f7154b91802356d78d69f29be535fed"
+        },
+        {
+          "name": "committed",
+          "batch": "lost",
+          "at": 2,
+          "digest": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04",
+          "rows": 2592
+        },
+        {
+          "name": "returned",
+          "batch": "lost",
+          "at": 2
+        },
+        {
+          "name": "complete",
+          "batch": "lost",
+          "digest": "a13ff3894381e983c8bc3e78ede4a6e7e6ad7f03d57381c56bfff180cc0e3a04",
+          "rows": 2592
+        }
+      ],
+      "digest": "1be235a9d4e9c0d2b39892294a0dbc7108ab79ac7fd6b9de31e3a38fdea1f9ef",
+      "compressedSha256": "ed3e8a852a70abbe99580cbf4fc3c1e025c2b41b99cffe3f7e3167298025d5be",
+      "nativeBytes": 364544,
+      "nativeSHA256": "71b74c3fbc8a1fc954f1b3f0374c30d23a2b930e2e4ffd8a4e5e4f651c75ddad"
+    }
+  }
+}

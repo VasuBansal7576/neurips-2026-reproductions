@@ -1,0 +1,19 @@
+minimal · two fresh local process kills · simulated receiver
+
+VERSION
+1   A stopped before its receiver transaction
+2   User replaced A with B
+3   B committed   active B
+4   A committed   active B
+    Final A   valid ticks 0010   first hit 169/400   handoff 0   occupancy 1183/8000
+    Receiver contract FAIL stale_commit, stale_overwrite, wrong_final
+
+GUARD
+1   A stopped before its receiver transaction
+2   User replaced A with B
+3   B committed   active B
+4   A rejected   active B
+    Final B   valid ticks 0011   first hit 169/400   handoff 1   occupancy 169/400
+    Receiver contract PASS 
+
+Both outcomes match the fixtures. Use ledger.py on one JSON to enforce safety in CI.

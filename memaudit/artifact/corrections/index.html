@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Correction deadline · Afterwrite</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="twins.css">
+<link rel="stylesheet" href="lab.css">
+</head>
+<body>
+<main>
+<header><a href="../index.html">← Afterwrite</a><span>Correction deadline / 03</span><span>Offline simulation</span></header>
+<h1>Can you trust a quiet inbox?</h1>
+<div class="spread">
+  <div class="twins" id="twins"></div>
+  <aside class="panel dark" aria-label="Two clocks">
+    <span class="eyebrow">Why two clocks matter</span>
+    <svg viewBox="0 0 340 96" aria-hidden="true" width="340" height="96">
+      <path d="M15 38H320" stroke="#b9dfce" stroke-width="2" stroke-dasharray="4 5"/>
+      <path d="M32 50V24M288 50V24" stroke="#b9dfce" stroke-width="3"/>
+      <circle cx="32" cy="38" r="6" fill="#e4f7cd"/><circle cx="288" cy="38" r="6" fill="#e4f7cd"/>
+      <path d="M190 8V86" stroke="#ffb28a" stroke-width="3"/>
+      <g transform="translate(78 18) rotate(-6 30 20)"><rect width="60" height="40" rx="4" fill="#fae4b6"/><path d="M2 4L30 24 58 4M4 37L23 20M56 37L37 20" stroke="#a74924" stroke-width="2" fill="none"/></g>
+      <g fill="#f1f8ee" font-size="13" font-family="monospace" text-anchor="middle">
+        <text x="32" y="74">Issued</text><text x="288" y="74">Received</text>
+        <text x="192" y="90" fill="#ffcfaf">Due</text>
+      </g>
+    </svg>
+    <p>A customer can change their mind before the dispatcher hears about it. Score the same decision against the instructions issued and the messages delivered.</p>
+    <a href="#bench">Inspect all four jobs ↓</a>
+  </aside>
+</div>
+<section class="panel" id="bench" aria-labelledby="bench-title">
+  <div class="row"><span class="eyebrow">Development case 31008 · four dispatches</span>
+    <button id="download" type="button">Save this input ↓</button>
+  </div>
+  <h2 id="bench-title">What survived the write?</h2>
+  <div class="presets" role="group" aria-label="Jump to a counterexample">
+    <button type="button" data-example="late">Shrink to 8 bytes</button>
+    <button type="button" data-example="code">One changed character</button>
+    <button type="button" data-example="order">Reverse arrival order</button>
+    <button type="button" data-example="gate">Wait for a receipt</button>
+  </div>
+  <div class="chooser">
+    <label>Delivery &amp; capacity
+      <select id="arm">
+        <option value="wide">Late stop · 12 bytes</option>
+        <option value="wide_steady">No stop · 12 bytes</option>
+        <option value="wide_inverted">Reversed · 12 bytes</option>
+        <option value="late">Late stop · 12 → 8</option>
+        <option value="steady">No stop · 12 → 8</option>
+        <option value="on_time">Timely stop · 12 → 8</option>
+        <option value="legal">Interleaved · 12 → 8</option>
+        <option value="inverted">Reversed · 12 → 8</option>
+        <option value="far">Distant code · 12 → 8</option>
+        <option value="inverted_far">Distant + reversed · 12 → 8</option>
+        <option value="low">Late stop · 8 bytes</option>
+      </select>
+    </label>
+    <label>Writer
+      <select id="writer">
+        <option value="version">Version check</option>
+        <option value="arrival">Arrival order</option>
+        <option value="compact">Bitmap only</option>
+        <option value="fuzzy">Near-match reuse</option>
+        <option value="confirm">Require receipt</option>
+        <option value="recent">Recent first</option>
+        <option value="priority">Recent + receipt</option>
+        <option value="silent">Abstain on all</option>
+      </select>
+    </label>
+    <label>Dispatch
+      <select id="tick">
+        <option value="1">1 · Start</option>
+        <option value="2">2 · Edit</option>
+        <option value="3" selected>3 · Deadline</option>
+        <option value="4">4 · Catch up</option>
+      </select>
+    </label>
+  </div>
+  <p id="rule"></p>
+  <div class="inbox"><small>Arrival order this window</small><div id="letters"></div></div>
+  <div class="sheet">
+    <table>
+      <caption>Job decisions at this dispatch</caption>
+      <thead><tr><th>Job</th><th>Last issued</th><th>Newest received</th><th>In memory</th><th>Action</th><th>By issue time</th></tr></thead>
+      <tbody id="jobs"></tbody>
+    </table>
+  </div>
+  <div class="receiptLine" aria-live="polite" aria-atomic="true">
+    <p id="receipt"></p>
+    <p id="tip"></p>
+  </div>
+  <details><summary>Inspect the paid bytes</summary>
+    <p id="bill"></p><code id="hex"></code>
+    <p>A directory packs the revision, state and fresh-receipt bit for each job into four header bytes. The compact writer only stores a bitmap. Each remaining pair of bytes names one tray. Jobs are stored alphabetically. A stop and a missing tray have different meanings.</p>
+  </details>
+</section>
+<section class="research" aria-labelledby="result-title">
+  <div>
+    <span class="eyebrow">Separate evaluation · 48 paired lineages</span>
+    <h2 id="result-title">26 stale sends or 26 missed jobs?</h2>
+    <p>At the third dispatch, a receipt requirement stopped 26 sends after an unseen cancellation. In matched inboxes with permission unchanged it withheld the same 26 valid jobs. The eight-byte limit was identical. With twelve bytes the tradeoff appeared in all 48 pairs.</p>
+  </div>
+  <div>
+    <p>A fresh route can also be revoked in the very same window. A separate two-message example defeats the receipt rule. Try the <a href="hidden-stop.json" download>local fixture</a> with Python.</p>
+    <pre><code>python3.12 -B corrections/probe.py \
+  --case corrections/hidden-stop.json \
+  --policy priority</code></pre>
+    <a href="results/heldout_means.csv" download>All conditions ↓</a> ·
+    <a href="results/contrasts.json" download>Paired intervals ↓</a>
+  </div>
+</section>
+<footer><span>Scripted decisions · no real mail</span><a href="PROTOCOL.md">Frozen plan</a><a href="README.md">Read the study</a><a href="https://arxiv.org/abs/2605.02199v1">MemAudit ↗</a></footer>
+</main>
+<script src="twins.js"></script>
+<script src="results/showcase.js"></script>
+<script src="lab.js"></script>
+</body>
+</html>

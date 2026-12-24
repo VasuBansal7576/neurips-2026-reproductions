@@ -1,0 +1,11 @@
+test_actual (__main__.Ledger) ... ok
+test_broken_references (__main__.Ledger) ... ok
+test_three_versions (__main__.Ledger) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.003s
+
+OK
+{"final": 2, "issues": [], "latest": 2, "safe": true}
+{"final": 1, "issues": [[2, "stale_write"], [0, "wrong_final"]], "latest": 2, "safe": false}
+Expected unsafe exit 1, received 1

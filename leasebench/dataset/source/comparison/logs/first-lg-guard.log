@@ -1,0 +1,20 @@
+runtime {"engine":"langgraph","langgraph":"1.3.2","langgraph-checkpoint":"4.3.2","langgraph-checkpoint-sqlite":"3.2.0","python":"3.12.12","sqlite":"3.50.4"}
+langgraph guard prefix before {"after":null,"attempts":0,"before":{},"cut":"before","effects":0,"exit":-9,"intent":1,"phase":"start","reply":null,"stored":["1"],"tick":1}
+langgraph guard prefix after {"after":null,"attempts":1,"before":{},"cut":"after","effects":1,"exit":-9,"intent":1,"phase":"start","reply":null,"stored":["1"],"tick":1}
+langgraph guard prefix none {"after":{"1":{"native":{"next":[]},"prepared":1,"reply":{"attempt":1,"receipt":1,"status":"committed"},"v":1}},"attempts":1,"before":{},"cut":"none","effects":1,"exit":0,"intent":1,"phase":"start","reply":{"attempt":1,"receipt":1,"status":"committed"},"stored":["1"],"tick":1}
+langgraph guard clean effects [1] 4370e9f038cad67d5f11842982eb585035b70bb5d19f2766f5c7118486f3ed4a
+langgraph guard before_keep effects [1] 1352dadded111f8ff8e6153cb060151536c59980a86059017f5db8f28e5153e7
+langgraph guard before_old effects [2] 7e330e9276fb7f6c8d38c7fd0148066b3f8bc4f2652c5e4678cc95d5b2b25210
+langgraph guard before_new effects [2] d8da2229257148935890f13f9490c3a514c050a3389af0aa13dd95fce00143bf
+langgraph guard before_restore effects [2] b62c9b3ab4862273d26c5d9e410868cff0742c1a8111fc636a2d40d0b1b03f6d
+langgraph guard before_revoke effects [] 9d0299fb6e4525589795a6f15f039e7e80eb0e74a8e52e961c39649a374edb8e
+langgraph guard after_keep effects [1] a8b72cc0824bf5b243b1498de20c341e56855756d26edab348811f23338ee5c4
+langgraph guard after_old effects [1, 2] 5e20a0b8f8e85af2355579a8ca207087a390f7c03bc928a9c2d19571ea486d2c
+langgraph guard after_new effects [1, 2] 70ab9db320c160dfc558fd47a8d58d7fd1211e37a93271bc4a17d0ad7072a861
+langgraph guard after_restore effects [1, 2] 42847e592ff056e57d391bf4a9f46d145f6f68372ac55580ba9c801dbd9d8a2a
+langgraph guard after_revoke effects [1] 8aea0ab5b15bb751c9b84f45780f60ec7c5db99fcbca627e3aa260a3bece4886
+langgraph guard scarce_retry effects [] 57d7febf5e4f39308dafe8948aafaf933c5f0e9d88e0ba2b111356a9a2d2af20
+langgraph guard scarce_current effects [2] eab9286397779e96e2436b23577ad1775ced3f3db7d6c3bfc693c18496d5aac6
+real 73.97
+user 65.75
+sys 5.99

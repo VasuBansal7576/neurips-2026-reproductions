@@ -1,0 +1,30 @@
+Isolated Python -I -S 3.12.12 NumPy 2.2.6 script artifact/verify.py args []
+primary-cfm-21           0.864884380     6/25400 = 0.0236220%  excluded from histogram 82
+primary-warp-21          0.797177276   236/25600 = 0.9218750%  excluded from histogram 0
+primary-cfm-42           0.868952298     8/25400 = 0.0314961%  excluded from histogram 88
+primary-warp-42          0.813327775   130/25600 = 0.5078125%  excluded from histogram 0
+primary-cfm-63           0.867460223     6/25400 = 0.0236220%  excluded from histogram 62
+primary-warp-63          0.776134068   172/25600 = 0.6718750%  excluded from histogram 0
+OT-CFM +NFZ rho 0.8670989672501862 ± 0.001680251661849613
+OT-CFM +NFZ inside_pct 0.026246719160104987 ± 0.003711846620401824
+time-warp rho 0.7955463728550604 ± 0.015227997294134196
+time-warp inside_pct 0.7005208333333334 ± 0.17024957425709536
+PASS 73 independently measured trajectory records
+Imported third-party code restricted to NumPy
+Isolated Python -I -S 3.12.12 NumPy 2.2.6 script artifact/verify.py args ['--id', 'diagnostic-warp-21', '--score-full-field']
+diagnostic-warp-21       0.675905896  2602/25600 = 10.1640625%  excluded from histogram 0
+Diagnostic only. Unmasked scoring field {'n': 25600, 'histogram_n': 25600, 'outside_square': 0, 'inside': 2602, 'entries': 54, 'inside_pct': 10.1640625, 'rho': 0.8730731147318725}
+PASS 1 independently measured trajectory records
+Imported third-party code restricted to NumPy
+test_changed_activity (__main__.Integrity.test_changed_activity) ... ok
+test_changed_diagnostic (__main__.Integrity.test_changed_diagnostic) ... ok
+test_csv_round_trip (__main__.Integrity.test_csv_round_trip) ... ok
+test_index_errors (__main__.Integrity.test_index_errors) ... ok
+test_single_point_edit (__main__.Integrity.test_single_point_edit) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.906s
+
+OK
+Isolated Python -I -S 3.12.12 NumPy 2.2.6 script artifact/test_integrity.py args []
+Imported third-party code restricted to NumPy

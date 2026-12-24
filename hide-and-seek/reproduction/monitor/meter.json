@@ -1,0 +1,22 @@
+{
+  "app_sha256": "67634cc45f34b70fb367fb05fa18cbb0c84b030e8d40ff9c3475366bda845fac",
+  "credits_applied": true,
+  "experiment": "monitor",
+  "gross": "0.34790255",
+  "hf_jobs": 0,
+  "items": 1,
+  "maximum": "0.63943000",
+  "prior": "4.27416256",
+  "resources": {
+    "CPU": "0.01951515",
+    "L4": "0.30216651",
+    "Memory": "0.02613332",
+    "Network Egress": "0.00008756",
+    "Resource rounding": "1E-8"
+  },
+  "status": "stopped",
+  "tasks": 0,
+  "tasks_at_receipt": 0,
+  "utc": "2026-12-12T13:00:14.611758+00:00",
+  "workspace_billed": "0E-8"
+}

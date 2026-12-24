@@ -1,0 +1,3 @@
+PASS engineering fixtures, discarded support, orientation, internal edges and disc equality
+PASS 6 independent counts of within-excursion segments with two endpoints outside
+PASS 30 cross-language checks covering six primary paths, two secondary rescorings and all planner/scorer combinations

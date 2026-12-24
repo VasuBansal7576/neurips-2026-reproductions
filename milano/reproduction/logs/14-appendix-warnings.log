@@ -1,0 +1,14 @@
+src/appendix_check.py:19: RuntimeWarning: divide by zero encountered in matmul
+  f=grid.T @ pmf @ grid
+src/appendix_check.py:19: RuntimeWarning: overflow encountered in matmul
+  f=grid.T @ pmf @ grid
+src/appendix_check.py:19: RuntimeWarning: invalid value encountered in matmul
+  f=grid.T @ pmf @ grid
+src/appendix_check.py:21: RuntimeWarning: divide by zero encountered in matmul
+  t=basis((xy[:,1]+1)/2).T @ basis((xy[:,0]+1)/2)/(len(xy)-1)
+src/appendix_check.py:21: RuntimeWarning: overflow encountered in matmul
+  t=basis((xy[:,1]+1)/2).T @ basis((xy[:,0]+1)/2)/(len(xy)-1)
+src/appendix_check.py:21: RuntimeWarning: invalid value encountered in matmul
+  t=basis((xy[:,1]+1)/2).T @ basis((xy[:,0]+1)/2)/(len(xy)-1)
+masked {'rho': [0.795546, 0.015228], 'inside_pct': [0.700521, 0.17025], 'l1': [0.625848, 0.023708], 'fourier': [0.015869, 0.001781], 'entries': [45.333333, 6.798693], 'max_depth': [0.020852, 0.001309], 'dwell_s': [17.933333, 4.358389], 'path_inside': [7.238589, 1.026323]}
+unmasked {'rho': [0.689418, 0.038968], 'inside_pct': [9.104167, 1.347203], 'l1': [0.661092, 0.019902], 'fourier': [0.022958, 0.002835], 'entries': [49.333333, 5.249339], 'max_depth': [0.097747, 0.001554], 'dwell_s': [233.066667, 34.488388], 'path_inside': [8.373879, 0.999483]}

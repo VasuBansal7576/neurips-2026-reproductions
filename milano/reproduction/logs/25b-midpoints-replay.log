@@ -1,0 +1,5 @@
+Local checkpoint diagnostic {'python': '3.12.12', 'packages': {'torch': '2.8.0', 'numpy': '2.2.6', 'scipy': '1.18.1', 'POT': '0.9.6.post1'}, 'device': 'cpu', 'hardware': 'arm64', 'cuda': None, 'deterministic': True, 'precision': 'float32, TF32 off', 'torch_threads': 1}
+fit 21 distinct selected intervals 13 midpoints inside 3 closest absolute boundary gap 0.0037004817032699477 endpoint max error 7.264316082000732e-08
+fit 42 distinct selected intervals 10 midpoints inside 0 closest absolute boundary gap 0.003635061742854967 endpoint max error 5.960464477539063e-08
+fit 63 distinct selected intervals 11 midpoints inside 4 closest absolute boundary gap 0.002864288036910856 endpoint max error 1.0058283805847168e-07
+PASS exact selection, classifications and independent checkpoint queries within 1e−4

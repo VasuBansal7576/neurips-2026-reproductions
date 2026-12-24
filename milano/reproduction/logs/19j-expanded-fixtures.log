@@ -1,0 +1,21 @@
+test_compatibility_and_direction_are_separate (test_analysis.Analysis.test_compatibility_and_direction_are_separate) ... ok
+test_cross_platform_roundoff_is_not_an_integer_tolerance (test_analysis.Analysis.test_cross_platform_roundoff_is_not_an_integer_tolerance) ... ok
+test_cycle_cuts (test_analysis.Analysis.test_cycle_cuts) ... ok
+test_interpolation_keeps_boundaries_separate (test_analysis.Analysis.test_interpolation_keeps_boundaries_separate) ... ok
+test_missing_label_never_passes (test_analysis.Analysis.test_missing_label_never_passes) ... ok
+test_paired_interval_and_spread (test_analysis.Analysis.test_paired_interval_and_spread) ... ok
+test_target_and_all_native_pilot_records (test_analysis.Analysis.test_target_and_all_native_pilot_records) ... ok
+test_advantage_signs (test_excursions.DrawControl.test_advantage_signs) ... ok
+test_keep_whole_excursions (test_excursions.DrawControl.test_keep_whole_excursions) ... ok
+test_reject_other_draw (test_excursions.DrawControl.test_reject_other_draw) ... ok
+test_disc_and_denominator (test_numerics.Numerics.test_disc_and_denominator) ... ok
+test_fail_closed (test_numerics.Numerics.test_fail_closed) ... ok
+test_inverse_and_warp (test_numerics.Numerics.test_inverse_and_warp) ... ok
+test_kernel (test_numerics.Numerics.test_kernel) ... ok
+test_latent (test_numerics.Numerics.test_latent) ... ok
+test_support (test_numerics.Numerics.test_support) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.051s
+
+OK

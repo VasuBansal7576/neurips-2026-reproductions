@@ -1,0 +1,82 @@
+{
+  "angle_controls_s": 13.090538574999982,
+  "artifact_sha256": {
+    "cfm-21-fresh.npz": "388948b3405e0c61f1ac729ac612f4ce51f5c28edb915c310d79afc70fac1e06",
+    "cfm-21.npz": "141faabb319e9b413d563a3f4821e3b15262e3603ae16239c72c061557684172",
+    "steps-21.jsonl": "d6f844eef7ba52a3cf48dcb68a3c566c187f95e7ce4dca0b738368a0a36c630e",
+    "warp-21.npz": "e7d0ca98497edb4dabd8197845237c19ff868ede175325c21d0b071d7742bc7c",
+    "warp-42.npz": "dce12c429dc8a0ec683d88a7ada726be234bcdb5d0cc82193492d3fe0e84f60d",
+    "warp-63.npz": "e1d48a8a6ef6f175ac688c56ecee045152e073795ad9601f70434650d05f088c",
+    "warp-fresh.npz": "d6a5fcab0f2cff24597d3ff8bb11d71563a4cfa408b4236208d6ec33f8791753",
+    "weights-21.npz": "4ef33a0ceb532b7edbac4cf4d5842ed71e0aa13394c89dea4343d52759913bb0"
+  },
+  "assignment_block_sha256": [
+    "4493914e252ed7ca51d7e273a1c8b94367b7f488e56be48b5b63d0dbe9e7076b",
+    "9a70768183704e491941eb3af01b087754bfbb90685c5c333bfe4ed72c2d4b62",
+    "3363acc9e97019b18fbdb6697bbb5bbb97ae7ad233f3218e5f64795c29769b4e",
+    "deb37a090ce87c09fbc426860274437eb2f689b4063ccfd92815f6a112400f34",
+    "1c3a8bae23c03feae26e7dda374dfcc26d2965cf60f07cc2316e76e81c60888d",
+    "dc62c804bb082629044fab2184469cd280ecb87910975416859a64faa6b8b4f6",
+    "526da89e5e99d22bbdb4b9c71ee9e464fbe58bf981a7b6a7dcc7fd0674eac52c",
+    "936ca1b5caa0ee0b9703fba4674a468de139d0fef001a17e844848ac324a4aea",
+    "e4c2f50e828c6500e43a48fcb22e40710c9b380fff7127caa5d2a32ed3d3dc29",
+    "c7f474e0c517762021715f9e3751619ebb089ff55c8773e67a5a6bf4637b9a46",
+    "b77736aa81e4282afbfc3e4531a2d017431b8cc681b5b54c81ae4d17d6ae6ffc",
+    "11c4b7b57083e506672ae05b615b993b72e7a275a723818db20628066d7ef0c4"
+  ],
+  "baseline_seconds_including_controls": 0.3711679969999997,
+  "batch": 2048,
+  "cached_assignment_check": {
+    "cpu_sampling_ot_s": 4633.283767664996,
+    "end_step": 3000,
+    "first_recomputed": true,
+    "start_step": 1,
+    "verified_batches": 3000
+  },
+  "environment": {
+    "cuda": "12.8",
+    "deterministic": true,
+    "device": "cuda",
+    "hardware": "NVIDIA L4",
+    "packages": {
+      "POT": "0.9.6.post1",
+      "numpy": "2.2.6",
+      "scipy": "1.18.1",
+      "torch": "2.8.0"
+    },
+    "precision": "float32, TF32 off",
+    "python": "3.12.16",
+    "torch_threads": 1
+  },
+  "epochs": 3000,
+  "first_step": 1,
+  "gpu_peak_allocated": 1742195200,
+  "inference_s": 0.7617765969999937,
+  "latent_seed": 42,
+  "parameters": 725250,
+  "prepared_steps": 3000,
+  "seed": 21,
+  "stage": "21",
+  "target": {
+    "disc": [
+      0.19,
+      0.03,
+      0.1
+    ],
+    "floor": 1e-12,
+    "input_sha256": "e64a0de34ab0a1bb872564dbd3487904e65701464a5dcf2dfe204e1547fa1a71",
+    "mass_beyond_unit_disc": 0.10041877686497475,
+    "pmf_sha256_float64_le": "7c27abfec997102ff48514f618d5fa0e289deb1ac6880d17cc6a2e1c9faef7dc",
+    "pmf_sum": 1.0,
+    "raw_total": 3595412600.897877,
+    "removed_mass": 0.0668651070560744,
+    "size": [
+      100,
+      100
+    ],
+    "smoothing_sigma": 1.5,
+    "zero_sites": 73
+  },
+  "training_s": 536.714562852,
+  "worker_seconds": 554.0867568250001
+}

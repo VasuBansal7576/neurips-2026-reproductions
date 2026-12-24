@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a tie earns · Hide-and-Seek</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:light dark;--ranks-ink:#192f35;--ranks-paper:#f9f8f2;--ranks-face:#fffefa;--ranks-muted:#445e63;--ranks-line:#c2d1cb;--ranks-good:#006653;--ranks-bad:#a34724;--ranks-tie:#68799b}
+@media(prefers-color-scheme:dark){html{--ranks-ink:#e6eeee;--ranks-paper:#101d22;--ranks-face:#15272c;--ranks-muted:#b3caca;--ranks-line:#415954;--ranks-good:#74d5b8;--ranks-bad:#f5a667;--ranks-tie:#8ea2d8}}
+body{margin:0;font:16px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums;background:var(--ranks-paper);color:var(--ranks-ink)}
+main{max-width:870px;margin:auto;padding:22px 24px}
+nav,footer,.line,.tools{display:flex;align-items:center;justify-content:space-between;gap:6px 16px;flex-wrap:wrap}
+nav,footer,.note,small{font-size:13px;color:var(--ranks-muted)}nav span{font:600 12px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
+a{text-underline-offset:3px;color:var(--ranks-good)}p{margin:.5em 0;max-width:76ch}
+h1,h2,.big{font:normal 38px/1.09 Georgia,serif;letter-spacing:-.025em;margin:17px 0 10px}h2{font-size:24px}
+.box{padding:16px 20px;background:var(--ranks-face);border:1px solid var(--ranks-line);border-radius:7px;margin:13px auto}
+.tools{gap:9px;margin:15px 0;align-items:end}
+.tools label{flex:1 1 171px;font-size:13px;color:var(--ranks-muted)}
+button,select{cursor:pointer;border:1px solid var(--ranks-line);border-radius:5px;font:inherit;font-size:15px;color:var(--ranks-ink);background:var(--ranks-face);padding:8px 12px;min-height:39px}
+label select{display:block;width:100%;margin-top:4px}
+button[aria-pressed="true"]{background:var(--ranks-good);color:var(--ranks-paper);border-color:var(--ranks-good)}
+button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--ranks-tie);outline-offset:3px}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:6px}
+.columns>div{border-top:1px solid var(--ranks-line);padding-top:8px}.big{font-size:34px;margin:.16em 0}
+.strip{display:flex;width:100%;height:19px;margin:.4em 0 .75em;overflow:hidden;border-radius:3px}
+.strip i{height:100%}.right{background:var(--ranks-good)}.wrong{background:var(--ranks-bad)}.ties{background:repeating-linear-gradient(135deg,var(--ranks-tie) 0px 5px,transparent 5px 7px)}
+.barlabel{margin-top:.75em;font-size:14px}.key{font-size:13px;display:flex;gap:7px 15px;flex-wrap:wrap}.key i{display:inline-block;height:11px;width:15px;margin-right:6px}
+details{border-top:1px solid var(--ranks-line);padding-top:14px;margin-top:16px}summary{cursor:pointer;font-weight:600}
+input[type=range]{width:100%;accent-color:var(--ranks-good);margin:12px 0}
+.rule{font:15px/1.5 ui-monospace,monospace;margin-top:7px}
+footer{margin-top:20px;border-top:1px solid var(--ranks-line);padding-top:10px}
+@media(max-width:470px){main{padding:12px}h1{font-size:30px}.box{padding:12px}.big{font-size:28px}.columns{gap:8px}.tools label{flex-basis:141px}button,select{font-size:14px;padding:8px}.barlabel{display:block}.barlabel b{display:block;margin-top:2px}}
+</style></head>
+<body><main>
+<nav><span>OpenVLA / 100 actions</span><a href="../index.html">Detector inputs</a></nav>
+<h1>Can a constant improve a ranking?</h1>
+<p>Pair an ongoing attempt that will fail with one that will succeed at the same task. The failure should receive the higher risk score. Give a correct ranking one point, a tie half a point and a wrong ranking zero.</p>
+<p>The Past model starts with an empty history and gives every attempt the same first score. We measured the effect of including that one number when we take the largest score so far.</p>
+<div class="tools">
+<label>Training draws<select id="method"><option value="cycle">Cycle</option><option value="replace">With replacement</option></select></label>
+<label>Held-out tasks<select id="fold"><option value="-1">All partitions</option><option value="0">Partition 0</option><option value="1" selected>Partition 1</option><option value="2">Partition 2</option></select></label>
+</div>
+<div class="box" aria-live="polite">
+<div class="line"><strong>Within-task ranking score</strong><span id="change" class="note"></span></div>
+<div class="columns">
+<div><small>Skip the first score</small><div class="big" id="without"></div></div>
+<div><small>Keep the first score</small><div class="big" id="with"></div></div>
+</div>
+<div class="line barlabel"><span>Skip</span><b id="a-label"></b></div><div class="strip" aria-hidden="true" id="a"></div>
+<div class="line barlabel"><span>Keep</span><b id="b-label"></b></div><div class="strip" aria-hidden="true" id="b"></div>
+<div class="key" aria-hidden="true"><span><i class="right"></i>Correct</span><span><i class="wrong"></i>Wrong</span><span><i class="ties"></i>Tied</span></div>
+<p id="result"></p><p id="detail" class="note"></p>
+</div>
+<p>Each task gets equal weight within a partition, then each partition gets equal weight. The strips count pairs. Tasks with more pairs contribute more to the strips. A pair can recur when partitions overlap.</p>
+<h2>Try two attempts</h2>
+<p>This example uses invented scores. Move the shared first score upward. Each attempt keeps the higher of its later peak and the first score.</p>
+<div class="box">
+<div class="line"><label for="floor">Shared first score</label><strong id="threshold"></strong></div>
+<input id="floor" type="range" min="0" max="100" step="1" value="70">
+<div class="line"><button id="low" aria-pressed="true">Failure starts lower</button><button id="high" aria-pressed="false">Failure starts higher</button></div>
+<div class="rule" id="example"></div><p id="lesson" aria-live="polite"></p>
+</div>
+<details><summary>What does this establish?</summary>
+<p>The first score can make differences disappear. It cannot reverse an ordering. A higher ranking score can therefore reflect fewer strict errors, while the number of strictly correct comparisons stays the same or falls.</p>
+<p>This is a secondary study of retrained detectors on a third-party sample. Every trajectory was active after 100 actions. Scores were observed on 25 decision windows. We compare the maximum over windows 2–25 with the maximum over 1–25, using the same trained model. The detector's calibrated alarm uses a time-dependent boundary. The first score never triggered a first-position alarm in these Past fits.</p></details>
+<footer><a href="README.md">Derivation</a><a href="transitions.csv">Exact counts</a><a href="effects.csv">All comparisons</a><a href="../refit/RESULTS.md">Alarm results</a></footer>
+</main>
+<script>
+const rows=@@POINTS@@;
+const el=k=>document.getElementById(k),set=(k,v)=>{el(k).textContent=v},pct=x=>(x*100).toFixed(2)+'%',num=x=>x.toLocaleString('en-US');
+function strip(k,counts){
+ const total=counts.reduce((x,y)=>x+y,0);
+ const bars=counts.map((n,i)=>{const b=document.createElement('i');b.className=['right','wrong','ties'][i];b.style.width=(100*n/total)+'%';return b});
+ el(k).replaceChildren(...bars);
+ set(k+'-label',counts.map((x,i)=>num(x)+' '+['correct','wrong','tied'][i]).join(' · '));
+}
+function draw(){
+ const r=rows.find(r=>r.partition===+el('fold').value && r.draws===el('method').value);
+ set('with',pct(r.with_empty));set('without',pct(r.without));set('change',(r.change>=0?'+':'−')+Math.abs(r.change*100).toFixed(2)+' percentage points');
+ strip('a',[r.wins_before,r.pairs-r.wins_before-r.old_ties,r.old_ties]);
+ strip('b',[r.wins_after,r.pairs-r.wins_after-r.new_ties,r.new_ties]);
+ const intro=r.new_ties===r.pairs?'All '+num(r.pairs)+' pairs now tie. ':num(r.new_ties)+' of '+num(r.pairs)+' pairs now tie. ';
+ set('result',intro+num(r.wrong_to_tie)+' errors and '+num(r.correct_to_tie)+' correct rankings became ties. No new pair became strictly correct.');
+ set('detail',r.new_ties===r.pairs?'Every later peak was at or below the shared starting value. The score reaches chance by erasing all distinctions.':'The first score acts as a lower bound on each peak. Only pairs with both later peaks at or below that bound can become tied.');
+}
+let high=false;
+function toy(){
+ const v=+el('floor').value,f=high?65:38,s=high?38:65;
+ set('threshold',(v/100).toFixed(2));const x=Math.max(v,f),y=Math.max(v,s);
+ for(const i of ['high','low'])el(i).setAttribute('aria-pressed',String((i==='high')===high));
+ const fmt=q=>(q/100).toFixed(2);
+ set('example','Failure '+fmt(f)+' → '+fmt(x)+'  ·  Success '+fmt(s)+' → '+fmt(y));
+ set('lesson',x===y?(high?'The correct ranking became a tie. Credit fell from 1 to ½.':'The wrong ranking became a tie. Credit rose from 0 to ½.'):(high?'Still correct. Credit stays at 1.':'Still wrong. Credit stays at 0.'));
+}
+el('method').onchange=el('fold').onchange=draw;
+el('floor').oninput=toy;el('high').onclick=()=>{high=true;toy()};el('low').onclick=()=>{high=false;toy()};
+draw();toy();
+</script></body></html>

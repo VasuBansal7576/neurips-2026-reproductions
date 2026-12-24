@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Hide-and-Seek · Independent Table 1 evaluation</title>
+<style>
+:root{--ink:light-dark(#162e31,#ecf5f3);--sub:light-dark(#506366,#b7c6c8);--paper:light-dark(#f7f7f3,#17191b);
+       --dot:light-dark(#bd5026,#ffa588);--line:light-dark(#cdd6d5,#475556);--focus:light-dark(#006060,#67ddca)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,sans-serif;line-height:1.48}
+main{max-width:980px;margin:0 auto;padding:clamp(18px,4vw,42px) clamp(16px,4vw,36px)}
+header{font-size:.77rem;font-family:ui-monospace,monospace;color:var(--sub);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1{margin:14px 0;font:500 clamp(2.1rem,5vw,3.5rem)/1.05 Georgia,serif;letter-spacing:-.04em;max-width:23ch}
+p{margin:0 0 22px;max-width:86ch}p strong{color:var(--focus)}
+a{color:var(--focus);text-underline-offset:3px}details{border-top:1px solid var(--line);margin-top:18px}
+summary{padding:12px 0;cursor:pointer;font-weight:560}
+table{width:100%;border-collapse:collapse;text-align:left;line-height:1.4;font-size:.88rem;font-variant-numeric:tabular-nums}
+th,td{padding:7px;border-bottom:1px solid var(--line)}td:nth-last-child(-n+2){white-space:nowrap}
+nav{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.87rem;margin-top:12px}
+.note{font-size:.85rem;color:var(--sub);margin:15px 0 0}
+@media(max-width:550px){
+  table,tbody,tr,td{display:block;width:100%}thead{display:none}
+  tr{display:flex;flex-wrap:wrap;padding:8px 0;gap:4px 8px;border-bottom:1px solid var(--line)}
+  td{padding:0;width:auto;border:0;font-size:.82rem}td:nth-child(4){flex-basis:100%}td:nth-child(4):before{content:"Paper  "}td:nth-child(5):before{content:"Independent  "}
+  #timing td:nth-child(3),#timing td:nth-child(4),#timing td:nth-child(5){flex-basis:100%}
+  #timing td:nth-child(3):before{content:"Silence  "}#timing td:nth-child(4):before{content:"Failure credit  "}#timing td:nth-child(5):before{content:"TWA gap  "}
+}
+
+.gaps{margin:0;color:var(--ink);font-family:system-ui,sans-serif}
+.gaps figcaption{font-size:1.05rem;line-height:1.35;font-weight:630}
+.gaps .how{display:flex;flex-wrap:wrap;gap:5px 20px;align-items:center;color:var(--sub);font-size:.82rem;margin:10px 0 13px}
+.gaps .how span{display:flex;align-items:center;gap:6px}
+.gaps .roles{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,4vw,46px)}
+.gaps h3{color:var(--ink);font-size:1.12rem;font-weight:610;margin:0;padding-top:12px;border-top:1px solid var(--line)}
+.gaps h4{font-size:.89rem;font-weight:570;color:var(--sub);margin:12px 0 0}
+.gaps .metric{display:grid;grid-template-columns:44px minmax(0,1fr) 59px;align-items:center;gap:12px;line-height:1.2;margin:5px 0;font-size:.85rem}
+.gaps .metric strong{font-family:ui-monospace,monospace;font-weight:560;text-align:right;font-size:.86rem}
+.gaps .track{position:relative;height:24px;display:block}
+.gaps .track::before,.gaps .track::after{background:var(--line);content:"";position:absolute;inset:50% 0 auto;height:1px}
+.gaps .track::after{width:1px;top:0;height:100%;left:50%;background:var(--sub)}
+.gaps .observation,.gaps .dot-swatch{display:inline-block;width:6px;height:6px;border-radius:100%;background:var(--dot)}
+.gaps .track b,.gaps .mean-swatch{display:inline-block;background:var(--focus);width:3px;height:22px;border-radius:1px}
+.gaps .mean-swatch{height:14px}
+.gaps .track b,.gaps .observation{position:absolute;z-index:1;transform:translate(-50%,-50%)}
+.gaps .track b{top:50%}
+.gaps .ticks{display:flex;justify-content:space-between;color:var(--sub);font-size:.73rem;line-height:1.3;margin:5px 71px 1px 56px;font-variant-numeric:tabular-nums}
+.gaps .ticks div{width:0;display:flex;justify-content:center;white-space:nowrap}
+@media(max-width:615px){.gaps .roles{grid-template-columns:1fr}.gaps .how{gap:5px 14px}}
+
+</style>
+</head>
+<body><main>
+<header><span>OPENVLA · LIBERO-10 · TABLE 1</span><span>Independent third-party cohort</span></header>
+<h1>Does contrastive training improve failure detection?</h1>
+<p><strong>Inconclusive.</strong> Hide-and-Seek led in 3 of 12 primary comparisons on this cohort. On seen tasks, it scored 77.79% balanced accuracy against SAFE-MLP’s 86.48%. Even with identical inputs and decision times it trailed by 9.20 percentage points. On unseen tasks, its higher time-weighted accuracy against SAFE-MLP came from fewer false alarms despite lower timing credit on failures. The ordering varied with tasks and features, and the original inputs remain unverified. The broad advantage did not reproduce here. </p>
+
+<p><a href="reported/index.html">How much warning do the published scores guarantee?</a> Test a timer and check the assumptions.</p>
+<p><a href="monitor/index.html">When can the alarm see the robot?</a> Compare 12 new fits, then <a href="monitor/rank/index.html">test a constant first score</a>. These are secondary analyses on the same episodes.</p>
+    <figure class="gaps">
+      <figcaption>Hide-and-Seek minus each baseline, in percentage points</figcaption>
+      <div class="how">
+        <span><b class="mean-swatch"></b> Mean gap</span>
+        <span><i class="dot-swatch"></i> Task partition</span>
+        <span>Right of 0 favors HnS</span>
+      </div>
+      <div class="roles"><section><h3>Seen tasks</h3>
+            <section class="bench">
+              <h4>vs SAFE-MLP</h4>
+              <div class="ticks" aria-hidden="true"><div>−20</div><div>0</div><div>+20</div></div>
+              <div role="list">
+                <div class="metric" role="listitem">
+                  <span>bACC</span>
+                  <span role="img" class="track" aria-label="Partitions 0, 1 and 2 give −10.30, −8.63, −7.13 points" title="Partitions 0, 1 and 2 give −10.30, −8.63, −7.13 points">
+                    <i class="observation" style="left:24.2449254%;top:6px"></i><i class="observation" style="left:28.4226190%;top:12px"></i><i class="observation" style="left:32.1836890%;top:18px"></i><b style="left:28.2837445%"></b>
+                  </span>
+                  <strong>−8.69</strong>
+                </div>
+                <div class="metric" role="listitem">
+                  <span>wACC</span>
+                  <span role="img" class="track" aria-label="Partitions 0, 1 and 2 give −9.52, −9.21, −7.62 points" title="Partitions 0, 1 and 2 give −9.52, −9.21, −7.62 points">
+                    <i class="observation" style="left:26.1904762%;top:6px"></i><i class="observation" style="left:26.9841270%;top:12px"></i><i class="observation" style="left:30.9523810%;top:18px"></i><b style="left:28.0423280%"></b>
+                  </span>
+                  <strong>−8.78</strong>
+                </div>
+                <div class="metric" role="listitem">
+                  <span>TWA</span>
+                  <span role="img" class="track" aria-label="Partitions 0, 1 and 2 give −3.83, −7.66, −0.45 points" title="Partitions 0, 1 and 2 give −3.83, −7.66, −0.45 points">
+                    <i class="observation" style="left:40.4211522%;top:6px"></i><i class="observation" style="left:30.8509942%;top:12px"></i><i class="observation" style="left:48.8835796%;top:18px"></i><b style="left:40.0519087%"></b>
+                  </span>
+                  <strong>−3.98</strong>
+                </div></div>
+            </section>
+            <section class="bench">
+              <h4>vs SAFE-LSTM</h4>
+              <div class="ticks" aria-hidden="true"><div>−20</div><div>0</div><div>+20</div></div>
+              <div role="list">
+                <div class="metric" role="listitem">
+                  <span>bACC</span>
+                  <span role="img" class="track" aria-label="Partitions 0, 1 and 2 give +3.77, +14.29, −5.58 points" title="Partitions 0, 1 and 2 give +3.77, +14.29, −5.58 points">
+                    <i class="observation" style="left:59.4155050%;top:6px"></i><i class="observation" style="left:85.7142857%;top:12px"></i><i class="observation" style="left:36.0581809%;top:18px"></i><b style="left:60.3959905%"></b>
+                  </span>
+                  <strong>+4.16</strong>
+                </div>
+                <div class="metric" role="listitem">
+                  <span>wACC</span>
+                  <span role="img" class="track" aria-label="Partitions 0, 1 and 2 give +6.98, +12.70, −4.13 points" title="Partitions 0, 1 and 2 give +6.98, +12.70, −4.13 points">
+                    <i class="observation" style="left:67.4603175%;top:6px"></i><i class="observation" style="left:81.7460317%;top:12px"></i><i class="observation" style="left:39.6825397%;top:18px"></i><b style="left:62.9629630%"></b>
+                  </span>
+                  <strong>+5.19</strong>
+                </div>
+                <div class="metric" role="listitem">
+                  <span>TWA</span>
+                  <span role="img" class="track" aria-label="Partitions 0, 1 and 2 give −4.40, +0.17, −5.47 points" title="Partitions 0, 1 and 2 give −4.40, +0.17, −5.47 points">
+                    <i class="observation" style="left:39.0035355%;top:6px"></i><i class="observation" style="left:50.4333464%;top:12px"></i><i class="observation" style="left:36.3200633%;top:18px"></i><b style="left:41.9189818%"></b>
+                  </span>
+                  <strong>−3.23</strong>
+                </div></div>
+            </section></section><section><h3>Unseen tasks</h3>
+            <section class="bench">
+              <h4>vs SAFE-MLP</h4>
+              <div class="ticks" aria-hidden="true"><div>−20</div><div>0</div><div>+20</div></div>
+              <div role="list">
+                <div class="metric" role="listitem">
+                  <span>bACC</span>
+                  <span role="img" class="track" aria-label="Partitions 0, 1 and 2 give +1.27, −19.66, +9.08 points" title="Partitions 0, 1 and 2 give +1.27, −19.66, +9.08 points">
+                    <i class="observation" style="left:53.1833616%;top:6px"></i><i class="observation" style="left:0.8529465%;top:12px"></i><i class="observation" style="left:72.7098299%;top:18px"></i><b style="left:42.2487127%"></b>
+                  </span>
+                  <strong>−3.10</strong>
+                </div>
+                <div class="metric" role="listitem">
+                  <span>wACC</span>
+                  <span role="img" class="track" aria-label="Partitions 0, 1 and 2 give +2.00, −12.22, +3.33 points" title="Partitions 0, 1 and 2 give +2.00, −12.22, +3.33 points">
+                    <i class="observation" style="left:55.0000000%;top:6px"></i><i class="observation" style="left:19.4444444%;top:12px"></i><i class="observation" style="left:58.3333333%;top:18px"></i><b style="left:44.2592593%"></b>
+                  </span>
+                  <strong>−2.30</strong>
+                </div>
+                <div class="metric" role="listitem">
+                  <span>TWA</span>
+                  <span role="img" class="track" aria-label="Partitions 0, 1 and 2 give +5.78, −10.18, +7.01 points" title="Partitions 0, 1 and 2 give +5.78, −10.18, +7.01 points">
+                    <i class="observation" style="left:64.4420773%;top:6px"></i><i class="observation" style="left:24.5390984%;top:12px"></i><i class="observation" style="left:67.5330077%;top:18px"></i><b style="left:52.1713945%"></b>
+                  </span>
+                  <strong>+0.87</strong>
+                </div></div>
+            </section>
+            <section class="bench">
+              <h4>vs SAFE-LSTM</h4>
+              <div class="ticks" aria-hidden="true"><div>−20</div><div>0</div><div>+20</div></div>
+              <div role="list">
+                <div class="metric" role="listitem">
+                  <span>bACC</span>
+                  <span role="img" class="track" aria-label="Partitions 0, 1 and 2 give +15.80, −11.39, −7.88 points" title="Partitions 0, 1 and 2 give +15.80, −11.39, −7.88 points">
+                    <i class="observation" style="left:89.4972647%;top:6px"></i><i class="observation" style="left:21.5152344%;top:12px"></i><i class="observation" style="left:30.2987045%;top:18px"></i><b style="left:47.1037345%"></b>
+                  </span>
+                  <strong>−1.16</strong>
+                </div>
+                <div class="metric" role="listitem">
+                  <span>wACC</span>
+                  <span role="img" class="track" aria-label="Partitions 0, 1 and 2 give +10.89, −6.44, −9.56 points" title="Partitions 0, 1 and 2 give +10.89, −6.44, −9.56 points">
+                    <i class="observation" style="left:77.2222222%;top:6px"></i><i class="observation" style="left:33.8888889%;top:12px"></i><i class="observation" style="left:26.1111111%;top:18px"></i><b style="left:45.7407407%"></b>
+                  </span>
+                  <strong>−1.70</strong>
+                </div>
+                <div class="metric" role="listitem">
+                  <span>TWA</span>
+                  <span role="img" class="track" aria-label="Partitions 0, 1 and 2 give +4.71, −6.05, −4.41 points" title="Partitions 0, 1 and 2 give +4.71, −6.05, −4.41 points">
+                    <i class="observation" style="left:61.7785287%;top:6px"></i><i class="observation" style="left:34.8851978%;top:12px"></i><i class="observation" style="left:38.9849621%;top:18px"></i><b style="left:45.2162295%"></b>
+                  </span>
+                  <strong>−1.91</strong>
+                </div></div>
+            </section></section></div>
+    </figure>
+<p class="note">Each dot averages three alarm settings within the same task partition. Seeds may share data. The marks describe paired variation across three partitions, without a significance test.</p>
+<details><summary>All detector scores and standard deviations</summary>
+<table><thead><tr><th>Tasks</th><th>Detector</th><th>Metric</th><th>Paper</th><th>Independent</th></tr></thead><tbody><tr><td>Seen</td><td>Hide-and-Seek</td><td>bACC</td><td>0.852 ± 0.051</td><td>0.778 ± 0.053</td></tr><tr><td>Seen</td><td>Hide-and-Seek</td><td>wACC</td><td>0.853 ± 0.052</td><td>0.781 ± 0.039</td></tr><tr><td>Seen</td><td>Hide-and-Seek</td><td>TWA</td><td>0.660 ± 0.035</td><td>0.593 ± 0.058</td></tr><tr><td>Seen</td><td>SAFE-MLP</td><td>bACC</td><td>0.823 ± 0.036</td><td>0.865 ± 0.041</td></tr><tr><td>Seen</td><td>SAFE-MLP</td><td>wACC</td><td>0.819 ± 0.034</td><td>0.869 ± 0.034</td></tr><tr><td>Seen</td><td>SAFE-MLP</td><td>TWA</td><td>0.630 ± 0.056</td><td>0.633 ± 0.063</td></tr><tr><td>Seen</td><td>SAFE-LSTM</td><td>bACC</td><td>0.670 ± 0.100</td><td>0.736 ± 0.108</td></tr><tr><td>Seen</td><td>SAFE-LSTM</td><td>wACC</td><td>0.665 ± 0.104</td><td>0.729 ± 0.097</td></tr><tr><td>Seen</td><td>SAFE-LSTM</td><td>TWA</td><td>0.593 ± 0.039</td><td>0.625 ± 0.061</td></tr><tr><td>Unseen</td><td>Hide-and-Seek</td><td>bACC</td><td>0.834 ± 0.036</td><td>0.715 ± 0.122</td></tr><tr><td>Unseen</td><td>Hide-and-Seek</td><td>wACC</td><td>0.828 ± 0.034</td><td>0.737 ± 0.095</td></tr><tr><td>Unseen</td><td>Hide-and-Seek</td><td>TWA</td><td>0.663 ± 0.010</td><td>0.580 ± 0.097</td></tr><tr><td>Unseen</td><td>SAFE-MLP</td><td>bACC</td><td>0.775 ± 0.062</td><td>0.746 ± 0.154</td></tr><tr><td>Unseen</td><td>SAFE-MLP</td><td>wACC</td><td>0.741 ± 0.082</td><td>0.760 ± 0.099</td></tr><tr><td>Unseen</td><td>SAFE-MLP</td><td>TWA</td><td>0.590 ± 0.039</td><td>0.571 ± 0.135</td></tr><tr><td>Unseen</td><td>SAFE-LSTM</td><td>bACC</td><td>0.686 ± 0.133</td><td>0.726 ± 0.026</td></tr><tr><td>Unseen</td><td>SAFE-LSTM</td><td>wACC</td><td>0.666 ± 0.152</td><td>0.754 ± 0.019</td></tr><tr><td>Unseen</td><td>SAFE-LSTM</td><td>TWA</td><td>0.553 ± 0.108</td><td>0.599 ± 0.058</td></tr></tbody></table>
+<p class="note">The independent SD uses three partition means. For credit on a failed run, the first action alarm is divided by actual episode length. A hit at the final action earns zero timing credit.</p></details>
+<details id="timing"><summary>Why a higher time-weighted score can accompany fewer detections</summary>
+<p>Each row compares Hide-and-Seek with SAFE-MLP in percentage points. Correct silence on successful
+runs and timing credit across all failed runs each get half the weight. Misses earn zero credit.
+The last two input choices are separate refits of SAFE-MLP.</p>
+<table aria-label="Time-weighted accuracy contributions in percentage points"><thead><tr>
+<th>Tasks</th><th>Input</th><th>Silence</th><th>Failure credit</th><th>TWA gap</th></tr></thead>
+<tbody><tr><td>Seen</td><td>Primary</td><td>−7.39</td><td>+3.42</td><td>−3.98</td></tr><tr><td>Seen</td><td>Shared input</td><td>−8.94</td><td>+6.30</td><td>−2.64</td></tr><tr><td>Seen</td><td>Last-labelled</td><td>−8.69</td><td>+6.82</td><td>−1.86</td></tr><tr><td>Unseen</td><td>Primary</td><td>+11.84</td><td>−10.97</td><td>+0.87</td></tr><tr><td>Unseen</td><td>Shared input</td><td>+9.61</td><td>−5.85</td><td>+3.77</td></tr><tr><td>Unseen</td><td>Last-labelled</td><td>+10.15</td><td>−6.60</td><td>+3.55</td></tr></tbody></table>
+<p class="note">Each component already includes its half weight. Rounded values may differ by 0.01.
+On unseen tasks, avoiding false alarms outweighed a loss of failure credit in each comparison.
+On seen tasks, the components changed signs. <a href="results/FEATURE-CHECKS.md">See rates and uncertainty</a>.</p>
+</details>
+<nav><a href="https://arxiv.org/abs/2605.30834v2">Paper</a>
+<a href="results/PRIMARY-AUDIT.md">Primary audit</a><a href="results/FEATURE-CHECKS.md">Feature checks</a><a href="results/ZERO-SPREAD.md">LSTM instability</a><a href="results.json">Results</a><a href="results/panels.csv">Metric panels</a>
+<a href="protocol/PROTOCOL.md">Method</a><a href="protocol/OPERATIONS.md">Reproduce</a><a href="logs/updates.csv.gz">Training log</a></nav>
+<p class="note">Companion checks · separate from the primary comparison</p>
+<nav aria-label="Companion checks and compute"><a href="controls/index.html">Compare warning times</a><a href="controls/tradeoff.html">Misses and false alarms</a><a href="controls/balance.html">Explain the time score</a><a href="controls/deadline.html">Try a final alarm</a><a href="controls/README.md">Control methods</a><a href="controls/compute/README.md">Compute and cost</a></nav>
+</main></body></html>

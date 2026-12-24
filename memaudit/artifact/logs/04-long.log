@@ -1,0 +1,16 @@
+100 trajectories x 32 ticks x 8 resource settings x 14 policies
+4_1_original {'stale': 6.245625, 'done': 1.754375, 'miss': 2.3821875, 'locked': 0.0, 'cancelled': 1.1121875}
+4_1_silent {'stale': 0.0, 'done': 0.0, 'miss': 7.5665625, 'locked': 0.0, 'cancelled': 3.9278125}
+4_1_append {'stale': 6.4184375, 'done': 1.9684375, 'miss': 1.965625, 'locked': 0.0, 'cancelled': 1.141875}
+4_1_fifo {'stale': 4.1371875, 'done': 3.683125, 'miss': 1.6103125, 'locked': 0.0, 'cancelled': 2.06375}
+4_1_latest {'stale': 3.868125, 'stale_guard_minus': [-3.868125, -3.9428125, -3.7903125], 'done': 3.9284375, 'done_guard_minus': [-0.6159375, -0.699375, -0.5346875], 'miss': 1.514375, 'locked': 0.0, 'cancelled': 2.1834375}
+4_1_stops_first {'stale': 3.6109375, 'done': 2.6309375, 'miss': 2.0265625, 'locked': 0.0, 'cancelled': 3.2259375}
+4_1_routes {'stale': 4.6175, 'done': 4.776875, 'miss': 1.1709375, 'locked': 0.0, 'cancelled': 0.9290625}
+4_1_masks {'stale': 3.868125, 'done': 1.703125, 'miss': 3.7396875, 'locked': 0.0, 'cancelled': 2.1834375}
+4_1_joint {'stale': 4.796875, 'done': 2.965625, 'miss': 1.885, 'locked': 0.0, 'cancelled': 1.846875}
+4_1_protected {'stale': 2.754375, 'stale_guard_minus': [-2.754375, -2.829375, -2.67875], 'done': 3.7415625, 'done_guard_minus': [-0.4290625, -0.51625, -0.3440625], 'miss': 2.3153125, 'locked': 0.0, 'cancelled': 2.683125}
+4_1_closed {'stale': 0.0, 'stale_guard_minus': [0.0, 0.0, 0.0], 'done': 3.588125, 'done_guard_minus': [-0.275625, -0.3271875, -0.219375], 'miss': 3.9784375, 'locked': 0.0, 'cancelled': 3.9278125}
+4_1_guard {'stale': 0.0, 'done': 3.3125, 'miss': 4.2540625, 'locked': 0.889375, 'cancelled': 3.9278125}
+4_1_free_guard {'stale': 0.0, 'done': 4.074375, 'miss': 3.4921875, 'locked': 0.889375, 'cancelled': 3.9278125}
+4_1_ignore_lock {'stale': 4.58375, 'stale_guard_minus': [-4.58375, -4.6759375, -4.4859375], 'done': 4.185625, 'done_guard_minus': [-0.873125, -0.941875, -0.8071875], 'miss': 1.499375, 'locked': 0.889375, 'cancelled': 1.225625}
+elapsed 21.695444290991873

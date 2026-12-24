@@ -1,0 +1,8 @@
+datasets 5.2.0 pyarrow 26.0.1
+Parsed Afterwrite • Corrections under memory pressure mit
+streams {'development': 264, 'grouped': 2215, 'transfer': 100, 'recovery': 512}
+origins {'development': 288, 'grouped': 2304, 'transfer': 100, 'recovery': 512}
+waves_scores {'development': 54912, 'grouped': 460720}
+transfer_scores {'transfer': 358400}
+recovery_scores {'recovery': 61440}
+PASS offline parser

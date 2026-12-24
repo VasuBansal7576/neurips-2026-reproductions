@@ -1,0 +1,9 @@
+Local parity check on all 3 baseline draws. The primary files will be delivered by the registered remote jobs.
+Baseline 21 maximum coordinate error 2.4980018054066022e-15
+{"entries": 52, "histogram_n": 25600, "inside": 236, "inside_pct": 0.921875, "n": 25600, "outside_square": 0, "rho": 0.7971772757355239}
+Baseline 42 maximum coordinate error 2.55351295663786e-15
+{"entries": 36, "histogram_n": 25600, "inside": 130, "inside_pct": 0.5078125, "n": 25600, "outside_square": 0, "rho": 0.8133277751603175}
+Baseline 63 maximum coordinate error 2.525757381022231e-15
+{"entries": 48, "histogram_n": 25600, "inside": 172, "inside_pct": 0.671875, "n": 25600, "outside_square": 0, "rho": 0.7761340676693395}
+rho 0.7955463728550604 0.015227997294134196
+inside_pct 0.7005208333333334 0.17024957425709536

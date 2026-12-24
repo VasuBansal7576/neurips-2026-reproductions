@@ -1,0 +1,34 @@
+Post hoc, tick 1. One relevant job, fixed inactive padding B to D.
+writer      valid unchanged    stale hidden    stale timely
+version              1                1               0
+confirm              1                1               0
+priority             1                1               0
+silent               0                0               0
+tick  bytes    issued valid / stale / hold    stale by inbox   simulated sends
+   1   6/6           0       1       3            0           A=1122
+   2   4/6           0       0       4            0           none
+tick  bytes    issued valid / stale / hold    stale by inbox   simulated sends
+   1   3/12          1       0       3            0           A=D047
+   2   3/12          1       0       3            0           A=906D
+   3   1/8           0       0       4            0           none
+   4   1/8           0       0       4            0           none
+tick  bytes    issued valid / stale / hold    stale by inbox   simulated sends
+   1  12/12          4       0       0            0           A=D047 B=8304 C=241C D=F244
+   2  12/12          4       0       0            0           A=906D B=2343 C=41A5 D=D479
+   3  10/12          0       3       1            2           A=9EF2 B=2343 D=D44C
+   4   8/12          0       2       2            2           A=9EF2 D=D44C
+tick  bytes    issued valid / stale / hold    stale by inbox   simulated sends
+   1  12/12          4       0       0            0           A=D047 B=8304 C=241C D=F244
+   2  12/12          4       0       0            0           A=906D B=2343 C=41A5 D=D479
+   3  10/12          2       1       1            0           B=2343 C=BEC9 D=D442
+   4   8/12          2       0       2            0           C=BEC9 D=D442
+tick  bytes    issued valid / stale / hold    stale by inbox   simulated sends
+   1  12/12          4       0       0            0           A=D047 B=8304 C=241C D=F244
+   2  12/12          4       0       0            0           A=906D B=2343 C=41A5 D=D479
+   3   8/8           1       1       2            0           B=2343 C=BEC9
+   4   6/8           1       0       3            0           C=BEC9
+tick  bytes    issued valid / stale / hold    stale by inbox   simulated sends
+   1  12/12          4       0       0            0           A=D047 B=8304 C=241C D=F244
+   2  12/12          4       0       0            0           A=906D B=2343 C=41A5 D=D479
+   3   8/8           2       0       2            0           C=BEC9 D=D442
+   4   8/8           0       0       4            0           none

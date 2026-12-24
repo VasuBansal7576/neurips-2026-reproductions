@@ -1,0 +1,77 @@
+{
+  "angle_controls_s": 13.874144418000014,
+  "artifact_sha256": {
+    "cfm-63-fresh.npz": "f608d7350e55cc2e17722afc7a560f61a51d4c354731a6e394844068e8ad727e",
+    "cfm-63.npz": "f2c7a6fd23b632239a11aabf4b64bfb22297ae98b4652f4b39f08b886f3e2585",
+    "steps-63.jsonl": "65a233428496ba0f0f639586e17a106134b145bd1b450780686a8b1a6a4268ef",
+    "weights-63.npz": "233e19f60a1e3f437ea86574bcf566b8ede0cf931422f2e67eb63fdff56c777c"
+  },
+  "assignment_block_sha256": [
+    "bdd5d0e6b9ada9c51de7cc92cb6b29cbc4e5d02d08b819aa207d84b2850a71c1",
+    "c031ce92a9433d29d82472727833458ebb004e8fee655b980a272d033d78215b",
+    "a7ac60564d8b599c1a1bb43ee71b6ba9b53879a395d6f4d66b425be5416af864",
+    "7f4d917d0b6827007be292ab8c6290e2692e494615b81e6a6ec0f677fd5f0326",
+    "20e405222be3e4d97e6a7342df2ec3f1663543ccf5ed309653cf956eb299bfe0",
+    "1267e60d65eb3d04d4a94365ce5faf9b64ca35f6272f8dbaf8a9e93708eb8b3e",
+    "71787e7ed3d5799bcebe848d6549539e8b76fde469aef6a76d78badff93987ee",
+    "0ed4acce0c3f464a77aa021d06cc0d88311ace3c98b7e5fbe061c7f6dcff5c15",
+    "731986ae6e81b800f5faab454286084d2873dc9afb73639142d396d3e722fc05",
+    "b8c1b58455fce31074c37c7dbe8a2c02eb500ff11ec5f6865ea792da524dc575",
+    "2d24324844823171d973e9456f7072837591d7e0252ef3fe69a22089a6534731",
+    "72ec4d67c398e90fd6440c17fa1f11a50b618dd29901a00380eebd37983e6443"
+  ],
+  "batch": 2048,
+  "cached_assignment_check": {
+    "cpu_sampling_ot_s": 4832.859640869,
+    "end_step": 3000,
+    "first_recomputed": true,
+    "start_step": 1,
+    "verified_batches": 3000
+  },
+  "environment": {
+    "cuda": "12.8",
+    "deterministic": true,
+    "device": "cuda",
+    "hardware": "NVIDIA L4",
+    "packages": {
+      "POT": "0.9.6.post1",
+      "numpy": "2.2.6",
+      "scipy": "1.18.1",
+      "torch": "2.8.0"
+    },
+    "precision": "float32, TF32 off",
+    "python": "3.12.16",
+    "torch_threads": 1
+  },
+  "epochs": 3000,
+  "first_step": 1,
+  "gpu_peak_allocated": 1742195200,
+  "inference_s": 0.786493653999969,
+  "latent_seed": 42,
+  "parameters": 725250,
+  "prepared_steps": 3000,
+  "seed": 63,
+  "stage": "63",
+  "target": {
+    "disc": [
+      0.19,
+      0.03,
+      0.1
+    ],
+    "floor": 1e-12,
+    "input_sha256": "e64a0de34ab0a1bb872564dbd3487904e65701464a5dcf2dfe204e1547fa1a71",
+    "mass_beyond_unit_disc": 0.10041877686497475,
+    "pmf_sha256_float64_le": "7c27abfec997102ff48514f618d5fa0e289deb1ac6880d17cc6a2e1c9faef7dc",
+    "pmf_sum": 1.0,
+    "raw_total": 3595412600.897877,
+    "removed_mass": 0.0668651070560744,
+    "size": [
+      100,
+      100
+    ],
+    "smoothing_sigma": 1.5,
+    "zero_sites": 73
+  },
+  "training_s": 530.906723498,
+  "worker_seconds": 548.671451521
+}

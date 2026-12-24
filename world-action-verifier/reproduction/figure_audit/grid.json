@@ -1,0 +1,27 @@
+{
+  "Oracle": {
+    "at_least_this_many_distinct_synthetic_controls": 2,
+    "intersecting_moment_bins": 8,
+    "worst_control_pdf_error": 4.6045162263176654e-07
+  },
+  "Ours": {
+    "at_least_this_many_distinct_synthetic_controls": 2,
+    "intersecting_moment_bins": 13,
+    "worst_control_pdf_error": 4.5360559056414516e-07
+  },
+  "Progress": {
+    "at_least_this_many_distinct_synthetic_controls": 2,
+    "intersecting_moment_bins": 8,
+    "worst_control_pdf_error": 4.797448039825213e-07
+  },
+  "Random": {
+    "at_least_this_many_distinct_synthetic_controls": 2,
+    "intersecting_moment_bins": 35,
+    "worst_control_pdf_error": 4.78795478223114e-07
+  },
+  "Uncertainty": {
+    "at_least_this_many_distinct_synthetic_controls": 2,
+    "intersecting_moment_bins": 20,
+    "worst_control_pdf_error": 4.893154462415642e-07
+  }
+}

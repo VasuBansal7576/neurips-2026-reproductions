@@ -1,0 +1,8 @@
+{"far":"1B67","orders":["ACBD","ACBD","DAC","ACD"],"rank":0,"roles":"DACB","routes":{"A":["D047","906D","9EF2",null],"B":["8304","2343"],"C":["241C","41A5",null,"BEC9"],"D":["F244","D479","D44C","D442"]},"seed":31008}
+{"far":"E9CB","orders":["DCBA","CDAB","BCD","BDC"],"rank":7,"roles":"CBDA","routes":{"A":["C2CB","8284"],"B":["22AE","F837","34F2",null],"C":["88C0","BC9F","E303","7303"],"D":["2A6B","04C2",null,"FDFB"]},"seed":31018}
+{"far":"587A","orders":["CBAD","ABCD","DCA","ACD"],"rank":14,"roles":"CADB","routes":{"A":["7F5B","CED6","0331",null],"B":["D8D8","46AA"],"C":["7060","9FFF","9FA3","9F33"],"D":["EDC2","AA6F",null,"43B7"]},"seed":31020}
+{"far":"F772","orders":["ADBC","BDAC","DCA","DCA"],"rank":14,"roles":"ADCB","routes":{"A":["F2BB","94F1","9B88","9B68"],"B":["9E10","D3BC"],"C":["0D43","99AB",null,"D588"],"D":["B050","D77C","442F",null]},"seed":31023}
+{"far":"083A","orders":["ABCD","DBCA","DAC","DCA"],"rank":21,"roles":"CADB","routes":{"A":["D274","24C7","6583",null],"B":["0C0E","1094"],"C":["1CBC","DCCC","61F7","6EF7"],"D":["9326","FFD3",null,"0FB8"]},"seed":31025}
+{"far":"D081","orders":["ADBC","ADBC","ACD","CAD"],"rank":0,"roles":"DCAB","routes":{"A":["4705","37F4",null,"1CC6"],"B":["E064","2960"],"C":["874B","4EAD","703A",null],"D":["9A84","3647","CF11","CF10"]},"seed":31029}
+{"far":"1098","orders":["ADCB","BDCA","ABD","ABD"],"rank":21,"roles":"DABC","routes":{"A":["4091","AA49","8053",null],"B":["993F","6F0F",null,"4A2E"],"C":["C9B5","87B5"],"D":["F2E6","AB5C","9181","9180"]},"seed":31032}
+{"far":"6294","orders":["DACB","CADB","ACD","CDA"],"rank":14,"roles":"CDAB","routes":{"A":["81E3","E1B4",null,"B188"],"B":["2459","30DA"],"C":["C634","E373","6726","8726"],"D":["65ED","AFD3","0E21",null]},"seed":31066}

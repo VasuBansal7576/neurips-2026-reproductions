@@ -1,0 +1,7 @@
+{
+  "name": "pilot",
+  "pool_audit": false,
+  "runtime": 720,
+  "slots": [],
+  "source_sha256": "9fca94c36e5d8e02d0512c36707d54c8354149a616855789c90e242445329034"
+}

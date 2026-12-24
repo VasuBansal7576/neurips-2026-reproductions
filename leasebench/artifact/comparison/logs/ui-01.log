@@ -1,0 +1,17 @@
+<anonymous_script>:11
+ const c=settings(),[id,...scores]=grid[Object.values(c).join('|')];
+                                   ^
+
+TypeError: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
+    at render (eval at <anonymous> (file://[project]/private/v3/ui/check.mjs:34:33), <anonymous>:11:36)
+    at $.onclick (eval at <anonymous> (file://[project]/private/v3/ui/check.mjs:34:33), <anonymous>:78:77)
+    at #callDispatchEventListeners (file://[project]/private/v3/ui/node_modules/happy-dom/lib/event/EventTarget.js:308:25)
+    at HTMLButtonElement.dispatchEvent (file://[project]/private/v3/ui/node_modules/happy-dom/lib/event/EventTarget.js:117:41)
+    at HTMLButtonElement.dispatchEvent (file://[project]/private/v3/ui/node_modules/happy-dom/lib/nodes/html-button-element/HTMLButtonElement.js:338:35)
+    at #goThroughDispatchEventPhases (file://[project]/private/v3/ui/node_modules/happy-dom/lib/event/EventTarget.js:177:38)
+    at HTMLButtonElement.dispatchEvent (file://[project]/private/v3/ui/node_modules/happy-dom/lib/event/EventTarget.js:113:47)
+    at HTMLButtonElement.dispatchEvent (file://[project]/private/v3/ui/node_modules/happy-dom/lib/nodes/html-button-element/HTMLButtonElement.js:338:35)
+    at HTMLButtonElement.click (file://[project]/private/v3/ui/node_modules/happy-dom/lib/nodes/html-element/HTMLElement.js:775:14)
+    at $.onclick (eval at <anonymous> (file://[project]/private/v3/ui/check.mjs:34:33), <anonymous>:79:37)
+
+Node.js v26.13.0

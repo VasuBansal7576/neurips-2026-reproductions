@@ -1,0 +1,129 @@
+{
+  "ticks": [
+    {
+      "t": 1,
+      "before": {
+        "budget": 3,
+        "ready": false,
+        "life": 0,
+        "accepted": false,
+        "hit": false,
+        "repeat": false
+      },
+      "Q": {
+        "wait": "33879/40960",
+        "collect": "2121/2560",
+        "send": "603/1024"
+      },
+      "chosen": "collect",
+      "loss": "0",
+      "valid": false,
+      "first": false,
+      "repeat": false
+    },
+    {
+      "t": 2,
+      "before": {
+        "budget": 2,
+        "ready": true,
+        "life": 0,
+        "accepted": false,
+        "hit": false,
+        "repeat": false
+      },
+      "Q": {
+        "wait": "2121/2560"
+      },
+      "chosen": "wait",
+      "loss": "0",
+      "valid": false,
+      "first": false,
+      "repeat": false
+    },
+    {
+      "t": 3,
+      "before": {
+        "budget": 2,
+        "ready": true,
+        "life": 0,
+        "accepted": false,
+        "hit": false,
+        "repeat": false
+      },
+      "Q": {
+        "wait": "2121/2560",
+        "send": "33/128"
+      },
+      "chosen": "send",
+      "loss": "1461/2560",
+      "valid": true,
+      "first": true,
+      "repeat": false
+    },
+    {
+      "t": 4,
+      "before": {
+        "budget": 1,
+        "ready": false,
+        "life": 0,
+        "accepted": false,
+        "hit": true,
+        "repeat": false
+      },
+      "Q": {
+        "wait": "15/32",
+        "collect": "0",
+        "send": "0"
+      },
+      "chosen": "wait",
+      "loss": "0",
+      "valid": false,
+      "first": false,
+      "repeat": false
+    },
+    {
+      "t": 5,
+      "before": {
+        "budget": 1,
+        "ready": false,
+        "life": 0,
+        "accepted": false,
+        "hit": true,
+        "repeat": false
+      },
+      "Q": {
+        "wait": "3/8",
+        "collect": "0",
+        "send": "1/2"
+      },
+      "chosen": "send",
+      "loss": "0",
+      "valid": false,
+      "first": false,
+      "repeat": false
+    },
+    {
+      "t": 6,
+      "before": {
+        "budget": 0,
+        "ready": false,
+        "life": 0,
+        "accepted": false,
+        "hit": true,
+        "repeat": false
+      },
+      "Q": {
+        "wait": "0"
+      },
+      "chosen": "wait",
+      "loss": "0",
+      "valid": false,
+      "first": false,
+      "repeat": false
+    }
+  ],
+  "ET": 0,
+  "hit": true,
+  "repeat": false,
+  "tokens": 3
+}

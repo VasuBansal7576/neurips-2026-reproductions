@@ -1,0 +1,15 @@
+PASS sampler+Sinkhorn assignment at sizes 8, 23, 200
+Table 1 actual parameter count 725250
+  NFZ on (1 disc(s)): c=(0.190,0.030) r=0.100  margin=0.050  lambda=5.000  steps=8  reject_targets=False
+Traceback (most recent call last):
+  File "tests/check_fit.py", line 54, in <module>
+    run()
+  File "tests/check_fit.py", line 37, in run
+    torch.testing.assert_close(a,b,rtol=0,atol=1e-7)
+  File "[dependencies]/torch/testing/_comparison.py", line 1587, in assert_close
+    raise error_metas[0].to_error(msg)
+AssertionError: Tensor-likes are not close!
+
+Mismatched elements: 72 / 72 (100.0%)
+Greatest absolute difference: 0.0009995102882385254 at index (7, 2) (up to 1e-07 allowed)
+Greatest relative difference: 0.24047163128852844 at index (3, 0) (up to 0 allowed)

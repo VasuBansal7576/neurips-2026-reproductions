@@ -1,0 +1,9 @@
+test_callback (test_reuse.Reuse.test_callback) ... ok
+test_command_gates (test_reuse.Reuse.test_command_gates) ... ok
+test_hidden_revocation (test_reuse.Reuse.test_hidden_revocation) ... ok
+test_immutable_results (test_reuse.Reuse.test_immutable_results) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.553s
+
+OK

@@ -1,0 +1,8 @@
+runtime {"engine":"langgraph","langgraph":"1.3.2","langgraph-checkpoint":"4.3.2","langgraph-checkpoint-sqlite":"3.2.0","python":"3.12.12","sqlite":"3.50.4"}
+before version recovered {"1":{"native":{"next":["__start__"]},"prepared":null,"reply":null,"v":null}} [2, 1]
+before guard recovered {"1":{"native":{"next":["__start__"]},"prepared":null,"reply":null,"v":null}} [2]
+after version recovered {"1":{"native":{"next":["dispatch"]},"prepared":1,"reply":null,"v":1}} [1]
+after guard recovered {"1":{"native":{"next":["dispatch"]},"prepared":1,"reply":null,"v":1}} [1]
+real 32.82
+user 28.70
+sys 2.86

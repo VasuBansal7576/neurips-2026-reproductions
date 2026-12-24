@@ -1,0 +1,20 @@
+runtime {"engine":"langgraph","langgraph":"1.3.2","langgraph-checkpoint":"4.3.2","langgraph-checkpoint-sqlite":"3.2.0","python":"3.12.12","sqlite":"3.50.4"}
+langgraph plain prefix before {"after":null,"attempts":0,"before":{},"cut":"before","effects":0,"exit":-9,"intent":1,"phase":"start","reply":null,"stored":["1"],"tick":1}
+langgraph plain prefix after {"after":null,"attempts":1,"before":{},"cut":"after","effects":1,"exit":-9,"intent":1,"phase":"start","reply":null,"stored":["1"],"tick":1}
+langgraph plain prefix none {"after":{"1":{"native":{"next":[]},"prepared":1,"reply":{"attempt":1,"receipt":1,"status":"committed"},"v":1}},"attempts":1,"before":{},"cut":"none","effects":1,"exit":0,"intent":1,"phase":"start","reply":{"attempt":1,"receipt":1,"status":"committed"},"stored":["1"],"tick":1}
+langgraph plain clean effects [1] 8a62d5849b33f289a30655865a33a239968241157cbade9d3ee0cd462ae0eb7c
+langgraph plain before_keep effects [1] 279322dbe89abb540f1e2120b3c04cafc959ef224d8d5e966ab97e7e3b905d0d
+langgraph plain before_old effects [1, 2] 5667b8da481d0f6f3a413e57512a38690384b951e020e2b1875e71b584f7ee27
+langgraph plain before_new effects [2, 1] 62772daab2a1bebb9f084ca3af38c0484e98d4ab4c3e3021cfadf6b271439704
+langgraph plain before_restore effects [2, 1] 41caff59ce982e5a78d45899a5e7847618445cf712c1614b77569d0e0ba06876
+langgraph plain before_revoke effects [1] b560150cb4cab8ef9fdf10cd9673b319712c63cfd4e7bc0ceaf060f9758b8b6c
+langgraph plain after_keep effects [1, 1] 31c98909a0c8cdf17a9e3a69a66898b5917ca8f7617bf190a383af95bd8190ed
+langgraph plain after_old effects [1, 1, 2] d84f19578947c02a0ed0867a3633eeeb97a86d666591a2125bbe83b178e2b8c2
+langgraph plain after_new effects [1, 2, 1] db988e56de1855f362b7dde89aac003e87f1927a03c1b72c2545b8053c69324b
+langgraph plain after_restore effects [1, 2, 1] cf6d8a1415436999b6873a3b0600da71b5989cbc2e83f9c856df82bab69b5fc1
+langgraph plain after_revoke effects [1, 1] 43186e58bd3429a3bc8e7c0b76e3c20c1e3ecbeaa8cac86d3ac4f217150df2d1
+langgraph plain scarce_retry effects [1] 4568fde0d8d23760cd5192b0c2b1831882ab7e9acc3b4e3b0114b8c167fff1bf
+langgraph plain scarce_current effects [2] 21f132c50c4b021b377ac6af6f5d51f7a406a3be77312d4d1aaf3c425a52ec8c
+real 74.10
+user 59.08
+sys 6.07

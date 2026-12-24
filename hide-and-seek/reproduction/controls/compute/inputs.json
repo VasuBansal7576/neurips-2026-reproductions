@@ -1,0 +1,112 @@
+{
+  "files": {
+    "base": {
+      "path": "dtw-features-1step/s7.npz",
+      "sha256": "2af7c762de10adcaed8684836e521f3ab4801a68e8afc77494c88e0545b0b6c1",
+      "size": 3267130906
+    },
+    "hns": {
+      "internal": {
+        "arrays": {
+          "episode_idx.npy": {
+            "crc": "00e38c80",
+            "offset": 409219541,
+            "size": 2128
+          },
+          "final_env_step.npy": {
+            "crc": "04781d2b",
+            "offset": 409224612,
+            "size": 2128
+          },
+          "label.npy": {
+            "crc": "bfcc4aa9",
+            "offset": 409221734,
+            "size": 628
+          },
+          "n_windows.npy": {
+            "crc": "0d73f5d6",
+            "offset": 409222421,
+            "size": 2128
+          },
+          "offsets.npy": {
+            "crc": "23d0da46",
+            "offset": 409215159,
+            "size": 2132
+          },
+          "task_id.npy": {
+            "crc": "bfef208a",
+            "offset": 409217352,
+            "size": 2128
+          },
+          "z.npy": {
+            "crc": "a58e9f10",
+            "offset": 0,
+            "size": 409215104
+          }
+        },
+        "length": 409227234,
+        "member": "libero-10-w4-v1.npz",
+        "path": "runs/hns/s7/LIBERO/hide-and-seek/windows.tar",
+        "start": 5120
+      },
+      "path": "runs/hns/s7/LIBERO/hide-and-seek/windows.tar",
+      "sha256": "69f4dcf8012c7d48738a78c2f8e4f6f872fa41bac719a60d56fba78a936c1424",
+      "size": 409241600
+    },
+    "last": {
+      "internal": {
+        "arrays": {
+          "episode_idx.npy": {
+            "crc": "00e38c80",
+            "offset": 1633563093,
+            "size": 2128
+          },
+          "final_env_step.npy": {
+            "crc": "04781d2b",
+            "offset": 1633568164,
+            "size": 2128
+          },
+          "horizon.npy": {
+            "crc": "c2753f0c",
+            "offset": 1633570360,
+            "size": 140
+          },
+          "label.npy": {
+            "crc": "bfcc4aa9",
+            "offset": 1633565286,
+            "size": 628
+          },
+          "n_windows.npy": {
+            "crc": "0d51d9c6",
+            "offset": 1633565973,
+            "size": 2128
+          },
+          "offsets.npy": {
+            "crc": "400ed1c7",
+            "offset": 1633558711,
+            "size": 2132
+          },
+          "task_id.npy": {
+            "crc": "bfef208a",
+            "offset": 1633560904,
+            "size": 2128
+          },
+          "z.npy": {
+            "crc": "096cff12",
+            "offset": 0,
+            "size": 1633558656
+          }
+        },
+        "length": 1633571044,
+        "member": "libero-10-safe-h0.0-v2.npz",
+        "path": "runs/last/s7/LIBERO/hide-and-seek/windows.tar",
+        "start": 3072
+      },
+      "path": "runs/last/s7/LIBERO/hide-and-seek/windows.tar",
+      "sha256": "1b9c22911dfec7223703ee8057254c363adf680461b71239e8aee2d0c3d2266d",
+      "size": 1633576960
+    }
+  },
+  "repo": "youhan-lee/vla-fd-libero-openvla",
+  "revision": "5820a42d59d105b237b85937310f0ff0ad3dd882"
+}

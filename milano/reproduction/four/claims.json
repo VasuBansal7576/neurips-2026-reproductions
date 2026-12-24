@@ -1,0 +1,8 @@
+{
+  "version": "NeurIPS 2026, Table 1 p. 8, Table 12 p. 44, time-warp",
+  "source": "https://openreview.net/pdf?id=xKCytZZNNd",
+  "note": "https://openreview.net/forum?id=xKCytZZNNd&noteId=KV0hHBMD8M",
+  "assigned": "https://arxiv.org/pdf/2605.13063v1",
+  "one": {"rho":[0.690,0.039], "inside_pct":[9.110,1.350], "entries":[49.3,5.3], "dwell_s":[233.0,34.5], "depth":[0.098,0.002], "length":[8.38,1.00]},
+  "four": {"rho":[0.862,0.010], "inside_pct":[1.030,0.137], "entries":[59.3,0.9], "dwell_s":[26.3,3.5], "depth":[0.026,0.001], "length":[17.30,1.53]}
+}

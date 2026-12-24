@@ -1,0 +1,9 @@
+# Post-hoc check with the saved map
+
+Frozen at 02:44 UTC on December 12, after the full Table 1 analysis, the straight-line check and the first browser tests. This test is motivated by those results. It has no role in the registered decision, original hit counts, denominator or trajectory archive.
+
+On a native learned excursion, consider each pair of adjacent sampled points strictly outside the disc for which the line segment enters the open disc. Select **all** such intervals. Remove mirror duplicates by using the outward leg. Verify that every selected interval has a corresponding return-leg interval. There are 26, 20 and 22 flagged segments across the three fits, hence 13, 10 and 11 distinct intervals. No native time-warp segments satisfy that selection rule.
+
+For each selected interval, use the same retained angle and evaluate the trained map once at the midpoint in **latent phase** between its two endpoints. Adjacent phase values are (i + 0.5)/100 and (i + 1.5)/100, so the new phase is (i + 1)/100, for zero-based i. Compute the annular radius from this phase using Equation 2 and the same δ = 0.05. Use the saved float32 checkpoint, with the release’s 30-step RK4 integrator. The new location is a neural map prediction, distinct from the straight segment midpoint. Re-evaluate both endpoints and require their coordinates to agree with the saved path to absolute tolerance 10⁻⁴. Report counts for the hard inclusive point test and the smallest absolute distance to the boundary.
+
+This is a targeted diagnostic of the model between observed samples. The selection uses endpoint geometry and is highly nonrandom. Do not convert counts into an unconditional rate, extend the Table 1 paths, infer a rate for either method or certify continuous behavior. One extra point per selected interval can demonstrate a missed sampled incursion. Lack of an incursion there could not establish absence throughout an interval.

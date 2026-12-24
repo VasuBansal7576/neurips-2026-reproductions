@@ -1,0 +1,4 @@
+Live comparison of 1 additional excursion, fit 21, angle 1016, index 48, NumPy 2.5.5
+CPU duration 0.7805355829186738 seconds, max absolute difference against fitted GPU control 2.384185791015625e-07
+Matched time-warp prefix, max absolute difference against analytical output 8.604228440844963e-16
+PASS live learned excursion and matched analytical control

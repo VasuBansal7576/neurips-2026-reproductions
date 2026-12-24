@@ -1,0 +1,42 @@
+{
+  "train": {
+    "rows": 8208,
+    "outcomes": 57456,
+    "groups": 114,
+    "natural": 7182,
+    "action_diff": 5465,
+    "outcome_diff": 5121,
+    "proposal_noop": 1445,
+    "identity": 1026
+  },
+  "validation": {
+    "rows": 2736,
+    "outcomes": 19152,
+    "groups": 38,
+    "natural": 2394,
+    "action_diff": 1850,
+    "outcome_diff": 1734,
+    "proposal_noop": 471,
+    "identity": 342
+  },
+  "test": {
+    "rows": 1368,
+    "outcomes": 9576,
+    "groups": 19,
+    "natural": 1197,
+    "action_diff": 893,
+    "outcome_diff": 829,
+    "proposal_noop": 219,
+    "identity": 171
+  },
+  "challenge": {
+    "rows": 1368,
+    "outcomes": 9576,
+    "groups": 19,
+    "natural": 1197,
+    "action_diff": 922,
+    "outcome_diff": 922,
+    "proposal_noop": 0,
+    "identity": 171
+  }
+}

@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two keys, opposite mistakes</title><style>/*style*/
+main{display:grid;gap:14px}#question{font-size:15px;font-weight:580}.k{padding:12px 0 2px}.outcome{font-size:14px;margin:7px 0 1px;font-weight:600}
+.foot{font-size:12px;color:var(--sub)}.metric{display:flex;align-items:center;justify-content:space-between;font-size:13px;gap:5px;margin-bottom:7px}
+.seq{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-weight:600}.seq span{color:var(--sub);font-weight:400}
+@media(max-width:480px){.outcome{font-size:13px}.metric{font-size:12px}.wrap{flex-basis:100%;width:100%}.seq{font-size:13px}.callout{padding:16px}}
+</style></head>
+<body><main>
+<div class="flex"><h2>Should it send again?</h2><div class="switch wrap" role="group" aria-label="Delivery agreement"><button id="once">One report</button><button id="subscription">Each approved revision</button></div></div>
+<div class="callout"><div class="seq">A got it <span>→</span> Lost receipt <span>→</span> B approved</div><p class="sub" id="question" style="margin-top:6px" aria-live="polite"></p></div>
+<div class="pair" id="cards" aria-live="polite"></div>
+<p class="foot">Each key matched 732 of 864 scripted histories per runtime. Each key got 24 cases right that the other missed. Mastra and LangGraph produced identical receipts with the same application logic.</p>
+</main><script>
+const evidence=/*data*/;
+function show(mode){
+  const one=mode==='once';
+  for(const key of ['once','subscription'])document.getElementById(key).setAttribute('aria-pressed',String(key===mode));
+  document.getElementById('question').textContent=one?'The first delivery counts. B should get nothing.':'The correction is due. B should get one report.';
+  document.getElementById('cards').innerHTML=['guardJob','guardVersion'].map((p,i)=>{
+    const effects=evidence.effects[mode][i],proper=JSON.stringify(effects)===JSON.stringify(evidence[mode]);
+    const score=evidence.pair[p][mode];
+    return '<div class="k row-rule"><h3>'+(i?'Key by revision':'Key by job')+'</h3><p class="outcome '+(proper?'green':'red')+'">'+(proper?'Correct':one?'Extra delivery':'Missed correction')+'</p><div class="dashes"><span class="tag"><b>A</b>sent</span><i></i><span class="tag"><b>B</b>'+(effects.length===2?'sent':'skipped')+'</span></div><div class="metric"><span class="sub">Exact</span><b>'+score+' / 432</b></div><div class="track"><i style="width:'+100*score/432+'%;background:var(--'+(proper?'cool':'warm')+')"></i></div></div>';
+  }).join('');
+}
+for(const x of ['once','subscription'])document.getElementById(x).onclick=()=>show(x);
+show('once');
+</script></body></html>

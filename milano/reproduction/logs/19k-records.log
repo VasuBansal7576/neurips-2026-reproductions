@@ -1,0 +1,3 @@
+PASS A 32 pilot updates, worker summary, step digest and failed export retained
+PASS B 32 pilot updates, worker summary, step digest and failed export retained
+PASS all 62 daily receipts and aggregate digest

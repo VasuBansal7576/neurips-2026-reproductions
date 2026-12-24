@@ -1,0 +1,180 @@
+{
+  "calls": [
+    {
+      "after": null,
+      "attempts": 0,
+      "before": {},
+      "cut": "before",
+      "effects": 0,
+      "exit": -9,
+      "intent": 1,
+      "phase": "start",
+      "reply": null,
+      "stored": [
+        "1"
+      ],
+      "tick": 1
+    },
+    {
+      "after": {
+        "1": {
+          "native": {
+            "next": [
+              "dispatch"
+            ]
+          },
+          "prepared": 1,
+          "reply": null,
+          "v": 1
+        },
+        "2": {
+          "native": {
+            "next": []
+          },
+          "prepared": 2,
+          "reply": {
+            "attempt": 1,
+            "receipt": 1,
+            "status": "committed"
+          },
+          "v": 2
+        }
+      },
+      "attempts": 1,
+      "before": {
+        "1": {
+          "native": {
+            "next": [
+              "dispatch"
+            ]
+          },
+          "prepared": 1,
+          "reply": null,
+          "v": 1
+        }
+      },
+      "cut": "none",
+      "effects": 1,
+      "exit": 0,
+      "intent": 2,
+      "phase": "replace",
+      "reply": {
+        "attempt": 1,
+        "receipt": 1,
+        "status": "committed"
+      },
+      "stored": [
+        "1",
+        "2"
+      ],
+      "tick": 3
+    },
+    {
+      "after": {
+        "1": {
+          "native": {
+            "next": []
+          },
+          "prepared": 1,
+          "reply": {
+            "attempt": 2,
+            "receipt": 2,
+            "status": "committed"
+          },
+          "v": 1
+        }
+      },
+      "attempts": 2,
+      "before": {
+        "1": {
+          "native": {
+            "next": [
+              "dispatch"
+            ]
+          },
+          "prepared": 1,
+          "reply": null,
+          "v": 1
+        }
+      },
+      "cut": "none",
+      "effects": 2,
+      "exit": 0,
+      "intent": 1,
+      "phase": "retry",
+      "reply": {
+        "attempt": 2,
+        "receipt": 2,
+        "status": "committed"
+      },
+      "stored": [
+        "1"
+      ],
+      "tick": 4
+    }
+  ],
+  "engine": "langgraph",
+  "policy": "version",
+  "receiver": {
+    "attempts": [
+      {
+        "active": 2,
+        "id": 1,
+        "receipt": 1,
+        "status": "committed",
+        "tick": 3,
+        "v": 2
+      },
+      {
+        "active": 2,
+        "id": 2,
+        "receipt": 2,
+        "status": "committed",
+        "tick": 4,
+        "v": 1
+      }
+    ],
+    "effects": [
+      {
+        "active": 2,
+        "attempt": 1,
+        "id": 1,
+        "tick": 3,
+        "token": "report/2",
+        "v": 2
+      },
+      {
+        "active": 2,
+        "attempt": 2,
+        "id": 2,
+        "tick": 4,
+        "token": "report/1",
+        "v": 1
+      }
+    ],
+    "instructions": [
+      {
+        "active": 1,
+        "tick": 0,
+        "version": 1
+      },
+      {
+        "active": 2,
+        "tick": 2,
+        "version": 2
+      }
+    ]
+  },
+  "restore": {
+    "after": [
+      "1"
+    ],
+    "before": [
+      "1",
+      "2"
+    ],
+    "ledger_after": "f2e5ab0bfcdfbc0d9e105355c7f0f24648460295c02c68d3e6ad0258f583c8e9",
+    "ledger_before": "f2e5ab0bfcdfbc0d9e105355c7f0f24648460295c02c68d3e6ad0258f583c8e9"
+  },
+  "schedule": "before_restore"
+}

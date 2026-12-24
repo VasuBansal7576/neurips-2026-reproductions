@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-12T06:29:07.982405+00:00",
+  "sha256": {
+    "PLAN.md": "8e55a999ade329bd4b11dcdbf52f7a91b59ae09f49f65ed7339fae5d8976730e",
+    "../package-lock.json": "7dd3df769abbb01a75d44975cd1340f10110b22370d06b78148460b4b04955df",
+    "../package.json": "de30657cf7abc94da1e8c91aa1363a3a49a693c01799f1a94c1098313a534c35"
+  }
+}

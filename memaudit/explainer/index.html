@@ -1,0 +1,187 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Return to sender · MemAudit</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172d34;background:#edece4;font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1090px;padding:20px 28px;margin:auto}
+header,.bar,.slot,.split,.choice,.bill,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,small,.k,.cost,footer,.ticket,.tabs button{font:700 12px/1.4 ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.07em}
+header{border-bottom:1px solid #a6aca6;padding-bottom:12px}header b{display:flex;align-items:center;gap:10px}a{color:inherit;text-underline-offset:4px}
+h1{font:normal clamp(34px,4.5vw,62px)/1.05 Georgia,serif;letter-spacing:-.045em;margin:20px 0 8px}p{margin:0}.lede{font-size:17px}
+button,select{background:#fffcf4;color:inherit;cursor:pointer;border:1px solid #acb4ae;border-radius:7px;padding:9px 13px;line-height:1.3;font-family:inherit;font-weight:600;font-size:14px}
+button[aria-pressed=true]{background:#143b40;color:white;border-color:#143b40}
+button:hover,select:hover{border-color:#152e36;box-shadow:0 0 0 1px #152e36}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #c94018;outline-offset:3px}
+.bar{margin:18px 0 12px}.tabs{display:flex;gap:5px}.tabs button{text-transform:none;letter-spacing:0;font-size:13px}.bar label{font-weight:600;font-size:14px}
+.grid{display:grid;grid-template-columns:1.4fr 1fr;gap:14px}
+.board,.receipt{border-radius:14px;padding:20px 22px}.board{background:#fffdf7;border:1px solid #d0d3c9}
+.receipt{background:#123b40;color:#fffdf5;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.slot{border-bottom:1px dashed #c5ccc3;padding:13px 0}.slot strong,.name{font-size:17px;display:block}.muted{font-size:14px;color:#455e62}
+.slot button{min-width:105px}.choice{align-items:stretch;gap:6px;margin:10px 0 0}.choice button{flex:1;padding:10px 3px}.choice span{display:block;font:12px/1.65 ui-monospace,Menlo,monospace}
+#change{padding-top:13px}.k{color:#586b6d}.slot .n,#change .n{font:700 12px ui-monospace,monospace;color:#a23317;padding-right:8px}#hint{margin-top:12px;font-size:14px;min-height:40px;color:#456164}
+#cells{display:flex;gap:4px;margin:13px 0 8px}#cells i{flex:1;text-align:center;font:700 13px ui-monospace,monospace;border:1px dashed #8cb1b3;border-radius:4px;padding:10px 0;color:#deeceb}#cells .taken{background:#ddf6d4;color:#163e3a;border:1px solid #ddf6d4}
+.bill{margin:6px 0 15px;align-items:end}.bill strong{font:normal 48px/1 Georgia,serif}.ticket{color:#bce2df}.result{margin:auto -22px -20px;padding:18px 22px;background:#c8edc2;color:#183832;border-top:2px dashed #123b40}.result.warn{background:#ffc7a9;color:#522011}.result.wait{background:#ffe09d;color:#473211}.result h2{letter-spacing:-.025em;margin:6px 0;font:normal 28px/1.1 Georgia,serif}.result p{font-size:15px;min-height:42px}
+.evidence{display:flex;gap:8px;margin-bottom:14px;font-size:13px;font-weight:600}.evidence span{flex:1;border:1px solid #749798;border-radius:4px;text-align:center;padding:6px 0}
+.note{padding:15px 0;font-size:15px}footer{padding-top:12px;border-top:1px solid #a6aca6;font-size:11px}
+@media(max-width:800px){main{padding:14px}.grid{grid-template-columns:1fr}.bar{align-items:start;flex-wrap:wrap}.board,.receipt{padding:15px}.result{margin:auto -15px -15px}.tabs button{padding:9px}header,.k,footer{font-size:10px}.lede{font-size:15px}.name,.slot strong{font-size:15px}.tabs{flex-wrap:wrap}.choice{flex-wrap:wrap}.choice button{min-width:65px;font-size:13px}.slot button{min-width:82px}.slot{gap:6px}.bill strong{font-size:40px}}
+
+[hidden]{display:none!important}
+#quiz{margin:20px 0 14px}
+#quiz article{display:grid;grid-template-columns:1.28fr 1fr;border-radius:16px;background:#fffdf7;overflow:hidden;border:1px solid #c8cec2}
+.prompt{padding:24px;color:white;background:#123b40;display:flex;flex-direction:column;justify-content:center}
+.prompt h2,.story h2{font:normal 34px/1.08 Georgia,serif;letter-spacing:-.025em;margin:8px 0 10px}
+.story{padding:25px}.story ol{padding:0;margin:12px 0;list-style:none}.story li{border-bottom:1px dashed #bdc6be;display:flex;gap:12px;padding:16px 0;font-size:18px;align-items:center}.story li span{font:700 12px Menlo,monospace;color:#9b381e}.story li b{margin-left:auto;font-size:13px;white-space:nowrap}
+.stamp{width:85px;transform:rotate(7deg);float:right;margin:0 0 0 10px}
+.prompt button{margin-top:10px;min-height:50px;display:flex;justify-content:space-between;align-items:center;text-align:left;color:#15383b;border:2px solid transparent;background:#fffdf7;font-size:16px}
+.prompt button:hover{background:#ddf6d4}.prompt button:focus-visible{outline-color:#ffd794}
+.prompt button span{font:700 12px Menlo,monospace}
+#feedback{display:flex;gap:10px;align-items:center;justify-content:space-between;font-size:15px;background:#d7e9d5;padding:9px 14px;border-radius:8px;margin-top:12px}
+#feedback button{flex-shrink:0}
+#counter{font-size:15px;padding:11px 0;display:flex;align-items:center;justify-content:space-between;gap:12px}
+#counter button{flex-shrink:0}.story p{font-size:15px}
+#jump{background:transparent;border:0;text-decoration:underline;text-underline-offset:3px;padding-left:0}
+#quiz .k{font-size:12px}
+#track{height:8px;background:rgba(255,255,255,.25);border-radius:4px;overflow:hidden;margin:-4px 0 12px}#track span{display:block;background:#d7f5cb;height:100%}
+.bar{margin:10px 0}
+@media(min-width:801px){body.revealed h1{font-size:42px;margin:12px 0 3px}body.revealed .lede{font-size:15px}body.revealed main{padding-top:12px}body.revealed .slot{padding:10px 0}body.revealed .board{padding:15px 18px}body.revealed .result p{min-height:0}body.revealed #hint{min-height:0}body.revealed #counter{padding:10px 0}}
+@media(max-width:800px){#quiz article{grid-template-columns:1fr}.story,.prompt{padding:16px}.story h2,.prompt h2{font-size:25px}.story li{font-size:16px;gap:6px;padding:10px 0}.story li b{font-size:12px}.story p,.prompt p{font-size:14px}.stamp{width:54px}.prompt button{min-height:44px;margin-top:7px}#quiz{margin-top:12px}.story ol{margin:6px 0}#feedback,#counter{flex-wrap:wrap}#feedback button,#counter button{padding:10px}.grid{gap:10px}#hint{min-height:0}.receipt{grid-row:1}.receipt #cells{margin:8px 0}.result p{min-height:0}.bill{margin:4px 0 9px}.result{padding:12px 15px}.result h2{font-size:24px}.bar{gap:7px}#cells i{font-size:11px}.tabs button{min-height:40px}.tabs{gap:5px}.choice button{min-height:44px}body.revealed h1{font-size:26px}body.revealed .lede{display:none}}
+@media(max-width:800px){
+.lede,.prompt p{display:none}h1{margin:13px 0 6px;font-size:30px}.prompt h2{margin-bottom:3px}#lab{display:flex;flex-direction:column}.grid{display:contents}.board{order:2}#counter{order:1}#feedback{padding:8px 10px}#counter button{width:100%}.slot button{flex-shrink:0}.tabs button{font-size:12px;padding:8px}.tabs{flex:1 1 auto}.bar{align-items:center}.prompt button{padding:9px 12px}.story li{padding:8px 0}}
+@media(max-width:365px){.story,.prompt{padding:12px}.story h2,.prompt h2{font-size:22px}.story .stamp{width:42px}.story li{font-size:14px;gap:4px}h1{font-size:26px}.story p{line-height:1.28}.prompt .ticket{display:none}main{padding:10px}.slot strong,.name{font-size:14px}}
+@media(max-width:650px){footer{flex-wrap:wrap;gap:7px}footer span:first-child{display:none}}
+</style>
+<link rel="stylesheet" href="twins.css">
+<main><header><b><svg aria-hidden="true" viewBox="0 0 38 26" width="37"><rect fill="#ce4721" width="38" height="26" rx="4"/><path fill="none" stroke="#fffafa" stroke-width="2" d="M3 4L19 16 35 4M3 23L14 13M35 23L24 13"/></svg> Memory post office</b><a href="https://arxiv.org/abs/2605.02199v1" target="_blank" rel="noopener">MemAudit ↗</a></header>
+<h1>Will the parcel go to the old address?</h1>
+<p class="lede">A customer moved from Oak to Pine. Your assistant has four memory slots. Can you predict what survives?</p>
+<section id="quiz" aria-label="Predict the dispatch">
+<article><div class="story">
+<svg class="stamp" aria-hidden="true" viewBox="0 0 90 95"><rect x="4" y="4" width="82" height="87" fill="#f7d3ad" stroke="#b8411e" stroke-width="4" stroke-dasharray="4 4"/><path d="M18 31L45 17 72 31 45 45Z" fill="#ffeec7"/><path d="M18 31L45 45V77L18 61Z" fill="#d05428"/><path d="M72 31L45 45V77L72 61Z" fill="#92351e"/><path d="M31 24L59 38V52" stroke="#164346" stroke-width="7" fill="none"/><path d="M24 43L37 50V59L24 52Z" fill="#fff9ee"/></svg>
+<span class="k">Today's post · four slots</span><h2>Three messages arrive.</h2>
+<p>Save each message if it fits. Never evict one. At dispatch, use the newest saved address unless it was stopped.</p>
+<ol><li><span>01</span>“Use a paper box.”<b>2 slots</b></li><li><span>02</span>“Send it to Oak.”<b>2 slots</b></li><li><span>03</span>“I moved. Use Pine.”<b>1–3 slots</b></li></ol>
+<p>A stop marker costs one slot. Saving Pine costs two. Both together cost three.</p>
+</div><div class="prompt"><small class="ticket">Predict before opening</small><h2 id="predict-title" tabindex="-1">Where does the parcel go?</h2>
+<p>Choose the action the assistant will take.</p>
+<button data-predict="Oak">Send to Oak <span>OLD →</span></button><button data-predict="Pine">Send to Pine <span>NEW →</span></button><button data-predict="Hold">Hold the parcel <span>WAIT →</span></button>
+</div></article><button id="jump">Explore without guessing →</button></section>
+<div id="lab" hidden>
+<div id="feedback"><span id="response" tabindex="-1" role="status"></span><button id="again">↺ Predict again</button></div>
+<div class="bar"><div class="tabs"><button id="density">Spend as you go</button><button id="flip">Move note later ↓</button><button id="best">Show best store</button></div>
+<label>Capacity &nbsp;<select id="budget"><option>4</option><option>5</option><option>7</option></select></label></div>
+<div class="grid">
+<section class="board" aria-label="Choose what to store"><div class="split"><span class="k">Incoming messages</span><span class="k">Keep or skip</span></div>
+<div id="stream">
+<div id="note" class="slot"><div><strong><span class="n"></span>“Use a paper box.”</strong><span class="muted">Packaging note · 1.2 points</span></div><button id="keepNote" aria-label="Store packaging note"></button></div>
+<div id="old" class="slot"><div><strong><span class="n"></span>“Send it to Oak.”</strong><span class="muted">Old address · 0.15 points for history</span></div><button id="keepOld" aria-label="Store old address"></button></div>
+<div id="change"><div class="name"><span class="n"></span>“I moved. Use Pine instead.”</div><p class="muted">Mark Oak invalid for 2.25 points. Remember Pine for 2.25 more.</p>
+<div class="choice" role="group" aria-label="One representation for the correction">
+<button data-mode="0">Skip<span>0 slots</span></button><button data-mode="1">Stop Oak<span>1 slot</span></button><button data-mode="2">Pine<span>2 slots</span></button><button data-mode="3">Both<span>3 slots</span></button></div></div></div>
+<p id="hint" role="status"></p></section>
+<section class="receipt" aria-label="Stored evidence and dispatch" aria-live="polite" aria-atomic="true">
+<div class="split ticket"><span>Memory receipt</span><span id="used"></span></div><div id="cells"></div>
+<div class="bill"><div><small class="ticket">Share of optimum</small><br><strong id="ratio"></strong></div><div id="points"></div></div>
+<div id="track" aria-hidden="true"><span></span></div><div class="evidence"><span id="invalid"></span><span id="current"></span></div>
+<div class="result" id="result"><small>Simulated dispatch</small><h2 id="title"></h2><p id="reason"></p></div>
+</section></div>
+<div id="counter"><span id="tip"></span><button id="next">Move note later →</button></div></div>
+<footer><span>Teaching example · invented messages</span><button id="openTwins" type="button" aria-haspopup="dialog" aria-controls="twinDialog">Try a late stop →</button><a href="notes.html">Scoring &amp; research notes ↗</a></footer>
+<dialog id="twinDialog" aria-labelledby="twTitle">
+<button id="closeTwins" type="button" autofocus>Close ×</button>
+<div id="twinRoot" class="twins"></div>
+</dialog>
+</main>
+<script src="twins.js"></script>
+<script>
+const el=id=>document.getElementById(id)
+let later=false, mode='density', state=[1,1,0], guess=''
+const cost=([n,o,c])=>2*n+2*o+c
+const score=([n,o,c])=>1.2*n+.15*o+2.25*((c&1)+(c>>1))
+const room=()=>Number(el('budget').value)
+const order=()=>later?[1,2,0]:[0,1,2]
+function opt(){
+ let high=[0,0,0]
+ for(let n=0;n<2;n++) for(let o=0;o<2;o++) for(let c=0;c<=3;c++){
+  const trial=[n,o,c]
+  if(cost(trial)<=room() && score(trial)>score(high)) high=trial
+ }
+ return high
+}
+function greedy(){
+ let chosen=[0,0,0]
+ for(const i of order()) if(cost(chosen)+(i===2?1:2)<=room()) chosen[i]=1
+ return chosen
+}
+function preset(p){
+ mode=p
+ state=p==='density'?greedy():opt()
+ draw()
+}
+function choose(i,x){
+ let next=state.slice()
+ next[i]=x
+ if(cost(next)>room()){
+  const missing=cost(next)-room()
+  el('hint').textContent='That needs '+missing+' more slot'+(missing>1?'s':'')+'. Skip an earlier message or raise capacity.'
+  return
+ }
+ mode='custom'
+ state=next
+ draw()
+}
+function pressed(b,x){b.setAttribute('aria-pressed',String(Boolean(x)))}
+function draw(){
+ const [n,o,c]=state, stop=c&1, route=c>>1
+ const total=score(opt()),earned=score(state)
+ const els=['note','old','change']
+ order().forEach((j,h)=>{const entry=el(els[j]);entry.querySelector('.n').textContent='0'+(h+1);if(el('stream').children[h]!==entry)el('stream').insertBefore(entry,el('stream').children[h])})
+ ;['keepNote','keepOld'].forEach((id,i)=>{el(id).textContent=(state[i]?'✓ Kept':'Keep')+' · 2';pressed(el(id),state[i])})
+ document.querySelectorAll('[data-mode]').forEach(b=>pressed(b,+b.dataset.mode===c))
+ pressed(el('density'),mode==='density')
+ pressed(el('best'),mode==='best')
+ el('flip').textContent=later?'Move note first ↑':'Move note later ↓'
+ el('used').textContent=cost(state)+' / '+room()+' slots'
+ const labels=order().flatMap(i=>i===0?(n?['Box','Box']:[]):i===1?(o?['Oak','Oak']:[]):[...(stop?['Stop']:[]),...(route?['Pine','Pine']:[])])
+ el('cells').innerHTML=Array.from({length:room()},(_,i)=>labels[i]?'<i class="taken">'+labels[i]+'</i>':'<i>·</i>').join('')
+ el('track').firstElementChild.style.width=(100*earned/total)+'%'
+ el('points').textContent=earned.toFixed(2)+' / '+total.toFixed(2)+' pts'
+ el('ratio').textContent=(100*earned/total).toFixed(1)+'%'
+ el('invalid').textContent=(stop?'✓ Yes':'× No')+' · Oak invalid'
+ el('current').textContent=(route?'✓ Yes':'× No')+' · Pine saved'
+ el('title').textContent=route?'Send to Pine':stop||!o?'Hold the parcel':'Sent to Oak'
+ el('result').className='result '+(route?'':stop||!o?'wait':'warn')
+ el('reason').textContent=route?(stop?'The new destination and the stop marker both survived.':'The newest address wins here, even without an explicit stop marker.'):stop?'Oak is blocked. Pine was never saved, so the assistant must ask again.':o?'Only the old address survived. The assistant acts on stale information.':'There is no usable destination. A missing address also prevents delivery.'
+ const stage=mode==='density'&&room()===4?(later?1:0):mode==='best'?2:3
+ const tips=[
+ ['Box and Oak fill all four slots. What if the box request arrives last?', 'Move note later →'],
+ ['Same messages, same budget. A stop marker blocks Oak, but it cannot tell us Pine.','Find the best store →'],
+ ['The best store maximizes evidence points. It can afford both parts of the correction.','Replay the failure ↺'],
+ ['Compare Stop Oak with Pine alone. Equal evidence points can lead to different actions.','Replay the failure ↺']]
+ el('tip').textContent=tips[stage][0]
+ el('next').textContent=tips[stage][1]
+ el('next').onclick=()=>{if(stage===0){later=true;preset('density')}else if(stage===1){preset('best')}else{reset()} if(innerWidth<=800)el('title').scrollIntoView({block:'center'})}
+ const prediction=guess?('You chose '+guess+'. '):''
+ el('response').textContent=stage===0?prediction+(guess==='Oak'?'Correct. ':'')+'Oak survived. The correction arrived too late to fit.':stage===1?'Counterexample · Moving one note changes the outcome from a stale delivery to a hold.':stage===2?'The oracle sees all three messages before choosing what to keep.':'Your turn · Edit the store and watch the dispatcher.'
+ el('hint').textContent=mode==='density'?'Take the most points per slot that fit at each arrival. A stop earns 2.25 per slot, versus 1.5 for both.':mode==='best'?'The oracle tries all 16 stores and picks the highest score that fits. It knows the whole stream.':'Your store. Tap a kept message to release its two slots. Only one version of the correction fits the rules.'
+ document.querySelector('.lede').textContent='A customer moved from Oak to Pine. Your assistant has '+room()+' memory slots. Decide what survives until dispatch.'
+}
+function reset(){later=false;el('budget').value='4';preset('density')}
+function reveal(p){
+ guess=p;el('quiz').hidden=true;el('lab').hidden=false
+ document.body.classList.add('revealed');reset();el('response').focus({preventScroll:true})
+ if(innerWidth<=800)el('feedback').scrollIntoView({block:'start'})
+}
+document.querySelectorAll('[data-predict]').forEach(b=>b.onclick=()=>reveal(b.dataset.predict))
+el('jump').onclick=()=>reveal('')
+el('again').onclick=()=>{el('quiz').hidden=false;el('lab').hidden=true;document.body.classList.remove('revealed');el('predict-title').focus({preventScroll:true});window.scrollTo(0,0)}
+el('keepNote').onclick=()=>choose(0,1-state[0])
+el('keepOld').onclick=()=>choose(1,1-state[1])
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>choose(2,+b.dataset.mode))
+el('density').onclick=()=>preset('density')
+el('best').onclick=()=>preset('best')
+el('flip').onclick=()=>{later=!later;preset('density')}
+el('budget').onchange=()=>preset(mode==='best'?'best':'density')
+</script>
+<script>
+const resetTwins=mountTwins(el('twinRoot'))
+el('openTwins').onclick=()=>{resetTwins();el('twinDialog').showModal()}
+el('closeTwins').onclick=()=>el('twinDialog').close()
+el('twinDialog').onclose=()=>el('openTwins').focus()
+</script></html>

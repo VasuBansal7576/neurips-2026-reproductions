@@ -1,0 +1,12 @@
+released release seed 21 NFZ%, entries: 0.922 52
+{'rho': [0.79555, 0.01523], 'inside_pct': [0.70052, 0.17025], 'entries': [45.33333, 6.79869], 'max_depth': [0.02085, 0.00131], 'dwell_s': [17.93333, 4.35839]}
+released no_mask seed 21 NFZ%, entries: 10.164 54
+{'rho': [0.68942, 0.03897], 'inside_pct': [9.10417, 1.3472], 'entries': [49.33333, 5.24934], 'max_depth': [0.09775, 0.00155], 'dwell_s': [233.06667, 34.48839]}
+released may_exploration seed 21 NFZ%, entries: 7.930 32
+{'rho': [0.42797, 0.04316], 'inside_pct': [6.43229, 1.45086], 'entries': [28.66667, 6.18241], 'max_depth': [0.09531, 0.00322], 'dwell_s': [164.66667, 37.14201]}
+legacy release seed 21 NFZ%, entries: 0.758 48
+{'rho': [0.81272, 0.01416], 'inside_pct': [0.64062, 0.09903], 'entries': [43.33333, 6.59966], 'max_depth': [0.02148, 0.00021], 'dwell_s': [16.4, 2.53509]}
+legacy no_mask seed 21 NFZ%, entries: 8.398 52
+{'rho': [0.73162, 0.01828], 'inside_pct': [7.58073, 1.03726], 'entries': [46.66667, 4.98888], 'max_depth': [0.09838, 0.00112], 'dwell_s': [194.06667, 26.55376]}
+legacy may_exploration seed 21 NFZ%, entries: 6.211 30
+{'rho': [0.4582, 0.02623], 'inside_pct': [5.21094, 1.08495], 'entries': [27.33333, 6.79869], 'max_depth': [0.09233, 0.00524], 'dwell_s': [133.4, 27.77481]}

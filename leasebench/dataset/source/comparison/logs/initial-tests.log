@@ -1,0 +1,15 @@
+test_all_four_bit_paths (test_comparison.Comparison) ... ok
+test_cli_exit_codes (test_comparison.Comparison) ... ok
+test_counterexamples (test_comparison.Comparison) ... ok
+test_every_matched_cell_and_display (test_comparison.Comparison) ... ok
+test_fail_closed_on_checkpoint_and_ledger_mutations (test_comparison.Comparison) ... ok
+test_independent_general_ledger (test_comparison.Comparison) ... ok
+test_missing_or_orphaned_evidence (test_comparison.Comparison) ... ok
+test_real_one_process_boundary (test_comparison.Comparison) ... ok
+test_schedule_budget_mutations (test_comparison.Comparison) ... ok
+test_unique_versions_still_overwrite (test_comparison.Comparison) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.794s
+
+OK

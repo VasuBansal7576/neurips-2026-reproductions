@@ -1,0 +1,26 @@
+{
+  "OpenVLA/population": {
+    "active_failure_count": 245,
+    "earliest_strict_wacc_margin": 517,
+    "maximum_mean_only_missed_at_520": 12,
+    "unseen_printed_upper": "1657/2000"
+  },
+  "OpenVLA/sample": {
+    "active_failure_count": 245,
+    "earliest_strict_wacc_margin": 517,
+    "maximum_mean_only_missed_at_520": 12,
+    "unseen_printed_upper": "1657/2000"
+  },
+  "pi0/population": {
+    "active_failure_count": 79,
+    "earliest_strict_wacc_margin": null,
+    "maximum_mean_only_missed_at_520": 3,
+    "unseen_printed_upper": "1843/2000"
+  },
+  "pi0/sample": {
+    "active_failure_count": 79,
+    "earliest_strict_wacc_margin": null,
+    "maximum_mean_only_missed_at_520": 3,
+    "unseen_printed_upper": "1843/2000"
+  }
+}

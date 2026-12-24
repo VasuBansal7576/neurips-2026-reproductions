@@ -1,0 +1,325 @@
+{
+  "compatible_old_sizes": {
+    "v1 to v2": {
+      "population SD": [],
+      "sample SD": [
+        5
+      ],
+      "standard error": []
+    },
+    "v2 to v1": {
+      "population SD": [],
+      "sample SD": [],
+      "standard error": []
+    }
+  },
+  "max_abs_residual": {
+    "population SD": 0.098765770515806,
+    "sample SD": 1.2608117265760351e-08,
+    "standard error": 1.8545559414164874
+  },
+  "mean_grids_by_digits": {
+    "4": {
+      "v1": [],
+      "v2": []
+    },
+    "5": {
+      "v1": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "v2": [
+        4,
+        8,
+        12,
+        16,
+        20
+      ]
+    },
+    "6": {
+      "v1": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "v2": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20
+      ]
+    },
+    "7": {
+      "v1": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "v2": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  },
+  "precision_pdf_points": 1e-06,
+  "rows": {
+    "Oracle": {
+      "conditional_x_interval": [
+        1.29378964091415,
+        1.2937903492615028
+      ],
+      "five_to_four_conditional_x": 1.29379,
+      "one_replaced_five_to_five_necessary_condition": false,
+      "residuals": {
+        "population SD": -0.0004652954748000621,
+        "sample SD": 5.937530857766986e-10,
+        "standard error": 0.005593500382117954
+      },
+      "sample_sd_residual_interval": [
+        -7.477468716098646e-09,
+        8.697521632125405e-09
+      ],
+      "two_full_five_element_samples_possible": true,
+      "v1_half_span": 0.037380599256343044,
+      "v1_half_span_interval": [
+        0.03738058169452604,
+        0.03738061699624759
+      ],
+      "v1_mean": 1.2927239927915735,
+      "v1_mean_interval": [
+        1.292723939845784,
+        1.2927240518961014
+      ],
+      "v1_sum_if_5": 646362,
+      "v2_half_span": 0.043157910854401446,
+      "v2_half_span_interval": [
+        0.04315790295376614,
+        0.04315791851315325
+      ],
+      "v2_mean": 1.292457496886278,
+      "v2_mean_interval": [
+        1.292457477554751,
+        1.2924575145786923
+      ],
+      "v2_possible_sums_if_5": [],
+      "v2_sum_if_4": 516983
+    },
+    "Ours": {
+      "conditional_x_interval": [
+        1.3204296990741935,
+        1.320430413538967
+      ],
+      "five_to_four_conditional_x": 1.32043,
+      "one_replaced_five_to_five_necessary_condition": false,
+      "residuals": {
+        "population SD": -0.0014501787997106025,
+        "sample SD": -1.236110337771176e-09,
+        "standard error": 0.017691420964448833
+      },
+      "sample_sd_residual_interval": [
+        -1.9014250948408217e-08,
+        1.6444556341222376e-08
+      ],
+      "two_full_five_element_samples_possible": true,
+      "v1_half_span": 0.06627111013854006,
+      "v1_half_span_interval": [
+        0.06627109215397518,
+        0.06627112843883134
+      ],
+      "v1_mean": 1.314680005185523,
+      "v1_mean_interval": [
+        1.3146799519184564,
+        1.3146800647159298
+      ],
+      "v1_sum_if_5": 657340,
+      "v2_half_span": 0.07643322315979335,
+      "v2_half_span_interval": [
+        0.07643321468930539,
+        0.07643323120190235
+      ],
+      "v2_mean": 1.3132424971976486,
+      "v2_mean_interval": [
+        1.3132424775101705,
+        1.3132425151295222
+      ],
+      "v2_possible_sums_if_5": [],
+      "v2_sum_if_4": 525297
+    },
+    "Progress": {
+      "conditional_x_interval": [
+        1.61203963644569,
+        1.612040407910925
+      ],
+      "five_to_four_conditional_x": 1.61204,
+      "one_replaced_five_to_five_necessary_condition": true,
+      "residuals": {
+        "population SD": -0.0028931242625354478,
+        "sample SD": 7.1614916440357895e-09,
+        "standard error": 0.10373698896925465
+      },
+      "sample_sd_residual_interval": [
+        -9.81201524317067e-08,
+        1.049311264614591e-07
+      ],
+      "two_full_five_element_samples_possible": true,
+      "v1_half_span": 0.1361591320183886,
+      "v1_half_span_interval": [
+        0.13615911301116915,
+        0.1361591516742918
+      ],
+      "v1_mean": 1.5232260004312812,
+      "v1_mean_interval": [
+        1.5232259441126113,
+        1.5232260640068365
+      ],
+      "v1_sum_if_5": 761613,
+      "v2_half_span": 0.14639822627350396,
+      "v2_half_span_interval": [
+        0.14639821660483812,
+        0.14639823512166356
+      ],
+      "v2_mean": 1.5010225009340983,
+      "v2_mean_interval": [
+        1.5010224780308146,
+        1.5010225210293415
+      ],
+      "v2_possible_sums_if_5": [],
+      "v2_sum_if_4": 600409
+    },
+    "Random": {
+      "conditional_x_interval": [
+        2.5938495746863555,
+        2.593850468830193
+      ],
+      "five_to_four_conditional_x": 2.59385,
+      "one_replaced_five_to_five_necessary_condition": true,
+      "residuals": {
+        "population SD": 0.098765770515806,
+        "sample SD": 1.2608117265760351e-08,
+        "standard error": 1.8545559414164874
+      },
+      "sample_sd_residual_interval": [
+        -6.65981289899304e-07,
+        6.131743261978511e-07
+      ],
+      "two_full_five_element_samples_possible": true,
+      "v1_half_span": 0.3714189216733909,
+      "v1_half_span_interval": [
+        0.3714188992236718,
+        0.3714189458926079
+      ],
+      "v1_mean": 2.0044439981536155,
+      "v1_mean_interval": [
+        2.0044439347933984,
+        2.0044440710633147
+      ],
+      "v1_sum_if_5": 1002222,
+      "v2_half_span": 0.19795519055921665,
+      "v2_half_span_interval": [
+        0.19795518000761772,
+        0.1979552000013521
+      ],
+      "v2_mean": 1.857092500622716,
+      "v2_mean_interval": [
+        1.8570924716215949,
+        1.8570925248201593
+      ],
+      "v2_possible_sums_if_5": [],
+      "v2_sum_if_4": 742837
+    },
+    "Uncertainty": {
+      "conditional_x_interval": [
+        1.6598996025051536,
+        1.659900389716779
+      ],
+      "five_to_four_conditional_x": 1.6599,
+      "one_replaced_five_to_five_necessary_condition": true,
+      "residuals": {
+        "population SD": -0.0034470958155258156,
+        "sample SD": 9.744940262883277e-09,
+        "standard error": 0.10027495153664422
+      },
+      "sample_sd_residual_interval": [
+        -9.164916908172497e-08,
+        1.0386938027881151e-07
+      ],
+      "two_full_five_element_samples_possible": true,
+      "v1_half_span": 0.13695614096485606,
+      "v1_half_span_interval": [
+        0.13695612194597417,
+        0.13695616063621877
+      ],
+      "v1_mean": 1.5778479967051329,
+      "v1_mean_interval": [
+        1.5778479395871923,
+        1.5778480613401864
+      ],
+      "v1_sum_if_5": 788924,
+      "v2_half_span": 0.14901036913064675,
+      "v2_half_span_interval": [
+        0.14901035941724694,
+        0.14901037800890024
+      ],
+      "v2_mean": 1.5573350031136954,
+      "v2_mean_interval": [
+        1.5573349792460383,
+        1.557335023857702
+      ],
+      "v2_possible_sums_if_5": [],
+      "v2_sum_if_4": 622934
+    }
+  }
+}

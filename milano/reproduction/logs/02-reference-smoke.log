@@ -1,0 +1,5 @@
+target {"disc": [0.19, 0.03, 0.1], "floor": 1e-12, "input_sha256": "e64a0de34ab0a1bb872564dbd3487904e65701464a5dcf2dfe204e1547fa1a71", "mass_beyond_unit_disc": 0.10041877686497475, "pmf_sha256_float64_le": "518fca69e4094cad40f01f82d34bb72acc83a2eb00429b71722756fd08061c4f", "pmf_sum": 1.0, "raw_total": 3595412600.897877, "removed_mass": 0.0668651070560744, "size": [100, 100], "smoothing_sigma": 1.5, "zero_sites": 73}
+PASS grid, site mask, target, 25,400 latent coordinates and annulus draws
+max conditional CDF error 6.661338147750939e-16
+PASS time warp 777 128 max error 1.6653345369377348e-15
+PASS reference scoring 6 max |Δρ| 8.326672684688674e-17 Δhits 0

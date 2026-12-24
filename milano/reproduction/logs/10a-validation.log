@@ -1,0 +1,7 @@
+Seed 21 3000 assignments, mean worker seconds 1.544428 max reported Sinkhorn error 1.302962984046572e-10
+Seed 42 3000 assignments, mean worker seconds 1.526933 max reported Sinkhorn error 1.7810693547548876e-10
+Seed 63 3000 assignments, mean worker seconds 1.610953 max reported Sinkhorn error 1.7457461365511316e-10
+Verified 9000 permutations of 2048 against receipt digests, labels, never-accepted duplicates and convergence
+Completion True blocks 36 preparation worker s 14046.942708773995
+Frozen sources and input OK. Initial measured main credit estimate 0.9035121343133975
+PASS 36 assignment receipts and 216 numerical milestones including coalesced lines

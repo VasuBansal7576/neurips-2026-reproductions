@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img"><title>One receipt, two tests</title><desc>Means across 864 simulations. Ever valid and valid at handoff differ.</desc>
+<style>text{font:16px system-ui,sans-serif;fill:#142f3c}.big{font-weight:700;font-size:25px}.small{font-size:14px}</style>
+<rect width="100%" height="100%" fill="#f8f6ef"/>
+<text class="big" x="28" y="45" text-anchor="start">One receipt, two tests</text>
+<text class="" x="28" y="78" text-anchor="start">Mean probability across 864 conditions    /    pale = ever valid    ·    dark = valid at handoff</text>
+<path stroke="#d7dad1" d="M200 101V394"/>
+<text class="small" x="200" y="103" text-anchor="middle">0%</text>
+<path stroke="#d7dad1" d="M318 101V394"/>
+<text class="small" x="318" y="103" text-anchor="middle">20%</text>
+<path stroke="#d7dad1" d="M436 101V394"/>
+<text class="small" x="436" y="103" text-anchor="middle">40%</text>
+<path stroke="#d7dad1" d="M554 101V394"/>
+<text class="small" x="554" y="103" text-anchor="middle">60%</text>
+<path stroke="#d7dad1" d="M672 101V394"/>
+<text class="small" x="672" y="103" text-anchor="middle">80%</text>
+<path stroke="#d7dad1" d="M790 101V394"/>
+<text class="small" x="790" y="103" text-anchor="middle">100%</text>
+<text class="" x="28" y="140" text-anchor="start">First hit</text>
+<rect x="200" y="120" width="483.334" height="13" fill="#9acdc7"/>
+<text class="small" x="693.3340726781774" y="132" text-anchor="start">81.9%</text>
+<rect x="200" y="134" width="178.311" height="13" fill="#114e60"/>
+<text class="small" x="388.31141620212134" y="146" text-anchor="start">30.2%</text>
+<text class="" x="28" y="187" text-anchor="start">Occupancy</text>
+<rect x="200" y="167" width="473.772" height="13" fill="#9acdc7"/>
+<text class="small" x="683.7723637051052" y="179" text-anchor="start">80.3%</text>
+<rect x="200" y="181" width="287.905" height="13" fill="#114e60"/>
+<text class="small" x="497.9047213589704" y="193" text-anchor="start">48.8%</text>
+<text class="" x="28" y="234" text-anchor="start">Fast</text>
+<rect x="200" y="214" width="472.264" height="13" fill="#9acdc7"/>
+<text class="small" x="682.2638787163628" y="226" text-anchor="start">80.0%</text>
+<rect x="200" y="228" width="276.143" height="13" fill="#114e60"/>
+<text class="small" x="486.1433749728733" y="240" text-anchor="start">46.8%</text>
+<text class="" x="28" y="281" text-anchor="start">Eager</text>
+<rect x="200" y="261" width="477.457" height="13" fill="#9acdc7"/>
+<text class="small" x="687.4573279486763" y="273" text-anchor="start">80.9%</text>
+<rect x="200" y="275" width="277.203" height="13" fill="#114e60"/>
+<text class="small" x="487.2034712049696" y="287" text-anchor="start">47.0%</text>
+<text class="" x="28" y="328" text-anchor="start">Expiry gate</text>
+<rect x="200" y="308" width="438.085" height="13" fill="#9acdc7"/>
+<text class="small" x="648.0849829779731" y="320" text-anchor="start">74.3%</text>
+<rect x="200" y="322" width="384.432" height="13" fill="#114e60"/>
+<text class="small" x="594.4318179660373" y="334" text-anchor="start">65.2%</text>
+<text class="" x="28" y="375" text-anchor="start">Deadline optimal</text>
+<rect x="200" y="355" width="449.562" height="13" fill="#9acdc7"/>
+<text class="small" x="659.5620149683069" y="367" text-anchor="start">76.2%</text>
+<rect x="200" y="369" width="444.275" height="13" fill="#114e60"/>
+<text class="small" x="654.2754154487893" y="381" text-anchor="start">75.3%</text>
+</svg>

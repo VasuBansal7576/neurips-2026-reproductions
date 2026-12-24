@@ -1,0 +1,9 @@
+Mode diagnostic initial ['0.7972', '0.9219%', '0.6759', '10.1641%'] 6 traces checked · SHA-256 + scores
+Full comparison available False
+Screen 1350 890 extent, map and metric [1350, 1146, 349, 894.640625]
+Screen 1024 770 extent, map and metric [1024, 1077, 285, 825.375]
+Screen 768 1024 extent, map and metric [768, 1024, 223, 738.359375]
+Screen 390 844 extent, map and metric [390, 1363, 163, 1012.65625]
+Screen 320 690 extent, map and metric [320, 1399, 128, 1012.65625]
+CSV count and inside flags verified 200 points
+PASS scores, layouts, keyboard, linked cells, cutoff, matched subset, CSV and reset. File-only resources 6

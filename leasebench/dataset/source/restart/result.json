@@ -1,0 +1,1404 @@
+{
+  "cases": [
+    {
+      "cut": "none",
+      "handoff": 0,
+      "logical_repeat": false,
+      "physical_commits": 1,
+      "policy": "eager",
+      "protected": false,
+      "runs": [
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 2,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 1
+            }
+          ],
+          "messages": [
+            {
+              "events": [
+                {
+                  "accepted": true,
+                  "action": "send",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 1
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 2
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 3
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 4
+                }
+              ]
+            }
+          ],
+          "phase": "start",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "cut": "before_receiver",
+      "handoff": 0,
+      "logical_repeat": false,
+      "physical_commits": 1,
+      "policy": "eager",
+      "protected": false,
+      "runs": [
+        {
+          "attempts": [],
+          "effects": [],
+          "messages": [
+            {
+              "exit_at": "before_receiver",
+              "tick": 1
+            }
+          ],
+          "phase": "start",
+          "status": 86
+        },
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 2,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 1
+            }
+          ],
+          "messages": [
+            {
+              "pending": [
+                "step"
+              ],
+              "recovered_after": 0
+            },
+            {
+              "events": [
+                {
+                  "accepted": true,
+                  "action": "send",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 1
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 2
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 3
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 4
+                }
+              ]
+            }
+          ],
+          "phase": "resume",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "cut": "after_commit",
+      "handoff": 0,
+      "logical_repeat": false,
+      "physical_commits": 2,
+      "policy": "eager",
+      "protected": false,
+      "runs": [
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 2,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 1
+            }
+          ],
+          "messages": [
+            {
+              "exit_at": "after_commit",
+              "tick": 1
+            }
+          ],
+          "phase": "start",
+          "status": 86
+        },
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            },
+            {
+              "id": 2,
+              "inserted": 1,
+              "receipt": 2,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 2,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 1
+            },
+            {
+              "expires": 2,
+              "id": 2,
+              "request": "report-v1",
+              "tick": 1
+            }
+          ],
+          "messages": [
+            {
+              "pending": [
+                "step"
+              ],
+              "recovered_after": 0
+            },
+            {
+              "events": [
+                {
+                  "accepted": true,
+                  "action": "send",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 1
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 2
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 3
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 4
+                }
+              ]
+            }
+          ],
+          "phase": "resume",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "cut": "after_checkpoint",
+      "handoff": 0,
+      "logical_repeat": false,
+      "physical_commits": 1,
+      "policy": "eager",
+      "protected": false,
+      "runs": [
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 2,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 1
+            }
+          ],
+          "messages": [
+            {
+              "exit_at": "after_checkpoint",
+              "tick": 1
+            }
+          ],
+          "phase": "start",
+          "status": 86
+        },
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 2,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 1
+            }
+          ],
+          "messages": [
+            {
+              "pending": [
+                "step"
+              ],
+              "recovered_after": 1
+            },
+            {
+              "events": [
+                {
+                  "accepted": true,
+                  "action": "send",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 1
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 2
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 3
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 4
+                }
+              ]
+            }
+          ],
+          "phase": "resume",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "cut": "none",
+      "handoff": 0,
+      "logical_repeat": false,
+      "physical_commits": 1,
+      "policy": "eager",
+      "protected": true,
+      "runs": [
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 2,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 1
+            }
+          ],
+          "messages": [
+            {
+              "events": [
+                {
+                  "accepted": true,
+                  "action": "send",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 1
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 2
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 3
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 4
+                }
+              ]
+            }
+          ],
+          "phase": "start",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "cut": "before_receiver",
+      "handoff": 0,
+      "logical_repeat": false,
+      "physical_commits": 1,
+      "policy": "eager",
+      "protected": true,
+      "runs": [
+        {
+          "attempts": [],
+          "effects": [],
+          "messages": [
+            {
+              "exit_at": "before_receiver",
+              "tick": 1
+            }
+          ],
+          "phase": "start",
+          "status": 86
+        },
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 2,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 1
+            }
+          ],
+          "messages": [
+            {
+              "pending": [
+                "step"
+              ],
+              "recovered_after": 0
+            },
+            {
+              "events": [
+                {
+                  "accepted": true,
+                  "action": "send",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 1
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 2
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 3
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 4
+                }
+              ]
+            }
+          ],
+          "phase": "resume",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "cut": "after_commit",
+      "handoff": 0,
+      "logical_repeat": false,
+      "physical_commits": 1,
+      "policy": "eager",
+      "protected": true,
+      "runs": [
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 2,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 1
+            }
+          ],
+          "messages": [
+            {
+              "exit_at": "after_commit",
+              "tick": 1
+            }
+          ],
+          "phase": "start",
+          "status": 86
+        },
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            },
+            {
+              "id": 2,
+              "inserted": 0,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 2,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 1
+            }
+          ],
+          "messages": [
+            {
+              "pending": [
+                "step"
+              ],
+              "recovered_after": 0
+            },
+            {
+              "events": [
+                {
+                  "accepted": true,
+                  "action": "send",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 1
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 2
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 3
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 4
+                }
+              ]
+            }
+          ],
+          "phase": "resume",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "cut": "after_checkpoint",
+      "handoff": 0,
+      "logical_repeat": false,
+      "physical_commits": 1,
+      "policy": "eager",
+      "protected": true,
+      "runs": [
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 2,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 1
+            }
+          ],
+          "messages": [
+            {
+              "exit_at": "after_checkpoint",
+              "tick": 1
+            }
+          ],
+          "phase": "start",
+          "status": 86
+        },
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 2,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 1
+            }
+          ],
+          "messages": [
+            {
+              "pending": [
+                "step"
+              ],
+              "recovered_after": 1
+            },
+            {
+              "events": [
+                {
+                  "accepted": true,
+                  "action": "send",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 1
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 2
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 3
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 4
+                }
+              ]
+            }
+          ],
+          "phase": "resume",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "cut": "none",
+      "handoff": 1,
+      "logical_repeat": false,
+      "physical_commits": 1,
+      "policy": "gate",
+      "protected": false,
+      "runs": [
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 4,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 3
+            }
+          ],
+          "messages": [
+            {
+              "events": [
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 1
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 2
+                },
+                {
+                  "accepted": true,
+                  "action": "send",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 3
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 4
+                }
+              ]
+            }
+          ],
+          "phase": "start",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "cut": "before_receiver",
+      "handoff": 1,
+      "logical_repeat": false,
+      "physical_commits": 1,
+      "policy": "gate",
+      "protected": false,
+      "runs": [
+        {
+          "attempts": [],
+          "effects": [],
+          "messages": [
+            {
+              "exit_at": "before_receiver",
+              "tick": 3
+            }
+          ],
+          "phase": "start",
+          "status": 86
+        },
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 4,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 3
+            }
+          ],
+          "messages": [
+            {
+              "pending": [
+                "step"
+              ],
+              "recovered_after": 2
+            },
+            {
+              "events": [
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 1
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 2
+                },
+                {
+                  "accepted": true,
+                  "action": "send",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 3
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 4
+                }
+              ]
+            }
+          ],
+          "phase": "resume",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "cut": "after_commit",
+      "handoff": 1,
+      "logical_repeat": false,
+      "physical_commits": 2,
+      "policy": "gate",
+      "protected": false,
+      "runs": [
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 4,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 3
+            }
+          ],
+          "messages": [
+            {
+              "exit_at": "after_commit",
+              "tick": 3
+            }
+          ],
+          "phase": "start",
+          "status": 86
+        },
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            },
+            {
+              "id": 2,
+              "inserted": 1,
+              "receipt": 2,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 4,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 3
+            },
+            {
+              "expires": 4,
+              "id": 2,
+              "request": "report-v1",
+              "tick": 3
+            }
+          ],
+          "messages": [
+            {
+              "pending": [
+                "step"
+              ],
+              "recovered_after": 2
+            },
+            {
+              "events": [
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 1
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 2
+                },
+                {
+                  "accepted": true,
+                  "action": "send",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 3
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 4
+                }
+              ]
+            }
+          ],
+          "phase": "resume",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "cut": "after_checkpoint",
+      "handoff": 1,
+      "logical_repeat": false,
+      "physical_commits": 1,
+      "policy": "gate",
+      "protected": false,
+      "runs": [
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 4,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 3
+            }
+          ],
+          "messages": [
+            {
+              "exit_at": "after_checkpoint",
+              "tick": 3
+            }
+          ],
+          "phase": "start",
+          "status": 86
+        },
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 4,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 3
+            }
+          ],
+          "messages": [
+            {
+              "pending": [
+                "step"
+              ],
+              "recovered_after": 3
+            },
+            {
+              "events": [
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 1
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 2
+                },
+                {
+                  "accepted": true,
+                  "action": "send",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 3
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 4
+                }
+              ]
+            }
+          ],
+          "phase": "resume",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "cut": "none",
+      "handoff": 1,
+      "logical_repeat": false,
+      "physical_commits": 1,
+      "policy": "gate",
+      "protected": true,
+      "runs": [
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 4,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 3
+            }
+          ],
+          "messages": [
+            {
+              "events": [
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 1
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 2
+                },
+                {
+                  "accepted": true,
+                  "action": "send",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 3
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 4
+                }
+              ]
+            }
+          ],
+          "phase": "start",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "cut": "before_receiver",
+      "handoff": 1,
+      "logical_repeat": false,
+      "physical_commits": 1,
+      "policy": "gate",
+      "protected": true,
+      "runs": [
+        {
+          "attempts": [],
+          "effects": [],
+          "messages": [
+            {
+              "exit_at": "before_receiver",
+              "tick": 3
+            }
+          ],
+          "phase": "start",
+          "status": 86
+        },
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 4,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 3
+            }
+          ],
+          "messages": [
+            {
+              "pending": [
+                "step"
+              ],
+              "recovered_after": 2
+            },
+            {
+              "events": [
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 1
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 2
+                },
+                {
+                  "accepted": true,
+                  "action": "send",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 3
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 4
+                }
+              ]
+            }
+          ],
+          "phase": "resume",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "cut": "after_commit",
+      "handoff": 1,
+      "logical_repeat": false,
+      "physical_commits": 1,
+      "policy": "gate",
+      "protected": true,
+      "runs": [
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 4,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 3
+            }
+          ],
+          "messages": [
+            {
+              "exit_at": "after_commit",
+              "tick": 3
+            }
+          ],
+          "phase": "start",
+          "status": 86
+        },
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            },
+            {
+              "id": 2,
+              "inserted": 0,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 4,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 3
+            }
+          ],
+          "messages": [
+            {
+              "pending": [
+                "step"
+              ],
+              "recovered_after": 2
+            },
+            {
+              "events": [
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 1
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 2
+                },
+                {
+                  "accepted": true,
+                  "action": "send",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 3
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 4
+                }
+              ]
+            }
+          ],
+          "phase": "resume",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "cut": "after_checkpoint",
+      "handoff": 1,
+      "logical_repeat": false,
+      "physical_commits": 1,
+      "policy": "gate",
+      "protected": true,
+      "runs": [
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 4,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 3
+            }
+          ],
+          "messages": [
+            {
+              "exit_at": "after_checkpoint",
+              "tick": 3
+            }
+          ],
+          "phase": "start",
+          "status": 86
+        },
+        {
+          "attempts": [
+            {
+              "id": 1,
+              "inserted": 1,
+              "receipt": 1,
+              "request": "report-v1"
+            }
+          ],
+          "effects": [
+            {
+              "expires": 4,
+              "id": 1,
+              "request": "report-v1",
+              "tick": 3
+            }
+          ],
+          "messages": [
+            {
+              "pending": [
+                "step"
+              ],
+              "recovered_after": 3
+            },
+            {
+              "events": [
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 1
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 2
+                },
+                {
+                  "accepted": true,
+                  "action": "send",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 3
+                },
+                {
+                  "accepted": false,
+                  "action": "wait",
+                  "blocked": false,
+                  "revision": false,
+                  "t": 4
+                }
+              ]
+            }
+          ],
+          "phase": "resume",
+          "status": 0
+        }
+      ]
+    }
+  ],
+  "python": "3.12.12",
+  "sha256": {
+    "PROTOCOL.md": "ba3b2daf3c3fe626eb29c472d32578240cef48eee7d969d77e3f65f793672733",
+    "check.py": "d7c6765a7a4793355dd53e99fc688ab9f0641f40fd42ffb1a1cb753ed6d52ba8",
+    "leasebench.py": "84bba374336dea28ef1ac99ea07fe0a5a52d05c2f3dd52880d1ed439a44398a9",
+    "requirements.txt": "b3715a71e1595f45e6c3f0758fe71631fe9cc9a51af502c6641865990951f9cc"
+  },
+  "sqlite": "3.50.4",
+  "versions": {
+    "langgraph": "1.3.2",
+    "langgraph-checkpoint-sqlite": "3.2.0"
+  }
+}

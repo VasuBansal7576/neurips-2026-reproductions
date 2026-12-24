@@ -1,0 +1,25 @@
+{
+  "base": {
+    "weekly": "old-folder",
+    "digest": "old-channel",
+    "backup": "archive"
+  },
+  "events": [
+    {
+      "key": "digest",
+      "version": 1,
+      "route": null
+    },
+    {
+      "key": "audit",
+      "version": 1,
+      "route": "log"
+    },
+    {
+      "key": "backup",
+      "version": 1,
+      "route": "vault"
+    },
+    "tick"
+  ]
+}

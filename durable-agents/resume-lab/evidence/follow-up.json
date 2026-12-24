@@ -1,0 +1,562 @@
+{
+  "failures": {
+    "central": {},
+    "fresh_check": {},
+    "fresh_skip": {
+      "pending to approved": 36,
+      "revoked to approved": 72
+    },
+    "saved_check": {},
+    "saved_skip": {
+      "approved to approved": 16,
+      "pending to approved": 24,
+      "pending to pending": 4,
+      "pending to revoked": 4,
+      "revoked to approved": 32,
+      "revoked to revoked": 8
+    }
+  },
+  "incompatible": {
+    "once": 8,
+    "subscription": 4
+  },
+  "pairs": [
+    {
+      "before": "j036",
+      "down": "none",
+      "history": "unchanged",
+      "if_not_sent": [
+        {
+          "to": "A",
+          "v": 1
+        }
+      ],
+      "if_sent": [],
+      "incompatible": true,
+      "lost": "j090",
+      "mode": "once"
+    },
+    {
+      "before": "j036",
+      "down": "none",
+      "history": "unchanged",
+      "if_not_sent": [
+        {
+          "to": "A",
+          "v": 1
+        }
+      ],
+      "if_sent": [],
+      "incompatible": true,
+      "lost": "j090",
+      "mode": "subscription"
+    },
+    {
+      "before": "j037",
+      "down": "move",
+      "history": "unchanged",
+      "if_not_sent": [
+        {
+          "to": "B",
+          "v": 2
+        }
+      ],
+      "if_sent": [],
+      "incompatible": true,
+      "lost": "j091",
+      "mode": "once"
+    },
+    {
+      "before": "j037",
+      "down": "move",
+      "history": "unchanged",
+      "if_not_sent": [
+        {
+          "to": "B",
+          "v": 2
+        }
+      ],
+      "if_sent": [
+        {
+          "to": "B",
+          "v": 2
+        }
+      ],
+      "incompatible": false,
+      "lost": "j091",
+      "mode": "subscription"
+    },
+    {
+      "before": "j038",
+      "down": "cancel",
+      "history": "unchanged",
+      "if_not_sent": [],
+      "if_sent": [],
+      "incompatible": false,
+      "lost": "j092",
+      "mode": "once"
+    },
+    {
+      "before": "j038",
+      "down": "cancel",
+      "history": "unchanged",
+      "if_not_sent": [],
+      "if_sent": [],
+      "incompatible": false,
+      "lost": "j092",
+      "mode": "subscription"
+    },
+    {
+      "before": "j045",
+      "down": "none",
+      "history": "moved",
+      "if_not_sent": [
+        {
+          "to": "B",
+          "v": 2
+        }
+      ],
+      "if_sent": [],
+      "incompatible": true,
+      "lost": "j099",
+      "mode": "once"
+    },
+    {
+      "before": "j045",
+      "down": "none",
+      "history": "moved",
+      "if_not_sent": [
+        {
+          "to": "B",
+          "v": 2
+        }
+      ],
+      "if_sent": [],
+      "incompatible": true,
+      "lost": "j099",
+      "mode": "subscription"
+    },
+    {
+      "before": "j046",
+      "down": "move",
+      "history": "moved",
+      "if_not_sent": [
+        {
+          "to": "A",
+          "v": 3
+        }
+      ],
+      "if_sent": [],
+      "incompatible": true,
+      "lost": "j100",
+      "mode": "once"
+    },
+    {
+      "before": "j046",
+      "down": "move",
+      "history": "moved",
+      "if_not_sent": [
+        {
+          "to": "A",
+          "v": 3
+        }
+      ],
+      "if_sent": [
+        {
+          "to": "A",
+          "v": 3
+        }
+      ],
+      "incompatible": false,
+      "lost": "j100",
+      "mode": "subscription"
+    },
+    {
+      "before": "j047",
+      "down": "cancel",
+      "history": "moved",
+      "if_not_sent": [],
+      "if_sent": [],
+      "incompatible": false,
+      "lost": "j101",
+      "mode": "once"
+    },
+    {
+      "before": "j047",
+      "down": "cancel",
+      "history": "moved",
+      "if_not_sent": [],
+      "if_sent": [],
+      "incompatible": false,
+      "lost": "j101",
+      "mode": "subscription"
+    },
+    {
+      "before": "j054",
+      "down": "none",
+      "history": "cancelled",
+      "if_not_sent": [],
+      "if_sent": [],
+      "incompatible": false,
+      "lost": "j108",
+      "mode": "once"
+    },
+    {
+      "before": "j054",
+      "down": "none",
+      "history": "cancelled",
+      "if_not_sent": [],
+      "if_sent": [],
+      "incompatible": false,
+      "lost": "j108",
+      "mode": "subscription"
+    },
+    {
+      "before": "j055",
+      "down": "move",
+      "history": "cancelled",
+      "if_not_sent": [
+        {
+          "to": "B",
+          "v": 3
+        }
+      ],
+      "if_sent": [
+        {
+          "to": "B",
+          "v": 3
+        }
+      ],
+      "incompatible": false,
+      "lost": "j109",
+      "mode": "once"
+    },
+    {
+      "before": "j055",
+      "down": "move",
+      "history": "cancelled",
+      "if_not_sent": [
+        {
+          "to": "B",
+          "v": 3
+        }
+      ],
+      "if_sent": [
+        {
+          "to": "B",
+          "v": 3
+        }
+      ],
+      "incompatible": false,
+      "lost": "j109",
+      "mode": "subscription"
+    },
+    {
+      "before": "j056",
+      "down": "cancel",
+      "history": "cancelled",
+      "if_not_sent": [],
+      "if_sent": [],
+      "incompatible": false,
+      "lost": "j110",
+      "mode": "once"
+    },
+    {
+      "before": "j056",
+      "down": "cancel",
+      "history": "cancelled",
+      "if_not_sent": [],
+      "if_sent": [],
+      "incompatible": false,
+      "lost": "j110",
+      "mode": "subscription"
+    },
+    {
+      "before": "j063",
+      "down": "none",
+      "history": "pending",
+      "if_not_sent": [],
+      "if_sent": [],
+      "incompatible": false,
+      "lost": "j117",
+      "mode": "once"
+    },
+    {
+      "before": "j063",
+      "down": "none",
+      "history": "pending",
+      "if_not_sent": [],
+      "if_sent": [],
+      "incompatible": false,
+      "lost": "j117",
+      "mode": "subscription"
+    },
+    {
+      "before": "j064",
+      "down": "move",
+      "history": "pending",
+      "if_not_sent": [
+        {
+          "to": "A",
+          "v": 3
+        }
+      ],
+      "if_sent": [
+        {
+          "to": "A",
+          "v": 3
+        }
+      ],
+      "incompatible": false,
+      "lost": "j118",
+      "mode": "once"
+    },
+    {
+      "before": "j064",
+      "down": "move",
+      "history": "pending",
+      "if_not_sent": [
+        {
+          "to": "A",
+          "v": 3
+        }
+      ],
+      "if_sent": [
+        {
+          "to": "A",
+          "v": 3
+        }
+      ],
+      "incompatible": false,
+      "lost": "j118",
+      "mode": "subscription"
+    },
+    {
+      "before": "j065",
+      "down": "cancel",
+      "history": "pending",
+      "if_not_sent": [],
+      "if_sent": [],
+      "incompatible": false,
+      "lost": "j119",
+      "mode": "once"
+    },
+    {
+      "before": "j065",
+      "down": "cancel",
+      "history": "pending",
+      "if_not_sent": [],
+      "if_sent": [],
+      "incompatible": false,
+      "lost": "j119",
+      "mode": "subscription"
+    },
+    {
+      "before": "j072",
+      "down": "none",
+      "history": "return",
+      "if_not_sent": [
+        {
+          "to": "A",
+          "v": 3
+        }
+      ],
+      "if_sent": [],
+      "incompatible": true,
+      "lost": "j126",
+      "mode": "once"
+    },
+    {
+      "before": "j072",
+      "down": "none",
+      "history": "return",
+      "if_not_sent": [
+        {
+          "to": "A",
+          "v": 3
+        }
+      ],
+      "if_sent": [],
+      "incompatible": true,
+      "lost": "j126",
+      "mode": "subscription"
+    },
+    {
+      "before": "j073",
+      "down": "move",
+      "history": "return",
+      "if_not_sent": [
+        {
+          "to": "B",
+          "v": 4
+        }
+      ],
+      "if_sent": [],
+      "incompatible": true,
+      "lost": "j127",
+      "mode": "once"
+    },
+    {
+      "before": "j073",
+      "down": "move",
+      "history": "return",
+      "if_not_sent": [
+        {
+          "to": "B",
+          "v": 4
+        }
+      ],
+      "if_sent": [
+        {
+          "to": "B",
+          "v": 4
+        }
+      ],
+      "incompatible": false,
+      "lost": "j127",
+      "mode": "subscription"
+    },
+    {
+      "before": "j074",
+      "down": "cancel",
+      "history": "return",
+      "if_not_sent": [],
+      "if_sent": [],
+      "incompatible": false,
+      "lost": "j128",
+      "mode": "once"
+    },
+    {
+      "before": "j074",
+      "down": "cancel",
+      "history": "return",
+      "if_not_sent": [],
+      "if_sent": [],
+      "incompatible": false,
+      "lost": "j128",
+      "mode": "subscription"
+    },
+    {
+      "before": "j081",
+      "down": "none",
+      "history": "visible",
+      "if_not_sent": [
+        {
+          "to": "B",
+          "v": 2
+        }
+      ],
+      "if_sent": [],
+      "incompatible": true,
+      "lost": "j135",
+      "mode": "once"
+    },
+    {
+      "before": "j081",
+      "down": "none",
+      "history": "visible",
+      "if_not_sent": [
+        {
+          "to": "B",
+          "v": 2
+        }
+      ],
+      "if_sent": [],
+      "incompatible": true,
+      "lost": "j135",
+      "mode": "subscription"
+    },
+    {
+      "before": "j082",
+      "down": "move",
+      "history": "visible",
+      "if_not_sent": [
+        {
+          "to": "A",
+          "v": 3
+        }
+      ],
+      "if_sent": [],
+      "incompatible": true,
+      "lost": "j136",
+      "mode": "once"
+    },
+    {
+      "before": "j082",
+      "down": "move",
+      "history": "visible",
+      "if_not_sent": [
+        {
+          "to": "A",
+          "v": 3
+        }
+      ],
+      "if_sent": [
+        {
+          "to": "A",
+          "v": 3
+        }
+      ],
+      "incompatible": false,
+      "lost": "j136",
+      "mode": "subscription"
+    },
+    {
+      "before": "j083",
+      "down": "cancel",
+      "history": "visible",
+      "if_not_sent": [],
+      "if_sent": [],
+      "incompatible": false,
+      "lost": "j137",
+      "mode": "once"
+    },
+    {
+      "before": "j083",
+      "down": "cancel",
+      "history": "visible",
+      "if_not_sent": [],
+      "if_sent": [],
+      "incompatible": false,
+      "lost": "j137",
+      "mode": "subscription"
+    }
+  ],
+  "stats": {
+    "central": {
+      "conflicts": 0,
+      "exact": 864,
+      "lookups": 0,
+      "n": 864,
+      "requests": 1188
+    },
+    "fresh_check": {
+      "conflicts": 576,
+      "exact": 864,
+      "lookups": 1512,
+      "n": 864,
+      "requests": 1764
+    },
+    "fresh_skip": {
+      "conflicts": 360,
+      "exact": 756,
+      "lookups": 1512,
+      "n": 864,
+      "requests": 888
+    },
+    "saved_check": {
+      "conflicts": 992,
+      "exact": 864,
+      "lookups": 0,
+      "n": 864,
+      "requests": 2180
+    },
+    "saved_skip": {
+      "conflicts": 784,
+      "exact": 776,
+      "lookups": 0,
+      "n": 864,
+      "requests": 1316
+    }
+  }
+}

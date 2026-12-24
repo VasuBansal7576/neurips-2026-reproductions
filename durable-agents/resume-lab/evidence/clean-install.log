@@ -1,0 +1,79 @@
+npm warn deprecated prebuild-install@7.1.3: No longer maintained. Please contact the author of the relevant native addon; alternatives are available.
+
+added 215 packages in 13s
+
+> resume-lab@1.0.0 typecheck
+> tsc --noEmit
+
+
+> resume-lab@1.0.0 test
+> node --test test.ts
+
+✔ 144 unique fixtures, disjoint groups, planned masks (16.764333ms)
+✔ a memory-only caller receives no implicit lookup (0.939375ms)
+✔ a settled denial never sends (0.958042ms)
+✔ ABA compares the revision, not only the route (0.420917ms)
+✔ a job key suppresses the second legitimate revision while a version key repeats a one-shot (0.484791ms)
+✔ the receiver checks a no-op to catch a late approval (0.269334ms)
+✔ two concurrent revisions exhaust the retry budget without a stale write (0.296292ms)
+✔ mutable contents under the same revision fail closed (1.72275ms)
+✔ receipt, replay and cross-job isolation use actual SQLite uniqueness (53.909959ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 440.644834
+
+> resume-lab@1.0.0 study
+> node run.ts local/independent
+
+mastra boot inline exited 0
+mastra resume reopen exited 0
+mastra resume before exited 85
+mastra resume lost exited 86
+mastra recover before exited 0
+langgraph boot inline exited 0
+langgraph resume reopen exited 0
+langgraph resume before exited 85
+langgraph resume lost exited 86
+langgraph recover before exited 0
+Receiver records agree: 1be235a9d4e9c0d2b39892294a0dbc7108ab79ac7fd6b9de31e3a38fdea1f9ef Evidence in local/independent
+
+> resume-lab@1.0.0 verify
+> node verify.ts local/independent
+
+Native receipts and exact delivery counts agree. {
+  saved: 164,
+  key: 214,
+  fence: 458,
+  reread: 384,
+  guardJob: 732,
+  guardVersion: 732,
+  guardContract: 756,
+  optimistic: 864
+}
+Two matching engines. 144 histories per engine. 6,912 evaluations per engine.
+policy            exact / 864    stale  repeated  missing  requests  reads
+saved              164         784     252      426      924      0
+key                214         552       0      426      924      0
+fence              458           0       0      426      924      0
+reread             384         360       0      336      708   1512
+guardJob           732           0       0      132      888   1512
+guardVersion       732           0      24      108      888   1512
+guardContract      756           0       0      108      888   1512
+optimistic         864           0       0        0     2180      0
+Payload bytes {'journal': {'median': 171.5, 'minimum': 135, 'maximum': 209, 'total': 24720}, 'window': {'median': 86.0, 'minimum': 86, 'maximum': 100, 'total': 12720}, 'register': {'median': 36.0, 'minimum': 35, 'maximum': 36, 'total': 5136}}
+All receipt, trace and grading checks passed.
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 1.076s
+
+OK
+{'saved_skip': {'lookups': 0, 'requests': 1316, 'conflicts': 784, 'n': 864, 'exact': 776}, 'fresh_skip': {'lookups': 1512, 'requests': 888, 'conflicts': 360, 'n': 864, 'exact': 756}, 'saved_check': {'lookups': 0, 'requests': 2180, 'conflicts': 992, 'n': 864, 'exact': 864}, 'fresh_check': {'lookups': 1512, 'requests': 1764, 'conflicts': 576, 'n': 864, 'exact': 864}, 'central': {'lookups': 0, 'requests': 1188, 'conflicts': 0, 'n': 864, 'exact': 864}} {'saved_skip': {'revoked to approved': 32, 'pending to approved': 24, 'approved to approved': 16, 'revoked to revoked': 8, 'pending to pending': 4, 'pending to revoked': 4}, 'fresh_skip': {'revoked to approved': 72, 'pending to approved': 36}, 'saved_check': {}, 'fresh_check': {}, 'central': {}}
+36 paired restart scenarios. Incompatible actions {'once': 8, 'subscription': 4}
+index.html 876781 bytes
+comparison.html 6062 bytes
+REPLAY_OK

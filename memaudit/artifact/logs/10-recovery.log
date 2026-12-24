@@ -1,0 +1,266 @@
+3.12.12 (main, Jan 14 2026, 23:36:32) [Clang 21.1.4 ]
+test_contradiction (test_recovery.Recovery.test_contradiction) ... ok
+test_eviction (test_recovery.Recovery.test_eviction) ... ok
+test_exhaustive (test_recovery.Recovery.test_exhaustive) ... ok
+test_minimal (test_recovery.Recovery.test_minimal) ... ok
+test_prefix_only (test_recovery.Recovery.test_prefix_only) ... ok
+test_timing (test_recovery.Recovery.test_timing) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.385s
+
+OK
+512 paired streams, 61,440 tick rows. Primary means and contrasts:
+{
+  "primary": {
+    "arrival": {
+      "feasible": 1.0,
+      "used": 3.0,
+      "billed": 3.0,
+      "active": 3.0,
+      "done": 0.0,
+      "stale": 3.0,
+      "revoked_sends": 3.0,
+      "wrong_route": 0.0,
+      "miss": 3.0,
+      "stopped": 0.0,
+      "version_hits": 0.0,
+      "retained": 0.0,
+      "markers": 0.0,
+      "accepted": 6.0,
+      "evicted": 0.0,
+      "older": 0.0,
+      "equal": 0.0,
+      "skipped": 0.0
+    },
+    "tagged": {
+      "feasible": 1.0,
+      "used": 7.4453125,
+      "billed": 7.4453125,
+      "active": 3.0,
+      "done": 0.0,
+      "stale": 2.4453125,
+      "revoked_sends": 2.4453125,
+      "wrong_route": 0.0,
+      "miss": 3.0,
+      "stopped": 0.5546875,
+      "version_hits": 0.0,
+      "retained": 0.0,
+      "markers": 0.0,
+      "accepted": 6.0,
+      "evicted": 2.9765625,
+      "older": 0.0,
+      "equal": 0.0,
+      "skipped": 0.0
+    },
+    "resident": {
+      "feasible": 1.0,
+      "used": 7.828125,
+      "billed": 7.828125,
+      "active": 3.0,
+      "done": 1.65625,
+      "stale": 2.03125,
+      "revoked_sends": 2.03125,
+      "wrong_route": 0.0,
+      "miss": 1.34375,
+      "stopped": 0.96875,
+      "version_hits": 1.65625,
+      "retained": 1.65625,
+      "markers": 0.0,
+      "accepted": 2.4921875,
+      "evicted": 3.3515625,
+      "older": 3.5078125,
+      "equal": 0.0,
+      "skipped": 0.0
+    },
+    "directory": {
+      "feasible": 1.0,
+      "used": 8.0,
+      "billed": 8.0,
+      "active": 3.0,
+      "done": 2.0,
+      "stale": 0.0,
+      "revoked_sends": 0.0,
+      "wrong_route": 0.0,
+      "miss": 1.0,
+      "stopped": 3.0,
+      "version_hits": 6.0,
+      "retained": 2.0,
+      "markers": 0.0,
+      "accepted": 0.0,
+      "evicted": 0.0,
+      "older": 6.0,
+      "equal": 0.0,
+      "skipped": 0.0
+    },
+    "reserved": {
+      "feasible": 1.0,
+      "used": 5.984375,
+      "billed": 8.0,
+      "active": 3.0,
+      "done": 1.984375,
+      "stale": 0.0,
+      "revoked_sends": 0.0,
+      "wrong_route": 0.0,
+      "miss": 1.015625,
+      "stopped": 3.0,
+      "version_hits": 4.0,
+      "retained": 1.984375,
+      "markers": 2.015625,
+      "accepted": 0.0,
+      "evicted": 0.0,
+      "older": 4.0,
+      "equal": 0.0,
+      "skipped": 2.0
+    },
+    "silent": {
+      "feasible": 1.0,
+      "used": 0.0,
+      "billed": 0.0,
+      "active": 3.0,
+      "done": 0.0,
+      "stale": 0.0,
+      "revoked_sends": 0.0,
+      "wrong_route": 0.0,
+      "miss": 3.0,
+      "stopped": 3.0,
+      "version_hits": 0.0,
+      "retained": 0.0,
+      "markers": 0.0,
+      "accepted": 0.0,
+      "evicted": 0.0,
+      "older": 0.0,
+      "equal": 0.0,
+      "skipped": 6.0
+    }
+  },
+  "comparisons": {
+    "arrival_replay_minus_arrival_ordered": {
+      "done": {
+        "mean": -3.0,
+        "lo": -3.0,
+        "hi": -3.0,
+        "n": 128
+      },
+      "stale": {
+        "mean": 3.0,
+        "lo": 3.0,
+        "hi": 3.0,
+        "n": 128
+      }
+    },
+    "tagged_replay_minus_tagged_ordered": {
+      "done": {
+        "mean": -3.0,
+        "lo": -3.0,
+        "hi": -3.0,
+        "n": 128
+      },
+      "stale": {
+        "mean": 2.4453125,
+        "lo": 2.359375,
+        "hi": 2.53125,
+        "n": 128
+      }
+    },
+    "resident_replay_minus_resident_ordered": {
+      "done": {
+        "mean": -1.34375,
+        "lo": -1.5390625,
+        "hi": -1.15625,
+        "n": 128
+      },
+      "stale": {
+        "mean": 2.03125,
+        "lo": 1.8984375,
+        "hi": 2.171875,
+        "n": 128
+      }
+    },
+    "directory_replay_minus_directory_ordered": {
+      "done": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 128
+      },
+      "stale": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 128
+      }
+    },
+    "reserved_replay_minus_reserved_ordered": {
+      "done": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 128
+      },
+      "stale": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 128
+      }
+    },
+    "silent_replay_minus_silent_ordered": {
+      "done": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 128
+      },
+      "stale": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 128
+      }
+    },
+    "resident_replay_minus_tagged_replay": {
+      "done": {
+        "mean": 1.65625,
+        "lo": 1.4609375,
+        "hi": 1.84375,
+        "n": 128
+      },
+      "stale": {
+        "mean": -0.4140625,
+        "lo": -0.5859375,
+        "hi": -0.234375,
+        "n": 128
+      }
+    },
+    "directory_replay_minus_resident_replay": {
+      "done": {
+        "mean": 0.34375,
+        "lo": 0.15625,
+        "hi": 0.5390625,
+        "n": 128
+      },
+      "stale": {
+        "mean": -2.03125,
+        "lo": -2.171875,
+        "hi": -1.8984375,
+        "n": 128
+      }
+    },
+    "directory_replay_minus_reserved_replay": {
+      "done": {
+        "mean": 0.015625,
+        "lo": -0.09375,
+        "hi": 0.125,
+        "n": 128
+      },
+      "stale": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 128
+      }
+    }
+  }
+}
+elapsed 10.429892166052014

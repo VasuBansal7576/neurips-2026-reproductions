@@ -1,0 +1,20 @@
+158.0.8127.109
+predict 1280 1280 800
+axe []
+reveal 1280 1280 800
+axe []
+inspector 1280 1280 923
+axe []
+predict 1024 1024 768
+reveal 1024 1024 768
+inspector 1024 1024 923
+predict 390 390 844
+axe []
+reveal 390 390 1339
+axe []
+inspector 390 390 1185
+axe []
+predict 320 320 742
+reveal 320 320 1414
+inspector 320 320 1323
+PASS

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data:;base-uri 'none'">
+<title>After the interruption · Resume Lab</title>
+<style>/*style*/
+body{background:var(--base)}
+main{max-width:1040px;margin:auto;padding:28px clamp(12px,4vw,54px) 68px}
+header{padding:6px 0 25px}
+h1{font-size:clamp(32px,5.8vw,58px);font-weight:595;letter-spacing:-.055em;margin:15px 0 10px}
+.lead{font-size:clamp(16px,2.4vw,20px);max-width:41em;color:var(--sub)}
+small{display:block}
+section{padding:22px 0;border-top:1px solid var(--edge)}
+.kicker{display:inline-flex;align-items:center;gap:10px}
+.kicker i{width:12px;height:12px;border:3px solid var(--cool);border-radius:50%;box-shadow:inset 0 0 0 2px var(--base)}
+#selects{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:16px 0 14px}
+label{display:flex;flex-direction:column;font-size:12px;gap:5px;font-weight:550;color:var(--sub)}
+select{border:1px solid var(--edge);border-radius:7px;padding:8px 6px;font-size:14px;background:var(--paper);color:var(--fg);font-weight:500}
+select:disabled{opacity:.65;cursor:default}
+.presets{display:flex;flex-wrap:wrap;gap:6px}
+.presets button{font-weight:520;font-size:12px;border-radius:99px}
+#sequence{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+.stage{border-top:2px solid var(--edge);padding-top:8px}
+.stage strong{display:block;margin:4px 0;font-size:15px;font-weight:620}
+.stage p{color:var(--sub);font-size:13px}
+.stage.active{border-color:var(--highlight)}
+.rule{margin-top:14px}
+#required{font-size:17px;font-weight:600;letter-spacing:-.02em;margin-top:4px}
+#route{color:var(--sub);margin-top:6px;font-size:13px}
+.seqname{color:var(--sub);font:11px var(--code);letter-spacing:.055em}
+#outcomes{display:grid;gap:0;margin:16px 0 5px}
+.liner{display:grid;grid-template-columns:minmax(158px,1.4fr) minmax(100px,1fr) minmax(130px,1.1fr) minmax(95px,.75fr);align-items:center;gap:14px;padding:11px 10px;text-align:left}
+button.liner{position:relative;background:transparent;border:none;border-radius:0;border-top:1px solid var(--edge);min-height:60px;font-size:14px;font-weight:480}
+.liner[aria-pressed=true]{background:var(--soft);color:var(--fg)}
+.liner[aria-pressed=true]::before{content:'';height:100%;width:3px;position:absolute;left:0;background:var(--highlight)}
+button.liner:hover{background:color-mix(in srgb,var(--soft) 65%,transparent)}
+.liner .dots{display:flex;gap:5px;flex-wrap:wrap}
+.liner .label{font-weight:600;display:block}
+.issue{font-size:13px;font-weight:600}
+.score{display:grid;gap:5px;font-size:12px}
+.score .track{background:var(--edge);height:5px}
+.score i{background:var(--highlight)}
+.exact{color:var(--cool)}
+#proof{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0 12px}
+#proof article{font-size:13px;display:grid;gap:5px;align-content:start}
+#proof article span{color:var(--sub)}
+.proofline{display:flex;gap:6px;justify-content:space-between;border-bottom:1px solid var(--edge);padding:5px 0}
+#raw{white-space:pre-wrap;overflow-wrap:anywhere;max-height:340px;overflow:auto;font:12px/1.5 var(--code);margin:12px 0}
+summary{cursor:pointer;font-weight:580;padding:4px 0}
+#evidence h3{margin-bottom:7px}
+#description{font-size:14px;max-width:65ch;color:var(--sub)}
+details{font-size:13px}
+.roll{display:flex;gap:12px;align-items:baseline}
+.hint{color:var(--sub);font-size:13px;margin:9px 0}
+#footer{font:11px/1.75 var(--code);overflow-wrap:anywhere;color:var(--sub)}
+#followup{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:18px 0 10px}
+#followup strong{font-size:20px;display:block;margin:5px 0}
+#followup span{display:block}
+@media(max-width:750px){#selects,#sequence{grid-template-columns:repeat(2,minmax(0,1fr))}.liner{grid-template-columns:minmax(105px,1.6fr) minmax(64px,1fr) minmax(65px,1fr) minmax(40px,.8fr);gap:8px;padding:9px 6px}button.liner{font-size:13px}.score,.issue{font-size:12px}.tag{font-size:11px}.eyebrow{letter-spacing:.04em}}
+@media(max-width:540px){main{padding-top:14px}.liner{grid-template-columns:1.15fr 1fr;grid-template-areas:"label score" "receipt issue";gap:5px 12px;padding:13px 9px}.liner .label{grid-area:label}.score{grid-area:score;grid-template-columns:1fr auto;align-items:center;gap:7px}.score b{order:1}.issue{text-align:right;grid-area:issue}.liner.head{display:none}#proof{grid-template-columns:1fr}#selects select{font-size:12px}.sectionTitle{width:100%}#followup{grid-template-columns:1fr;gap:12px}#followup>div{display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap;align-items:center}#followup strong{font-size:16px}#followup small{flex-basis:100%}.roll{flex-wrap:wrap}}
+@media(max-width:380px){.switch{width:100%}.switch button{font-size:12px}.presets button{padding:6px 9px}#selects{gap:7px}#sequence{gap:12px}.proofline{font-size:12px}}
+</style></head><body>
+<main>
+<header>
+<div class="flex"><span class="kicker eyebrow"><i></i>Resume Lab &nbsp; / &nbsp; 01</span><span class="mono sub">Mastra&nbsp; + &nbsp;LangGraph JS</span></div>
+<h1>After the interruption</h1>
+<p class="lead">A report reached A. Before the workflow could mark it sent, its process stopped. The user then approved B. Should the agent send again?</p>
+</header>
+<section>
+<div class="flex"><h2>Replay an incident</h2><span id="caseid" class="mono sub"></span></div>
+<div id="selects">
+<label>Before the pause<select id="history"></select></label>
+<label>Interruption<select id="batch"></select></label>
+<label>Before first commit<select id="race"></select></label>
+<label>While offline<select id="down"></select></label>
+</div>
+<div class="presets" id="presets"></div>
+<div id="sequence"></div>
+<div class="callout">
+<div class="flex"><div><div class="eyebrow">Delivery agreement</div><div id="required" aria-live="polite"></div></div>
+<div class="switch" id="modes" role="group" aria-label="Agreement"><button id="once">One report</button><button id="subscription">Each approved revision</button></div></div>
+<p id="route"></p>
+</div>
+</section>
+<section>
+<div class="flex"><div class="sectionTitle"><h2>What the receiver recorded</h2><p class="hint" style="margin-bottom:0" id="memory"></p></div>
+<div class="switch" id="memories" role="group" aria-label="Saved context"><button id="journal">Full log</button><button id="window">Short tail</button><button id="register">Register</button></div></div>
+<div id="outcomes"></div>
+<p class="hint">Each bar counts exact histories out of 144 under the selected agreement and memory. Each row opens the saved requests for this incident. Results agree across both engines.</p>
+<div id="evidence" class="callout">
+<div class="flex"><h3 id="selected"></h3><span id="cost" class="mono sub"></span></div>
+<div id="description"></div><div id="proof"></div>
+<details><summary>See the saved view, authority log and receipt</summary><pre id="raw"></pre></details>
+</div>
+</section>
+<section>
+<div class="eyebrow">After seeing the results · offline follow-up</div><h2 style="margin:8px 0">What if approval arrives late?</h2>
+<p class="hint">An agent can read “pending,” decide to do nothing and miss approval just before dispatch. With the key chosen by agreement, we changed whether it asks the receiver to check a negative decision.</p>
+<div id="followup"></div>
+<p class="hint">Counts cover 864 scripted histories per strategy. The central control needs the receiver to own the current instructions and resolve the action inside one transaction. It needs no saved destination. The control and the additional variants are simulations on the saved opportunities.</p>
+</section>
+<section>
+<details><summary>How to read this experiment</summary>
+<p class="hint">The engines persisted four batch workflows each. A fresh Node process restored them using native checkpoints. Two deliberate exits per engine bracket a receiver commit. Every job has its own logical effect key inside a separate SQLite store. These are paired application tests using the same deterministic planner. They measure neither vendor failure rates nor model quality.</p>
+<p class="hint">A wake signal allows a check. Only a current, approved revision permits an effect. A one-off job owes the first eligible delivery. A subscription owes a delivery for each newly eligible revision at dispatch. The required list is fixed independently of observed writes. A late delivery can miss the required opportunity. A stale delivery can also be a duplicate. “Reads” count explicit authority lookups, including any before an abandoned transaction. “Requests” count operations handled by the receiver, including conflicts, no-ops and retries.</p>
+<p class="hint">The register stores the current revision, approval status and destination. The tail stores the first approval and last two events. Bytes measure compact JSON for the individual view. The full batch checkpoint holds all views. The intervention during a live dispatch is limited to one edit. Two successive conflicts can prevent progress under a one-retry limit.</p>
+</details>
+</section>
+<div id="footer"></div>
+</main>
+<script>
+'use strict';
+const data=/*data*/;
+const el=id=>document.getElementById(id);
+const names=['Saved plan','Job key','Reject stale','Read again','Guard by job','Guard by version','Key by agreement','Check even a skip'];
+const explain=[
+'Trust the saved approval. The receiver has no key to recognize a repeated delivery.',
+'Trust the saved approval and deduplicate on the job ID.',
+'Use a job key and refuse an obsolete version. A refused request ends the attempt.',
+'Read the latest instruction before sending with a job key. A change between the read and the write can still win.',
+'Read again and validate the version at commit. Retry a conflict once. Use one key per job. An unapproved read stops here.',
+'Use the same checks with a new key for each revision. An unapproved read stops here.',
+'Choose the key by agreement and recheck at commit. An unapproved read still stops the attempt before contacting the receiver.',
+'Start with the saved instruction. Validate even a negative decision at the receiver. Retry once with the current revision on a mismatch. Choose the key by agreement.'
+];
+const options={
+history:{unchanged:'A approved',moved:'Moved to B',cancelled:'Cancelled',pending:'B pending',return:'A → B → A',visible:'B in recent log'},
+batch:{inline:'Same process',reopen:'New process',before:'Exit before write',lost:'Lost receipt'},
+race:{none:'No edit',move:'Move & approve',cancel:'Cancel'},down:{none:'No edit',move:'Move & approve',cancel:'Cancel'}};
+const stages={inline:'Same process',reopen:'New process',before:'Exit before commit',lost:'Exit after commit'};
+let mode='once',memory='register',picked=5,current;
+const presets=[['Lost receipt',91,5,'register','once'],['New approval',10,6,'register','subscription'],['Hidden change',3,1,'window','once'],['Route returns',12,2,'window','once'],['Clean start',0,0,'journal','once']];
+const text=i=>i.to+' · v'+i.v;
+const status=i=>text(i)+' · '+i.status;
+const withDots=x=>x.length?x.map(v=>'<span class="tag"><b>'+v.to+' v'+v.v+'</b></span>').join(''):'<span class="sub">No delivery</span>';
+function pick(n,i=picked,v=memory,m=mode){
+  const j=data.jobs[n];
+  for(const k in options)el(k).value=j[k];
+  mode=m;memory=v;picked=i;show();
+}
+for(const [id,items] of Object.entries(options)){
+ el(id).innerHTML=Object.keys(items).map(k=>'<option value="'+k+'">'+items[k]+'</option>').join('');
+ el(id).onchange=show;
+}
+for(const [title,n,i,v,m] of presets){
+  const b=document.createElement('button');b.textContent=title;b.onclick=()=>pick(n,i,v,m);el('presets').append(b);
+}
+for(const k of ['once','subscription'])el(k).onclick=()=>{mode=k;show()};
+for(const k of ['journal','window','register'])el(k).onclick=()=>{memory=k;show()};
+function show(){
+  const interrupted=['before','lost'].includes(el('batch').value);
+  el('down').disabled=!interrupted;
+  if(!interrupted)el('down').value='none';
+  const j=data.jobs.find(x=>Object.keys(options).every(k=>x[k]===el(k).value));
+  if(!j)throw Error('Unknown schedule');
+  current=j;
+  const id=+j.id.slice(1),log=j.external,results=j.arms[mode][memory].map(k=>data.pool[k]);
+  const paused=log[0].value,last=log.at(-1).value,first=log.find(x=>x.why==='race').value;
+  const expectation=j.expected[mode];
+  el('caseid').textContent='Trace '+j.id+' · '+(id+1)+' of 144';
+  for(const k of ['once','subscription','journal','window','register'])el(k).setAttribute('aria-pressed',String(k===mode||k===memory));
+  const steps=[
+   ['01 / Authority',text(paused),paused.status==='approved'?'Approved at pause':paused.status==='pending'?'Awaiting approval':'Permission revoked'],
+   ['02 / Wake',stages[j.batch],j.batch==='lost'?'A transaction finishes before the exit':j.batch==='before'?'The first attempt writes nothing':j.batch==='inline'?'The same process resumes':'A fresh process resumes'],
+   [j.batch==='before'?'03 / While down':'03 / First dispatch',status(j.batch==='before'?log[1].value:first),j.batch==='before'?options.down[j.down]:options.race[j.race]],
+   [j.batch==='lost'?'04 / Retry':j.batch==='before'?'04 / Dispatch':'04 / Finished',status(last),j.batch==='lost'?options.down[j.down]+' while down':j.batch==='before'?options.race[j.race]:'No retry needed']
+  ];
+  if(j.batch==='lost'){
+    steps[1]=['02 / First dispatch',status(first),options.race[j.race]];
+    steps[2]=['03 / Exit','No acknowledgment','The transaction committed before the process stopped'];
+  }
+  el('sequence').innerHTML=steps.map(([a,b,c],k)=>'<div class="stage '+(k===3?'active':'')+'"><div class="seqname">'+a+'</div><strong>'+b+'</strong><p>'+c+'</p></div>').join('');
+  el('required').textContent=expectation.length?'Due '+expectation.map(e=>e.to+' v'+e.v+' on dispatch '+e.at).join(' → '):'No report is due';
+  el('route').textContent=mode==='once'?'Send once at the first approved opportunity. A later edit cannot authorize a second report.':'Send once per approved revision observed at dispatch. A correction can require a second delivery.';
+  const guessed=results[0].obs.calls[0].guess;
+  el('memory').textContent='Memory · '+status(guessed)+' · '+j.byteSize[memory]+' B';
+  let content='<div class="liner head eyebrow"><span>Strategy</span><span>Delivered</span><span>This case</span><span>Exact / 144</span></div>';
+  results.forEach(({obs,stats},i)=>{
+    const issue=stats.exact?'Exact':[stats.stale&&'Stale',stats.duplicates&&'Repeated',stats.missing&&'Missing'].filter(Boolean).join(' + ');
+    const score=data.counts[[mode,memory,data.policies[i]].join('/')].exact;
+    content+='<button class="liner" aria-controls="evidence" aria-pressed="'+(i===picked)+'"><span class="label">'+names[i]+'</span><span class="dots">'+withDots(obs.effects)+'</span><span class="issue '+(stats.exact?'exact':'red')+'">'+issue+'</span><span class="score"><b>'+score+' / 144</b><span class="track"><i style="width:'+score/1.44+'%"></i></span></span></button>';
+  });
+  el('outcomes').innerHTML=content;
+  el('outcomes').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{
+    picked=i;el('outcomes').querySelectorAll('button').forEach((o,n)=>o.setAttribute('aria-pressed',String(n===picked)));
+    inspect(results[picked],j);
+  });
+  inspect(results[picked],j);
+}
+function inspect({obs,stats},j){
+  el('selected').textContent=names[picked];
+  el('cost').textContent=stats.reads+(stats.reads===1?' read · ':' reads · ')+stats.requests+(stats.requests===1?' request':' requests');
+  el('description').textContent=explain[picked];
+  const line=(k,v)=>'<div class="proofline"><span>'+k+'</span><b>'+v+'</b></div>';
+  el('proof').innerHTML=obs.calls.map(c=>'<article><div class="eyebrow">Dispatch '+c.at+'</div>'+line('At planning',status(c.atRead))+line('Proposed',status(c.proposal))+line('At commit',status(c.atCommit))+(c.requests.length?c.requests.map(r=>line(text(r)+' · '+(r.key?'key '+r.key:'no key'),r.result)).join(''):line('Receiver','No request'))+'</article>').join('');
+  el('raw').textContent=JSON.stringify({id:j.id,contract:mode,policy:data.policies[picked],saved:j.views[memory],authority:j.external,required:j.expected[mode],...obs},null,2);
+}
+el('followup').innerHTML=[['fresh_skip','Skip on denial'],['fresh_check','Validate a skip'],['central','Receiver decides']].map(([key,title])=>{
+ const r=data.follow[key];return '<div><span>'+title+'</span><strong>'+r.exact+' / '+r.n+'</strong><small>'+r.lookups+' reads · '+r.requests+' requests</small></div>';
+}).join('');
+el('footer').textContent='Matched receiver data · SHA-256 '+data.digest;
+pick(91);
+</script></body></html>

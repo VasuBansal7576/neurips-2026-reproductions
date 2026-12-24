@@ -1,0 +1,40 @@
+ENV/lib/python3.11/site-packages/gradio/workflow.py:1873: UserWarning: gr.Workflow is currently in beta. Its API and UX may change in future releases.
+  warnings.warn(
+6.33.0 ['scoreboard'] 10 16
+342 True ## Best gain · WAV
+## Best gain · WAV
+
+**Key facing box** · 1.61474 nats before · 9,576 tests
+
+| Choice | Action | Observed | After ↓ | Gain ↑ |
+|:---|:---|:---|---:|---:|
+| WAV | Toggle | deposit | 1.56668 | +0.04807 |
+| BALD | Swap | still | 1.62717 | -0.01243 |
+| Log | Right | right | 1.59430 | +0.02044 |
+
+**WAV** sought *still*. The forward model expected *flip* and saw *deposit*.
+
+Both selectors saw 5 distinct goals. The log says **Right**. Each update starts fresh. Negative gain means the label made predictions worse.
+
+**Board 342** · blue key at B1, facing south at C1, red box at C2, red ball at A3. Hand held red box.
+342 False ## Best gain · Log
+196 True ## Best gain · Log
+196 False ## Best gain · Log
+278 True ## Best gain · Log
+278 False ## Best gain · Log
+0 True ## Lowest loss · WAV + BALD + Log
+0 False ## Best gain · BALD
+2735 True ## Lowest loss · WAV + BALD + Log
+2735 False ## Best gain · WAV + BALD
+call_fn failed for imagine: Use a whole number from 0 to 2735.
+Traceback (most recent call last):
+  File "ENV/lib/python3.11/site-packages/gradio/workflow.py", line 1935, in call_fn
+    result = fn(*args)
+             ^^^^^^^^^
+  File "PROJECT/workflow/app.py", line 15, in imagine
+    i=integer(case,0,len(lab.inputs)-1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "PROJECT/workflow/app.py", line 12, in integer
+    raise ValueError(f'Use a whole number from {low} to {high}.')
+ValueError: Use a whole number from 0 to 2735.
+10 graph comparisons, custom move and out-of-bounds rejection passed

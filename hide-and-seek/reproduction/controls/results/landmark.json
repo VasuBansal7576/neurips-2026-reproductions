@@ -1,0 +1,176 @@
+{
+  "draws": 4095,
+  "estimates": {
+    "hide_seek": {
+      "auc": 0.5827540110947118,
+      "bootstrap95": [
+        0.43515302860437516,
+        0.731612475955809
+      ],
+      "equal_task": 0.603222304956516,
+      "shuffle_ge": 31,
+      "shuffle_p": 0.0078125
+    },
+    "safe-last/safe_lstm": {
+      "auc": 0.5750256083199822,
+      "bootstrap95": [
+        0.4446702800118586,
+        0.6871288611207225
+      ],
+      "equal_task": 0.572838909165125,
+      "shuffle_ge": 45,
+      "shuffle_p": 0.01123046875
+    },
+    "safe-last/safe_mlp": {
+      "auc": 0.5866197294512907,
+      "bootstrap95": [
+        0.4441858988929619,
+        0.7297134461520622
+      ],
+      "equal_task": 0.6224948205604866,
+      "shuffle_ge": 11,
+      "shuffle_p": 0.0029296875
+    },
+    "safe_lstm": {
+      "auc": 0.599854922251381,
+      "bootstrap95": [
+        0.49846084934903,
+        0.7022860178954498
+      ],
+      "equal_task": 0.5966211701552931,
+      "shuffle_ge": 4,
+      "shuffle_p": 0.001220703125
+    },
+    "safe_mlp": {
+      "auc": 0.5542620531260675,
+      "bootstrap95": [
+        0.45114470899943,
+        0.6534583711079996
+      ],
+      "equal_task": 0.5629196365810348,
+      "shuffle_ge": 214,
+      "shuffle_p": 0.052490234375
+    },
+    "shared4/safe_lstm": {
+      "auc": 0.4937612256006565,
+      "bootstrap95": [
+        0.40977542296372327,
+        0.5641031906120828
+      ],
+      "equal_task": 0.48418434884898304,
+      "shuffle_ge": 2529,
+      "shuffle_p": 0.61767578125
+    },
+    "shared4/safe_mlp": {
+      "auc": 0.5351356067338354,
+      "bootstrap95": [
+        0.43127107571248197,
+        0.6444606568624637
+      ],
+      "equal_task": 0.5470370803463013,
+      "shuffle_ge": 562,
+      "shuffle_p": 0.137451171875
+    },
+    "uniform": {
+      "auc": 0.5857342963376468,
+      "bootstrap95": [
+        0.4828426696604021,
+        0.6843704194178942
+      ],
+      "equal_task": 0.5814205623008284,
+      "shuffle_ge": 9,
+      "shuffle_p": 0.00244140625
+    }
+  },
+  "gaps": {
+    "safe-last/safe_lstm": {
+      "bootstrap95": [
+        -0.21281482653919867,
+        0.21253484009599238
+      ],
+      "distinct_tasks_higher": 4,
+      "distinct_tasks_tie": 0,
+      "equal_task": 0.030383395791390932,
+      "hns_minus": 0.007728402774729637
+    },
+    "safe-last/safe_mlp": {
+      "bootstrap95": [
+        -0.1917457293520006,
+        0.20932490666515066
+      ],
+      "distinct_tasks_higher": 4,
+      "distinct_tasks_tie": 0,
+      "equal_task": -0.019272515603970586,
+      "hns_minus": -0.0038657183565788955
+    },
+    "safe_lstm": {
+      "bootstrap95": [
+        -0.14169766577896656,
+        0.12193136242304993
+      ],
+      "distinct_tasks_higher": 4,
+      "distinct_tasks_tie": 0,
+      "equal_task": 0.006601134801222819,
+      "hns_minus": -0.01710091115666923
+    },
+    "safe_mlp": {
+      "bootstrap95": [
+        -0.1666641080743486,
+        0.22861627520416417
+      ],
+      "distinct_tasks_higher": 5,
+      "distinct_tasks_tie": 0,
+      "equal_task": 0.04030266837548113,
+      "hns_minus": 0.028491957968644344
+    },
+    "shared4/safe_lstm": {
+      "bootstrap95": [
+        -0.09829033270510608,
+        0.28275763764572115
+      ],
+      "distinct_tasks_higher": 5,
+      "distinct_tasks_tie": 0,
+      "equal_task": 0.11903795610753293,
+      "hns_minus": 0.08899278549405532
+    },
+    "shared4/safe_mlp": {
+      "bootstrap95": [
+        -0.12308031279759686,
+        0.2344381009560424
+      ],
+      "distinct_tasks_higher": 4,
+      "distinct_tasks_tie": 0,
+      "equal_task": 0.05618522461021469,
+      "hns_minus": 0.04761840436087639
+    },
+    "uniform": {
+      "bootstrap95": [
+        -0.14930492928519387,
+        0.14925968848908028
+      ],
+      "distinct_tasks_higher": 4,
+      "distinct_tasks_tie": 0,
+      "equal_task": 0.021801742655687573,
+      "hns_minus": -0.0029802852429350324
+    }
+  },
+  "multiplicities": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1
+  ],
+  "primary": "unseen peak through action 100",
+  "tasks": [
+    0,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+  ]
+}

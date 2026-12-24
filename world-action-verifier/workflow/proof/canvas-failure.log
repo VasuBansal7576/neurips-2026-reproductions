@@ -1,0 +1,208 @@
+ENV/lib/python3.11/site-packages/gradio/workflow.py:1873: UserWarning: gr.Workflow is currently in beta. Its API and UX may change in future releases.
+  warnings.warn(
+inputs [('Board 0–2735 · Try 342, 196 or 278', 342), ('Your move · 0 log, 1 left, 2 right, 3 forward, 4 pick up, 5 drop, 6 toggle, 7 swap', 0), ('Score on new task · key facing box', True)]
+api ## Best gain · WAV 41551
+launch 1300 App
+Workflow
+Forkyard · What can one move teach?
+Board 0–2735 · Try 342, 196 or 278
+Your move · 0 log, 1 left, 2 right, 3 forward, 4 pick up
+['block  svelte-1plpy97 padded hide-container auto-margin', 'row  svelte-7xavid unequal-height', 'column  svelte-siq5d6', 'block  svelte-1plpy97 padded auto-margin', 'block svelte-16ty2ow container', 'block  svelte-1plpy97 padded auto-margin', 'block svelte-16ty2ow container', 'block  svelte-1plpy97 padded auto-margin', 'column  svelte-siq5d6', 'block  svelte-1plpy97 padded auto-margin', 'block  svelte-1plpy97 auto-margin']
+overflow 0
+Traceback (most recent call last):
+  File "ENV/lib/python3.11/site-packages/gradio/workflow.py", line 2196, in wrapper
+    else await anyio.to_thread.run_sync(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/gradio/workflow.py", line 2197, in <lambda>
+    lambda: fn(*args), limiter=self.limiter
+            ^^^^^^^^^
+  File "PROJECT/workflow/app.py", line 20, in uncertainty
+    return dict(case=menu['case'],**lab.choose(menu,'BALD'))
+                     ~~~~^^^^^^^^
+TypeError: string indices must be integers, not 'str'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "ENV/lib/python3.11/site-packages/gradio/queueing.py", line 870, in process_events
+    response = await route_utils.call_process_api(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/gradio/route_utils.py", line 417, in call_process_api
+    output = await app.get_blocks().process_api(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/gradio/blocks.py", line 2698, in process_api
+    result = await self.call_function(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/gradio/blocks.py", line 1961, in call_function
+    prediction = await fn(*processed_input)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/gradio/utils.py", line 1083, in async_wrapper
+    response = await f(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/gradio/workflow.py", line 2201, in wrapper
+    raise gr.Error(str(e)) from e
+gradio.exceptions.Error: "string indices must be integers, not 'str'"
+Traceback (most recent call last):
+  File "ENV/lib/python3.11/site-packages/gradio/workflow.py", line 2196, in wrapper
+    else await anyio.to_thread.run_sync(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/gradio/workflow.py", line 2197, in <lambda>
+    lambda: fn(*args), limiter=self.limiter
+            ^^^^^^^^^
+  File "PROJECT/workflow/app.py", line 18, in wav
+    return dict(case=menu['case'],**lab.choose(menu,'WAV'))
+                     ~~~~^^^^^^^^
+TypeError: string indices must be integers, not 'str'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "ENV/lib/python3.11/site-packages/gradio/queueing.py", line 870, in process_events
+    response = await route_utils.call_process_api(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/gradio/route_utils.py", line 417, in call_process_api
+    output = await app.get_blocks().process_api(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/gradio/blocks.py", line 2698, in process_api
+    result = await self.call_function(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/gradio/blocks.py", line 1961, in call_function
+    prediction = await fn(*processed_input)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/gradio/utils.py", line 1083, in async_wrapper
+    response = await f(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/gradio/workflow.py", line 2201, in wrapper
+    raise gr.Error(str(e)) from e
+gradio.exceptions.Error: "string indices must be integers, not 'str'"
+Traceback (most recent call last):
+  File "ENV/lib/python3.11/site-packages/gradio/workflow.py", line 2196, in wrapper
+    else await anyio.to_thread.run_sync(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/gradio/workflow.py", line 2197, in <lambda>
+    lambda: fn(*args), limiter=self.limiter
+            ^^^^^^^^^
+  File "PROJECT/workflow/app.py", line 23, in alternative
+    return dict(case=menu['case'],action=a-1 if a else menu['recorded'],label='Yours' if a else 'Log')
+                     ~~~~^^^^^^^^
+TypeError: string indices must be integers, not 'str'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "ENV/lib/python3.11/site-packages/gradio/queueing.py", line 870, in process_events
+    response = await route_utils.call_process_api(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/gradio/route_utils.py", line 417, in call_process_api
+    output = await app.get_blocks().process_api(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/gradio/blocks.py", line 2698, in process_api
+    result = await self.call_function(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/gradio/blocks.py", line 1961, in call_function
+    prediction = await fn(*processed_input)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/gradio/utils.py", line 1083, in async_wrapper
+    response = await f(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ENV/lib/python3.11/site-packages/gradio/workflow.py", line 2201, in wrapper
+    raise gr.Error(str(e)) from e
+gradio.exceptions.Error: "string indices must be integers, not 'str'"
+canvas opy
+show more
+Execute L
+observe()
+pick
+json
+json
+out
+"pick" is missing — upstream node "Log or your move" failed
+copy
+show more
+Learn separately · same blind test
+compare()
+left
+json
+right
+json
+other
+json
+challenge
+boolean
+json
+out
+"left" is missing — upstream node "Execute W" failed
+copy
+show more
+Scoreboard
+scoreboard()
+result
+json
+markdown
+out
+"result" is missing — upstream node "Learn separately · same blind test" failed
+copy
+show more
+Start and three futures
+atlas()
+result
+json
+image
+out
+"result" is missing — upstream node "Learn separately · same blind test" failed
+copy
+show more
+Scoreboard
+Waiting for output...
+Start and three futures
+Waiting for output...
+?
+⤢
+−
+65%
++
+Run
+App
+Workflow
+Runs
+·
+Use via API
+·
+Built with Gradio
+·
+Settings
+launch 390 App
+Workflow
+Forkyard · What can one move teach?
+Board 0–2735 · Try 342, 196 or 278
+Your move · 0 log, 1 left, 2 right, 3 forward, 4 pick up
+['block  svelte-1plpy97 padded hide-container auto-margin', 'row  svelte-7xavid unequal-height', 'column  svelte-siq5d6', 'block  svelte-1plpy97 padded auto-margin', 'block svelte-16ty2ow container', 'block  svelte-1plpy97 padded auto-margin', 'block svelte-16ty2ow container', 'block  svelte-1plpy97 padded auto-margin', 'column  svelte-siq5d6', 'block  svelte-1plpy97 padded auto-margin', 'block  svelte-1plpy97 auto-margin']
+overflow 0
+Closing server running on port: 7860

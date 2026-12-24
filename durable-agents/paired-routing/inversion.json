@@ -1,0 +1,1271 @@
+{
+  "cost": [
+    {
+      "b_to_a_token_ratio_rounded": 3.949555,
+      "effort": "low",
+      "repriced_savings_usd_cents": 2557,
+      "savings_usd_cents": 2717,
+      "solve_gap": -3,
+      "worst_rounded_ratio_lower_bound": "7985/2023"
+    },
+    {
+      "b_to_a_token_ratio_rounded": 7.347701,
+      "effort": "medium",
+      "repriced_savings_usd_cents": 1495,
+      "savings_usd_cents": 2124,
+      "solve_gap": -3,
+      "worst_rounded_ratio_lower_bound": "1461/199"
+    },
+    {
+      "b_to_a_token_ratio_rounded": 14.516871,
+      "effort": "high",
+      "repriced_savings_usd_cents": 2850,
+      "savings_usd_cents": 4314,
+      "solve_gap": -3,
+      "worst_rounded_ratio_lower_bound": "18929/1305"
+    }
+  ],
+  "paired": [
+    {
+      "a": 36,
+      "at_80_percent": [
+        "9/5",
+        "9/5"
+      ],
+      "b": 39,
+      "benchmark": "Terminal-Bench 1.1",
+      "n": 80,
+      "p": "0.549",
+      "tables": [
+        {
+          "both": 32,
+          "neither": 37,
+          "only_a": 4,
+          "only_b": 7,
+          "oracle_solves": 43,
+          "sign_fraction": "281/512",
+          "threshold_vs_b": "7/11"
+        }
+      ]
+    },
+    {
+      "a": 171,
+      "at_80_percent": [
+        "-1/5",
+        "383/5"
+      ],
+      "b": 172,
+      "benchmark": "SWE-bench Lite",
+      "n": 300,
+      "p": "1.000",
+      "tables": [
+        {
+          "both": 43,
+          "neither": 0,
+          "only_a": 128,
+          "only_b": 129,
+          "oracle_solves": 300,
+          "sign_fraction": "1",
+          "threshold_vs_b": "129/257"
+        },
+        {
+          "both": 44,
+          "neither": 1,
+          "only_a": 127,
+          "only_b": 128,
+          "oracle_solves": 299,
+          "sign_fraction": "1",
+          "threshold_vs_b": "128/255"
+        },
+        {
+          "both": 45,
+          "neither": 2,
+          "only_a": 126,
+          "only_b": 127,
+          "oracle_solves": 298,
+          "sign_fraction": "1",
+          "threshold_vs_b": "127/253"
+        },
+        {
+          "both": 46,
+          "neither": 3,
+          "only_a": 125,
+          "only_b": 126,
+          "oracle_solves": 297,
+          "sign_fraction": "1",
+          "threshold_vs_b": "126/251"
+        },
+        {
+          "both": 47,
+          "neither": 4,
+          "only_a": 124,
+          "only_b": 125,
+          "oracle_solves": 296,
+          "sign_fraction": "1",
+          "threshold_vs_b": "125/249"
+        },
+        {
+          "both": 48,
+          "neither": 5,
+          "only_a": 123,
+          "only_b": 124,
+          "oracle_solves": 295,
+          "sign_fraction": "1",
+          "threshold_vs_b": "124/247"
+        },
+        {
+          "both": 49,
+          "neither": 6,
+          "only_a": 122,
+          "only_b": 123,
+          "oracle_solves": 294,
+          "sign_fraction": "1",
+          "threshold_vs_b": "123/245"
+        },
+        {
+          "both": 50,
+          "neither": 7,
+          "only_a": 121,
+          "only_b": 122,
+          "oracle_solves": 293,
+          "sign_fraction": "1",
+          "threshold_vs_b": "122/243"
+        },
+        {
+          "both": 51,
+          "neither": 8,
+          "only_a": 120,
+          "only_b": 121,
+          "oracle_solves": 292,
+          "sign_fraction": "1",
+          "threshold_vs_b": "121/241"
+        },
+        {
+          "both": 52,
+          "neither": 9,
+          "only_a": 119,
+          "only_b": 120,
+          "oracle_solves": 291,
+          "sign_fraction": "1",
+          "threshold_vs_b": "120/239"
+        },
+        {
+          "both": 53,
+          "neither": 10,
+          "only_a": 118,
+          "only_b": 119,
+          "oracle_solves": 290,
+          "sign_fraction": "1",
+          "threshold_vs_b": "119/237"
+        },
+        {
+          "both": 54,
+          "neither": 11,
+          "only_a": 117,
+          "only_b": 118,
+          "oracle_solves": 289,
+          "sign_fraction": "1",
+          "threshold_vs_b": "118/235"
+        },
+        {
+          "both": 55,
+          "neither": 12,
+          "only_a": 116,
+          "only_b": 117,
+          "oracle_solves": 288,
+          "sign_fraction": "1",
+          "threshold_vs_b": "117/233"
+        },
+        {
+          "both": 56,
+          "neither": 13,
+          "only_a": 115,
+          "only_b": 116,
+          "oracle_solves": 287,
+          "sign_fraction": "1",
+          "threshold_vs_b": "116/231"
+        },
+        {
+          "both": 57,
+          "neither": 14,
+          "only_a": 114,
+          "only_b": 115,
+          "oracle_solves": 286,
+          "sign_fraction": "1",
+          "threshold_vs_b": "115/229"
+        },
+        {
+          "both": 58,
+          "neither": 15,
+          "only_a": 113,
+          "only_b": 114,
+          "oracle_solves": 285,
+          "sign_fraction": "1",
+          "threshold_vs_b": "114/227"
+        },
+        {
+          "both": 59,
+          "neither": 16,
+          "only_a": 112,
+          "only_b": 113,
+          "oracle_solves": 284,
+          "sign_fraction": "1",
+          "threshold_vs_b": "113/225"
+        },
+        {
+          "both": 60,
+          "neither": 17,
+          "only_a": 111,
+          "only_b": 112,
+          "oracle_solves": 283,
+          "sign_fraction": "1",
+          "threshold_vs_b": "112/223"
+        },
+        {
+          "both": 61,
+          "neither": 18,
+          "only_a": 110,
+          "only_b": 111,
+          "oracle_solves": 282,
+          "sign_fraction": "1",
+          "threshold_vs_b": "111/221"
+        },
+        {
+          "both": 62,
+          "neither": 19,
+          "only_a": 109,
+          "only_b": 110,
+          "oracle_solves": 281,
+          "sign_fraction": "1",
+          "threshold_vs_b": "110/219"
+        },
+        {
+          "both": 63,
+          "neither": 20,
+          "only_a": 108,
+          "only_b": 109,
+          "oracle_solves": 280,
+          "sign_fraction": "1",
+          "threshold_vs_b": "109/217"
+        },
+        {
+          "both": 64,
+          "neither": 21,
+          "only_a": 107,
+          "only_b": 108,
+          "oracle_solves": 279,
+          "sign_fraction": "1",
+          "threshold_vs_b": "108/215"
+        },
+        {
+          "both": 65,
+          "neither": 22,
+          "only_a": 106,
+          "only_b": 107,
+          "oracle_solves": 278,
+          "sign_fraction": "1",
+          "threshold_vs_b": "107/213"
+        },
+        {
+          "both": 66,
+          "neither": 23,
+          "only_a": 105,
+          "only_b": 106,
+          "oracle_solves": 277,
+          "sign_fraction": "1",
+          "threshold_vs_b": "106/211"
+        },
+        {
+          "both": 67,
+          "neither": 24,
+          "only_a": 104,
+          "only_b": 105,
+          "oracle_solves": 276,
+          "sign_fraction": "1",
+          "threshold_vs_b": "105/209"
+        },
+        {
+          "both": 68,
+          "neither": 25,
+          "only_a": 103,
+          "only_b": 104,
+          "oracle_solves": 275,
+          "sign_fraction": "1",
+          "threshold_vs_b": "104/207"
+        },
+        {
+          "both": 69,
+          "neither": 26,
+          "only_a": 102,
+          "only_b": 103,
+          "oracle_solves": 274,
+          "sign_fraction": "1",
+          "threshold_vs_b": "103/205"
+        },
+        {
+          "both": 70,
+          "neither": 27,
+          "only_a": 101,
+          "only_b": 102,
+          "oracle_solves": 273,
+          "sign_fraction": "1",
+          "threshold_vs_b": "102/203"
+        },
+        {
+          "both": 71,
+          "neither": 28,
+          "only_a": 100,
+          "only_b": 101,
+          "oracle_solves": 272,
+          "sign_fraction": "1",
+          "threshold_vs_b": "101/201"
+        },
+        {
+          "both": 72,
+          "neither": 29,
+          "only_a": 99,
+          "only_b": 100,
+          "oracle_solves": 271,
+          "sign_fraction": "1",
+          "threshold_vs_b": "100/199"
+        },
+        {
+          "both": 73,
+          "neither": 30,
+          "only_a": 98,
+          "only_b": 99,
+          "oracle_solves": 270,
+          "sign_fraction": "1",
+          "threshold_vs_b": "99/197"
+        },
+        {
+          "both": 74,
+          "neither": 31,
+          "only_a": 97,
+          "only_b": 98,
+          "oracle_solves": 269,
+          "sign_fraction": "1",
+          "threshold_vs_b": "98/195"
+        },
+        {
+          "both": 75,
+          "neither": 32,
+          "only_a": 96,
+          "only_b": 97,
+          "oracle_solves": 268,
+          "sign_fraction": "1",
+          "threshold_vs_b": "97/193"
+        },
+        {
+          "both": 76,
+          "neither": 33,
+          "only_a": 95,
+          "only_b": 96,
+          "oracle_solves": 267,
+          "sign_fraction": "1",
+          "threshold_vs_b": "96/191"
+        },
+        {
+          "both": 77,
+          "neither": 34,
+          "only_a": 94,
+          "only_b": 95,
+          "oracle_solves": 266,
+          "sign_fraction": "1",
+          "threshold_vs_b": "95/189"
+        },
+        {
+          "both": 78,
+          "neither": 35,
+          "only_a": 93,
+          "only_b": 94,
+          "oracle_solves": 265,
+          "sign_fraction": "1",
+          "threshold_vs_b": "94/187"
+        },
+        {
+          "both": 79,
+          "neither": 36,
+          "only_a": 92,
+          "only_b": 93,
+          "oracle_solves": 264,
+          "sign_fraction": "1",
+          "threshold_vs_b": "93/185"
+        },
+        {
+          "both": 80,
+          "neither": 37,
+          "only_a": 91,
+          "only_b": 92,
+          "oracle_solves": 263,
+          "sign_fraction": "1",
+          "threshold_vs_b": "92/183"
+        },
+        {
+          "both": 81,
+          "neither": 38,
+          "only_a": 90,
+          "only_b": 91,
+          "oracle_solves": 262,
+          "sign_fraction": "1",
+          "threshold_vs_b": "91/181"
+        },
+        {
+          "both": 82,
+          "neither": 39,
+          "only_a": 89,
+          "only_b": 90,
+          "oracle_solves": 261,
+          "sign_fraction": "1",
+          "threshold_vs_b": "90/179"
+        },
+        {
+          "both": 83,
+          "neither": 40,
+          "only_a": 88,
+          "only_b": 89,
+          "oracle_solves": 260,
+          "sign_fraction": "1",
+          "threshold_vs_b": "89/177"
+        },
+        {
+          "both": 84,
+          "neither": 41,
+          "only_a": 87,
+          "only_b": 88,
+          "oracle_solves": 259,
+          "sign_fraction": "1",
+          "threshold_vs_b": "88/175"
+        },
+        {
+          "both": 85,
+          "neither": 42,
+          "only_a": 86,
+          "only_b": 87,
+          "oracle_solves": 258,
+          "sign_fraction": "1",
+          "threshold_vs_b": "87/173"
+        },
+        {
+          "both": 86,
+          "neither": 43,
+          "only_a": 85,
+          "only_b": 86,
+          "oracle_solves": 257,
+          "sign_fraction": "1",
+          "threshold_vs_b": "86/171"
+        },
+        {
+          "both": 87,
+          "neither": 44,
+          "only_a": 84,
+          "only_b": 85,
+          "oracle_solves": 256,
+          "sign_fraction": "1",
+          "threshold_vs_b": "85/169"
+        },
+        {
+          "both": 88,
+          "neither": 45,
+          "only_a": 83,
+          "only_b": 84,
+          "oracle_solves": 255,
+          "sign_fraction": "1",
+          "threshold_vs_b": "84/167"
+        },
+        {
+          "both": 89,
+          "neither": 46,
+          "only_a": 82,
+          "only_b": 83,
+          "oracle_solves": 254,
+          "sign_fraction": "1",
+          "threshold_vs_b": "83/165"
+        },
+        {
+          "both": 90,
+          "neither": 47,
+          "only_a": 81,
+          "only_b": 82,
+          "oracle_solves": 253,
+          "sign_fraction": "1",
+          "threshold_vs_b": "82/163"
+        },
+        {
+          "both": 91,
+          "neither": 48,
+          "only_a": 80,
+          "only_b": 81,
+          "oracle_solves": 252,
+          "sign_fraction": "1",
+          "threshold_vs_b": "81/161"
+        },
+        {
+          "both": 92,
+          "neither": 49,
+          "only_a": 79,
+          "only_b": 80,
+          "oracle_solves": 251,
+          "sign_fraction": "1",
+          "threshold_vs_b": "80/159"
+        },
+        {
+          "both": 93,
+          "neither": 50,
+          "only_a": 78,
+          "only_b": 79,
+          "oracle_solves": 250,
+          "sign_fraction": "1",
+          "threshold_vs_b": "79/157"
+        },
+        {
+          "both": 94,
+          "neither": 51,
+          "only_a": 77,
+          "only_b": 78,
+          "oracle_solves": 249,
+          "sign_fraction": "1",
+          "threshold_vs_b": "78/155"
+        },
+        {
+          "both": 95,
+          "neither": 52,
+          "only_a": 76,
+          "only_b": 77,
+          "oracle_solves": 248,
+          "sign_fraction": "1",
+          "threshold_vs_b": "77/153"
+        },
+        {
+          "both": 96,
+          "neither": 53,
+          "only_a": 75,
+          "only_b": 76,
+          "oracle_solves": 247,
+          "sign_fraction": "1",
+          "threshold_vs_b": "76/151"
+        },
+        {
+          "both": 97,
+          "neither": 54,
+          "only_a": 74,
+          "only_b": 75,
+          "oracle_solves": 246,
+          "sign_fraction": "1",
+          "threshold_vs_b": "75/149"
+        },
+        {
+          "both": 98,
+          "neither": 55,
+          "only_a": 73,
+          "only_b": 74,
+          "oracle_solves": 245,
+          "sign_fraction": "1",
+          "threshold_vs_b": "74/147"
+        },
+        {
+          "both": 99,
+          "neither": 56,
+          "only_a": 72,
+          "only_b": 73,
+          "oracle_solves": 244,
+          "sign_fraction": "1",
+          "threshold_vs_b": "73/145"
+        },
+        {
+          "both": 100,
+          "neither": 57,
+          "only_a": 71,
+          "only_b": 72,
+          "oracle_solves": 243,
+          "sign_fraction": "1",
+          "threshold_vs_b": "72/143"
+        },
+        {
+          "both": 101,
+          "neither": 58,
+          "only_a": 70,
+          "only_b": 71,
+          "oracle_solves": 242,
+          "sign_fraction": "1",
+          "threshold_vs_b": "71/141"
+        },
+        {
+          "both": 102,
+          "neither": 59,
+          "only_a": 69,
+          "only_b": 70,
+          "oracle_solves": 241,
+          "sign_fraction": "1",
+          "threshold_vs_b": "70/139"
+        },
+        {
+          "both": 103,
+          "neither": 60,
+          "only_a": 68,
+          "only_b": 69,
+          "oracle_solves": 240,
+          "sign_fraction": "1",
+          "threshold_vs_b": "69/137"
+        },
+        {
+          "both": 104,
+          "neither": 61,
+          "only_a": 67,
+          "only_b": 68,
+          "oracle_solves": 239,
+          "sign_fraction": "1",
+          "threshold_vs_b": "68/135"
+        },
+        {
+          "both": 105,
+          "neither": 62,
+          "only_a": 66,
+          "only_b": 67,
+          "oracle_solves": 238,
+          "sign_fraction": "1",
+          "threshold_vs_b": "67/133"
+        },
+        {
+          "both": 106,
+          "neither": 63,
+          "only_a": 65,
+          "only_b": 66,
+          "oracle_solves": 237,
+          "sign_fraction": "1",
+          "threshold_vs_b": "66/131"
+        },
+        {
+          "both": 107,
+          "neither": 64,
+          "only_a": 64,
+          "only_b": 65,
+          "oracle_solves": 236,
+          "sign_fraction": "1",
+          "threshold_vs_b": "65/129"
+        },
+        {
+          "both": 108,
+          "neither": 65,
+          "only_a": 63,
+          "only_b": 64,
+          "oracle_solves": 235,
+          "sign_fraction": "1",
+          "threshold_vs_b": "64/127"
+        },
+        {
+          "both": 109,
+          "neither": 66,
+          "only_a": 62,
+          "only_b": 63,
+          "oracle_solves": 234,
+          "sign_fraction": "1",
+          "threshold_vs_b": "63/125"
+        },
+        {
+          "both": 110,
+          "neither": 67,
+          "only_a": 61,
+          "only_b": 62,
+          "oracle_solves": 233,
+          "sign_fraction": "1",
+          "threshold_vs_b": "62/123"
+        },
+        {
+          "both": 111,
+          "neither": 68,
+          "only_a": 60,
+          "only_b": 61,
+          "oracle_solves": 232,
+          "sign_fraction": "1",
+          "threshold_vs_b": "61/121"
+        },
+        {
+          "both": 112,
+          "neither": 69,
+          "only_a": 59,
+          "only_b": 60,
+          "oracle_solves": 231,
+          "sign_fraction": "1",
+          "threshold_vs_b": "60/119"
+        },
+        {
+          "both": 113,
+          "neither": 70,
+          "only_a": 58,
+          "only_b": 59,
+          "oracle_solves": 230,
+          "sign_fraction": "1",
+          "threshold_vs_b": "59/117"
+        },
+        {
+          "both": 114,
+          "neither": 71,
+          "only_a": 57,
+          "only_b": 58,
+          "oracle_solves": 229,
+          "sign_fraction": "1",
+          "threshold_vs_b": "58/115"
+        },
+        {
+          "both": 115,
+          "neither": 72,
+          "only_a": 56,
+          "only_b": 57,
+          "oracle_solves": 228,
+          "sign_fraction": "1",
+          "threshold_vs_b": "57/113"
+        },
+        {
+          "both": 116,
+          "neither": 73,
+          "only_a": 55,
+          "only_b": 56,
+          "oracle_solves": 227,
+          "sign_fraction": "1",
+          "threshold_vs_b": "56/111"
+        },
+        {
+          "both": 117,
+          "neither": 74,
+          "only_a": 54,
+          "only_b": 55,
+          "oracle_solves": 226,
+          "sign_fraction": "1",
+          "threshold_vs_b": "55/109"
+        },
+        {
+          "both": 118,
+          "neither": 75,
+          "only_a": 53,
+          "only_b": 54,
+          "oracle_solves": 225,
+          "sign_fraction": "1",
+          "threshold_vs_b": "54/107"
+        },
+        {
+          "both": 119,
+          "neither": 76,
+          "only_a": 52,
+          "only_b": 53,
+          "oracle_solves": 224,
+          "sign_fraction": "1",
+          "threshold_vs_b": "53/105"
+        },
+        {
+          "both": 120,
+          "neither": 77,
+          "only_a": 51,
+          "only_b": 52,
+          "oracle_solves": 223,
+          "sign_fraction": "1",
+          "threshold_vs_b": "52/103"
+        },
+        {
+          "both": 121,
+          "neither": 78,
+          "only_a": 50,
+          "only_b": 51,
+          "oracle_solves": 222,
+          "sign_fraction": "1",
+          "threshold_vs_b": "51/101"
+        },
+        {
+          "both": 122,
+          "neither": 79,
+          "only_a": 49,
+          "only_b": 50,
+          "oracle_solves": 221,
+          "sign_fraction": "1",
+          "threshold_vs_b": "50/99"
+        },
+        {
+          "both": 123,
+          "neither": 80,
+          "only_a": 48,
+          "only_b": 49,
+          "oracle_solves": 220,
+          "sign_fraction": "1",
+          "threshold_vs_b": "49/97"
+        },
+        {
+          "both": 124,
+          "neither": 81,
+          "only_a": 47,
+          "only_b": 48,
+          "oracle_solves": 219,
+          "sign_fraction": "1",
+          "threshold_vs_b": "48/95"
+        },
+        {
+          "both": 125,
+          "neither": 82,
+          "only_a": 46,
+          "only_b": 47,
+          "oracle_solves": 218,
+          "sign_fraction": "1",
+          "threshold_vs_b": "47/93"
+        },
+        {
+          "both": 126,
+          "neither": 83,
+          "only_a": 45,
+          "only_b": 46,
+          "oracle_solves": 217,
+          "sign_fraction": "1",
+          "threshold_vs_b": "46/91"
+        },
+        {
+          "both": 127,
+          "neither": 84,
+          "only_a": 44,
+          "only_b": 45,
+          "oracle_solves": 216,
+          "sign_fraction": "1",
+          "threshold_vs_b": "45/89"
+        },
+        {
+          "both": 128,
+          "neither": 85,
+          "only_a": 43,
+          "only_b": 44,
+          "oracle_solves": 215,
+          "sign_fraction": "1",
+          "threshold_vs_b": "44/87"
+        },
+        {
+          "both": 129,
+          "neither": 86,
+          "only_a": 42,
+          "only_b": 43,
+          "oracle_solves": 214,
+          "sign_fraction": "1",
+          "threshold_vs_b": "43/85"
+        },
+        {
+          "both": 130,
+          "neither": 87,
+          "only_a": 41,
+          "only_b": 42,
+          "oracle_solves": 213,
+          "sign_fraction": "1",
+          "threshold_vs_b": "42/83"
+        },
+        {
+          "both": 131,
+          "neither": 88,
+          "only_a": 40,
+          "only_b": 41,
+          "oracle_solves": 212,
+          "sign_fraction": "1",
+          "threshold_vs_b": "41/81"
+        },
+        {
+          "both": 132,
+          "neither": 89,
+          "only_a": 39,
+          "only_b": 40,
+          "oracle_solves": 211,
+          "sign_fraction": "1",
+          "threshold_vs_b": "40/79"
+        },
+        {
+          "both": 133,
+          "neither": 90,
+          "only_a": 38,
+          "only_b": 39,
+          "oracle_solves": 210,
+          "sign_fraction": "1",
+          "threshold_vs_b": "39/77"
+        },
+        {
+          "both": 134,
+          "neither": 91,
+          "only_a": 37,
+          "only_b": 38,
+          "oracle_solves": 209,
+          "sign_fraction": "1",
+          "threshold_vs_b": "38/75"
+        },
+        {
+          "both": 135,
+          "neither": 92,
+          "only_a": 36,
+          "only_b": 37,
+          "oracle_solves": 208,
+          "sign_fraction": "1",
+          "threshold_vs_b": "37/73"
+        },
+        {
+          "both": 136,
+          "neither": 93,
+          "only_a": 35,
+          "only_b": 36,
+          "oracle_solves": 207,
+          "sign_fraction": "1",
+          "threshold_vs_b": "36/71"
+        },
+        {
+          "both": 137,
+          "neither": 94,
+          "only_a": 34,
+          "only_b": 35,
+          "oracle_solves": 206,
+          "sign_fraction": "1",
+          "threshold_vs_b": "35/69"
+        },
+        {
+          "both": 138,
+          "neither": 95,
+          "only_a": 33,
+          "only_b": 34,
+          "oracle_solves": 205,
+          "sign_fraction": "1",
+          "threshold_vs_b": "34/67"
+        },
+        {
+          "both": 139,
+          "neither": 96,
+          "only_a": 32,
+          "only_b": 33,
+          "oracle_solves": 204,
+          "sign_fraction": "1",
+          "threshold_vs_b": "33/65"
+        },
+        {
+          "both": 140,
+          "neither": 97,
+          "only_a": 31,
+          "only_b": 32,
+          "oracle_solves": 203,
+          "sign_fraction": "1",
+          "threshold_vs_b": "32/63"
+        },
+        {
+          "both": 141,
+          "neither": 98,
+          "only_a": 30,
+          "only_b": 31,
+          "oracle_solves": 202,
+          "sign_fraction": "1",
+          "threshold_vs_b": "31/61"
+        },
+        {
+          "both": 142,
+          "neither": 99,
+          "only_a": 29,
+          "only_b": 30,
+          "oracle_solves": 201,
+          "sign_fraction": "1",
+          "threshold_vs_b": "30/59"
+        },
+        {
+          "both": 143,
+          "neither": 100,
+          "only_a": 28,
+          "only_b": 29,
+          "oracle_solves": 200,
+          "sign_fraction": "1",
+          "threshold_vs_b": "29/57"
+        },
+        {
+          "both": 144,
+          "neither": 101,
+          "only_a": 27,
+          "only_b": 28,
+          "oracle_solves": 199,
+          "sign_fraction": "1",
+          "threshold_vs_b": "28/55"
+        },
+        {
+          "both": 145,
+          "neither": 102,
+          "only_a": 26,
+          "only_b": 27,
+          "oracle_solves": 198,
+          "sign_fraction": "1",
+          "threshold_vs_b": "27/53"
+        },
+        {
+          "both": 146,
+          "neither": 103,
+          "only_a": 25,
+          "only_b": 26,
+          "oracle_solves": 197,
+          "sign_fraction": "1",
+          "threshold_vs_b": "26/51"
+        },
+        {
+          "both": 147,
+          "neither": 104,
+          "only_a": 24,
+          "only_b": 25,
+          "oracle_solves": 196,
+          "sign_fraction": "1",
+          "threshold_vs_b": "25/49"
+        },
+        {
+          "both": 148,
+          "neither": 105,
+          "only_a": 23,
+          "only_b": 24,
+          "oracle_solves": 195,
+          "sign_fraction": "1",
+          "threshold_vs_b": "24/47"
+        },
+        {
+          "both": 149,
+          "neither": 106,
+          "only_a": 22,
+          "only_b": 23,
+          "oracle_solves": 194,
+          "sign_fraction": "1",
+          "threshold_vs_b": "23/45"
+        },
+        {
+          "both": 150,
+          "neither": 107,
+          "only_a": 21,
+          "only_b": 22,
+          "oracle_solves": 193,
+          "sign_fraction": "1",
+          "threshold_vs_b": "22/43"
+        },
+        {
+          "both": 151,
+          "neither": 108,
+          "only_a": 20,
+          "only_b": 21,
+          "oracle_solves": 192,
+          "sign_fraction": "1",
+          "threshold_vs_b": "21/41"
+        },
+        {
+          "both": 152,
+          "neither": 109,
+          "only_a": 19,
+          "only_b": 20,
+          "oracle_solves": 191,
+          "sign_fraction": "1",
+          "threshold_vs_b": "20/39"
+        },
+        {
+          "both": 153,
+          "neither": 110,
+          "only_a": 18,
+          "only_b": 19,
+          "oracle_solves": 190,
+          "sign_fraction": "1",
+          "threshold_vs_b": "19/37"
+        },
+        {
+          "both": 154,
+          "neither": 111,
+          "only_a": 17,
+          "only_b": 18,
+          "oracle_solves": 189,
+          "sign_fraction": "1",
+          "threshold_vs_b": "18/35"
+        },
+        {
+          "both": 155,
+          "neither": 112,
+          "only_a": 16,
+          "only_b": 17,
+          "oracle_solves": 188,
+          "sign_fraction": "1",
+          "threshold_vs_b": "17/33"
+        },
+        {
+          "both": 156,
+          "neither": 113,
+          "only_a": 15,
+          "only_b": 16,
+          "oracle_solves": 187,
+          "sign_fraction": "1",
+          "threshold_vs_b": "16/31"
+        },
+        {
+          "both": 157,
+          "neither": 114,
+          "only_a": 14,
+          "only_b": 15,
+          "oracle_solves": 186,
+          "sign_fraction": "1",
+          "threshold_vs_b": "15/29"
+        },
+        {
+          "both": 158,
+          "neither": 115,
+          "only_a": 13,
+          "only_b": 14,
+          "oracle_solves": 185,
+          "sign_fraction": "1",
+          "threshold_vs_b": "14/27"
+        },
+        {
+          "both": 159,
+          "neither": 116,
+          "only_a": 12,
+          "only_b": 13,
+          "oracle_solves": 184,
+          "sign_fraction": "1",
+          "threshold_vs_b": "13/25"
+        },
+        {
+          "both": 160,
+          "neither": 117,
+          "only_a": 11,
+          "only_b": 12,
+          "oracle_solves": 183,
+          "sign_fraction": "1",
+          "threshold_vs_b": "12/23"
+        },
+        {
+          "both": 161,
+          "neither": 118,
+          "only_a": 10,
+          "only_b": 11,
+          "oracle_solves": 182,
+          "sign_fraction": "1",
+          "threshold_vs_b": "11/21"
+        },
+        {
+          "both": 162,
+          "neither": 119,
+          "only_a": 9,
+          "only_b": 10,
+          "oracle_solves": 181,
+          "sign_fraction": "1",
+          "threshold_vs_b": "10/19"
+        },
+        {
+          "both": 163,
+          "neither": 120,
+          "only_a": 8,
+          "only_b": 9,
+          "oracle_solves": 180,
+          "sign_fraction": "1",
+          "threshold_vs_b": "9/17"
+        },
+        {
+          "both": 164,
+          "neither": 121,
+          "only_a": 7,
+          "only_b": 8,
+          "oracle_solves": 179,
+          "sign_fraction": "1",
+          "threshold_vs_b": "8/15"
+        },
+        {
+          "both": 165,
+          "neither": 122,
+          "only_a": 6,
+          "only_b": 7,
+          "oracle_solves": 178,
+          "sign_fraction": "1",
+          "threshold_vs_b": "7/13"
+        },
+        {
+          "both": 166,
+          "neither": 123,
+          "only_a": 5,
+          "only_b": 6,
+          "oracle_solves": 177,
+          "sign_fraction": "1",
+          "threshold_vs_b": "6/11"
+        },
+        {
+          "both": 167,
+          "neither": 124,
+          "only_a": 4,
+          "only_b": 5,
+          "oracle_solves": 176,
+          "sign_fraction": "1",
+          "threshold_vs_b": "5/9"
+        },
+        {
+          "both": 168,
+          "neither": 125,
+          "only_a": 3,
+          "only_b": 4,
+          "oracle_solves": 175,
+          "sign_fraction": "1",
+          "threshold_vs_b": "4/7"
+        },
+        {
+          "both": 169,
+          "neither": 126,
+          "only_a": 2,
+          "only_b": 3,
+          "oracle_solves": 174,
+          "sign_fraction": "1",
+          "threshold_vs_b": "3/5"
+        },
+        {
+          "both": 170,
+          "neither": 127,
+          "only_a": 1,
+          "only_b": 2,
+          "oracle_solves": 173,
+          "sign_fraction": "1",
+          "threshold_vs_b": "2/3"
+        },
+        {
+          "both": 171,
+          "neither": 128,
+          "only_a": 0,
+          "only_b": 1,
+          "oracle_solves": 172,
+          "sign_fraction": "1",
+          "threshold_vs_b": "1"
+        }
+      ]
+    },
+    {
+      "a": 122,
+      "at_80_percent": [
+        "4",
+        "4"
+      ],
+      "b": 135,
+      "benchmark": "LongBench v2",
+      "n": 200,
+      "p": "0.041",
+      "tables": [
+        {
+          "both": 111,
+          "neither": 54,
+          "only_a": 11,
+          "only_b": 24,
+          "oracle_solves": 146,
+          "sign_fraction": "87960053/2147483648",
+          "threshold_vs_b": "24/35"
+        }
+      ]
+    },
+    {
+      "a": 24,
+      "at_80_percent": [
+        "-9/5",
+        "-9/5"
+      ],
+      "b": 36,
+      "benchmark": "AppWorld dev",
+      "n": 57,
+      "p": "0.002",
+      "tables": [
+        {
+          "both": 23,
+          "neither": 20,
+          "only_a": 1,
+          "only_b": 13,
+          "oracle_solves": 37,
+          "sign_fraction": "15/8192",
+          "threshold_vs_b": "13/14"
+        }
+      ]
+    }
+  ],
+  "source": "e5d4be68ee3f86c4f42d60cbb553dd1d4fd46de0e88054f939a73c5137cd4321"
+}

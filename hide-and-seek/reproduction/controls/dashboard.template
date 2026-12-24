@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can a robot alarm beat a clock?</title>
+<style>
+*{box-sizing:border-box}
+body{color:var(--foreground,#193445);font:14px/1.48 var(--font-sans,system-ui,sans-serif);margin:0;font-variant-numeric:tabular-nums}
+main{--ink:var(--foreground,#193445);--light:color-mix(in srgb,var(--ink) 72%,transparent);--thin:var(--border,#d1d9dc);--blue:var(--chart-1,#236dc1);--gold:var(--chart-3,#bd6a13);--good:var(--chart-2,#0a8a71);--wash:color-mix(in srgb,var(--ink) 5%,transparent);max-width:780px;margin:auto}
+h2,h3{margin:5px 0;letter-spacing:-.02em;line-height:1.2}h2{font-size:22px}h3{font-size:18px}
+p{margin:7px 0}
+.small,small,footer{font-size:12px;color:var(--light)}
+.section{padding-top:15px;margin-top:15px;border-top:1px solid var(--thin)}
+.label{font-size:12px;letter-spacing:.02em;font-weight:620;color:var(--light)}
+.head{line-height:1.3;display:flex;align-items:baseline;gap:8px;justify-content:space-between;flex-wrap:wrap}
+.range{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-top:9px}
+input{cursor:pointer;accent-color:var(--blue);width:100%;min-width:30px}
+input:focus-visible,select:focus-visible{outline:2px solid var(--ring,#166bc6);outline-offset:3px}
+.range b{min-width:max-content;font-size:13px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:16px 0 6px}
+.facts div{display:flex;flex-direction:column}
+.facts b{font-size:clamp(18px,4vw,26px);font-weight:600;line-height:1.2}
+.facts span{font-size:12px;color:var(--light)}
+.menu{display:grid;grid-template-columns:2fr 1.1fr .8fr;gap:12px;margin:11px 0}
+label{font-size:12px;color:var(--light);display:flex;flex-direction:column;gap:5px;min-width:0}
+select{font:inherit;font-size:14px;max-width:100%;color:var(--ink);padding:7px 2px;background:var(--background,white);border-radius:6px;border:1px solid var(--thin)}
+.row{display:grid;grid-template-columns:155px 1fr 57px;align-items:center;gap:6px;font-size:13px;margin:7px 0}
+.row b{text-align:right}.row i{display:block;border-radius:4px;height:13px}
+.track{border-radius:4px;background:color-mix(in srgb,var(--ink) 9%,transparent)}
+figure{margin:12px 0;padding:16px;background:var(--wash);border-radius:var(--radius,10px)}
+figcaption{font-size:12px;color:var(--light);margin-bottom:8px}
+#decision{margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:13px}
+td,th{text-align:right;padding:6px 0;border-bottom:1px solid var(--thin)}
+td:first-child,th:first-child{text-align:left}
+#ruler{position:relative;background:var(--wash);height:12px;border-radius:3px;margin:13px 0 4px}
+#ruler i{display:block;position:absolute;top:0;right:0;bottom:0;background:var(--good);border-radius:0 3px 3px 0}
+#ruler b{position:absolute;top:-3px;bottom:-3px;width:3px;background:var(--ink);border-radius:2px}
+details{margin:9px 0}summary{cursor:pointer;color:var(--blue);font-weight:600;font-size:13px}
+#scores td:last-child{font-variant-numeric:tabular-nums}
+#scores .center{display:inline-block;vertical-align:middle;width:76px;position:relative;height:12px;box-shadow:inset 0 0 0 1px var(--thin);border-radius:3px}
+#scores .center:before{content:"";position:absolute;top:-2px;height:16px;left:50%;background:var(--ink);width:1px}
+#scores .center b{display:block;position:absolute;top:1px;height:10px}
+#scores .pct{display:inline-block;min-width:57px;text-align:right}
+@media(max-width:395px){#scores .center{width:53px}#scores .pct{min-width:49px}}
+footer{display:flex;gap:15px;flex-wrap:wrap;margin-top:13px}
+a{color:inherit;text-underline-offset:3px}
+@media(max-width:530px){.menu{grid-template-columns:1.2fr 1fr}.menu label:first-child{grid-column:1/-1}.row{grid-template-columns:125px 1fr 46px;font-size:12px;gap:4px}table{font-size:12px}.facts{gap:6px}.facts span{font-size:11px}h2{font-size:20px}}
+</style>
+<main>
+<div class="head"><h2>How much warning do you need?</h2><span class="label">5,000 records · 10 related panels</span></div>
+<p>Every failed attempt ran until move 520. Sound an alarm if the robot is still working at a chosen move. How many successful attempts would trigger a false alarm?</p>
+<div class="range"><b>Deadline</b><input type="range" aria-label="Warning before time limit" min="0" max="4" step="1" id="lead" value="3"><b>200 moves early</b></div>
+<div class="facts" aria-live="polite"><div><b id="warning"></b><span>moves before timeout</span></div><div><b id="errors"></b><span>false alarms on successes</span></div><div><b id="bal"></b><span>balanced accuracy</span></div></div>
+<div id="ruler"><i></i><b></b></div>
+<div class="head small"><span id="trigger"></span><span>Timeout at 520</span></div>
+<p class="small" id="first"></p>
+<section class="section">
+<div class="head"><h3>Can a learned warning do better?</h3><span class="label">Training study · one 500-episode panel</span></div>
+<div class="menu">
+<label>Alarm<select id="detector"></select></label>
+<label>Test tasks<select id="role"><option value="unseen">Unseen</option><option value="seen">Seen</option></select></label>
+<label>Calibration α<select id="alpha"><option>0.15</option><option selected>0.20</option><option>0.25</option></select></label>
+</div>
+<p class="small" id="edge" hidden>SAFE LSTM with shared inputs had zero calibration spread at some positions in the second split. Treat that comparison cautiously.</p>
+<figure>
+<figcaption id="title"></figcaption><div id="bars"></div>
+<div id="decision" aria-live="polite"></div>
+</figure>
+<table aria-label="Paired comparisons by data split">
+<thead><tr><th>Split</th><th>False alarms</th><th>Timely hits</th><th>Timer limit</th></tr></thead>
+<tbody id="columns"></tbody>
+</table>
+<p class="small">The timer limits use hindsight and allow the same expected number of false alarms as the chosen detector. A task-aware timer can additionally choose when to warn by task. The calibrated timer uses only successful calibration lengths and has its own error rate. We average over three overlapping splits.</p>
+</section>
+<section class="section" id="prefix"><h3>Freeze both robots at move 100</h3><p id="ranking"></p><p class="small" id="scope"></p>
+<details id="examples"><summary>Check each task at move 100</summary>
+<p class="small">Pair every failure with every success on the same task in each split. The black line marks a tie with the timer. Scores to the left mean successful attempts tended to look riskier. Repeated tasks in different splits can involve the same trajectories.</p>
+<table aria-label="Pairwise comparisons with the same task and clock"><thead>
+<tr><th>Split</th><th>Task ID</th><th>Pairs</th><th>Ranked correctly</th></tr></thead><tbody id="scores"></tbody></table>
+<p id="range" class="small"></p></details></section>
+@@LINKS@@
+</main>
+<script>
+'use strict';
+const data=@@DATA@@;
+const names={'hide_seek':'Hide-and-Seek','uniform':'Same network, uniform labels','safe_lstm':'SAFE LSTM','safe_mlp':'SAFE MLP','shared4/safe_lstm':'SAFE LSTM · shared input','shared4/safe_mlp':'SAFE MLP · shared input','safe-last/safe_lstm':'SAFE LSTM · last-labelled','safe-last/safe_mlp':'SAFE MLP · last-labelled'};
+const $=key=>document.getElementById(key), pct=x=>(100*x).toFixed(1)+'%', avg=a=>a.reduce((x,y)=>x+y,0)/a.length;
+function bar(label,x,color){
+ const row=document.createElement('div'),n=document.createElement('span'),track=document.createElement('span'),b=document.createElement('i'),v=document.createElement('b');
+ row.className='row';track.className='track';n.textContent=label;v.textContent=pct(x);
+ b.style.background='var(--'+color+')';b.style.width=(100*x)+'%';track.append(b);row.append(n,track,v);$('bars').append(row);
+}
+function update(){
+ const j=Number($('lead').value),l=data.lead[j],t=520-l,[F,S,fp,bal,twa]=data.pooled[t];
+ $('lead').setAttribute('aria-valuetext',l+' moves before timeout');
+ $('warning').textContent=l;$('errors').textContent=fp+' / '+S.toLocaleString('en-US');$('bal').textContent=(100*bal).toFixed(2)+'%';
+ $('trigger').textContent='Alarm at move '+t;
+ $('ruler').children[0].style.width=(100*l/520)+'%';$('ruler').children[1].style.right=(100*l/520)+'%';
+ $('first').textContent='All '+F.toLocaleString('en-US')+' failures caught. '+(l?'The remaining moves measure time until timeout. They do not identify when the robot first made a mistake.':'No time left to intervene. The time-weighted score falls to '+twa.toFixed(3)+'.');
+ const m=$('detector').value,r=$('role').value,a=$('alpha').value;
+ $('edge').hidden=m!=='shared4/safe_lstm';
+ const panels=k=>[0,1,2].map(p=>data.panels[[r,a,k,p].join('|')]);
+ const rows=panels(m),c=panels('cal_timer');
+ const values=[0,1,2,3,4].map(z=>avg(rows.map(x=>x[2][j][z])));
+ $('title').textContent='Share of failures caught with at least '+l+' moves left';
+ $('bars').replaceChildren();bar('Learned detector',values[0],'blue');bar('Shared timer limit',values[2],'gold');bar('Task timer limit',values[4],'gold');bar('Calibrated timer',avg(c.map(x=>x[2][j][0])),'good');
+ const diff=(values[0]-values[2])*100;
+ $('decision').textContent=(Math.abs(diff)<.05?'Tied with the shared timer limit.':Math.abs(diff).toFixed(1)+' percentage points '+(diff>0?'above':'below')+' the shared timer limit.')+' The calibrated timer flagged '+pct(avg(c.map(x=>x[0][2]/x[0][1])))+' of successes.';
+ $('columns').replaceChildren();
+ rows.forEach(([counts,metrics,leads],p)=>{
+   const row=document.createElement('tr'),[f,s,b]=counts;
+   for(const text of [String(p+1),b+' / '+s,Math.round(f*leads[j][0])+' / '+f,pct(leads[j][2])]){
+     const x=document.createElement('td');x.textContent=text;row.append(x);
+   }
+   $('columns').append(row);
+ });
+ const value=data.ranks[r+'|100|peak'][m];
+ $('ranking').textContent=names[m]+' ranked the eventual failure higher in '+pct(value)+' of matched comparisons, counting ties as half. A timer must tie at 50% because the task and elapsed time are identical.';
+ $('scores').replaceChildren();
+ const aucs=[];
+ for(const [p,task,f,s,counts] of data.votes[r]){
+   const pairs=f*s,q=counts[m]/(2*pairs);aucs.push(q);
+   const tr=document.createElement('tr');
+   for(const v of [p+1,task,pairs]){
+     const c=document.createElement('td');c.textContent=v;tr.append(c);
+   }
+   const item=document.createElement('td'),scale=document.createElement('span'),fill=document.createElement('b'),result=document.createElement('span');
+   scale.className='center';scale.setAttribute('aria-hidden','true');
+   fill.style.left=(100*Math.min(.5,q))+'%';fill.style.width=(100*Math.abs(.5-q))+'%';fill.style.background=q<.5?'var(--gold)':'var(--blue)';
+   scale.append(fill);result.className='pct';result.textContent=pct(q);item.append(scale,result);tr.append(item);$('scores').append(tr);
+ }
+ $('range').textContent=aucs.filter(z=>z>.5).length+' of '+aucs.length+' task and split combinations beat the timer. Scores range from '+pct(Math.min(...aucs))+' to '+pct(Math.max(...aucs))+'. Each combination contributes equally, regardless of its number of pairs.';
+ const extra=r==='unseen'?' Seven different tasks appear in nine held-out slots. The descriptive 95% interval is '+data.estimates[m].bootstrap95.map(pct).join(' to ')+'.':' Seen tasks have separate training and evaluation examples.';
+ $('scope').textContent='Highest score observed through move 100, then equal weight per task and split. This ranking does not depend on α or the warning slider.'+extra+' The original paper’s precise rollouts remain unavailable.';
+}
+for(const m of data.methods)$('detector').add(new Option(names[m],m));
+for(const id of ['detector','role','alpha'])$(id).addEventListener('change',update);
+$('lead').addEventListener('input',update);
+update();
+</script>
+</html>

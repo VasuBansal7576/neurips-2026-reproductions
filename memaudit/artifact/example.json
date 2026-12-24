@@ -1,0 +1,13 @@
+{
+  "base": {"weekly":"old-folder", "digest":"old-channel", "backup":"archive"},
+  "events": [
+    {"key":"weekly","version":1,"route":"new-folder"},
+    {"key":"digest","version":1,"route":null},
+    "tick",
+    {"key":"index","version":1,"route":"search"},
+    {"key":"audit","version":1,"route":"log"},
+    "tick",
+    {"key":"backup","version":1,"route":"vault"},
+    "tick"
+  ]
+}

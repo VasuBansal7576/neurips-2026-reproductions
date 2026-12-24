@@ -1,0 +1,13 @@
+byte-identical long.jsonl
+byte-identical test.csv.gz
+byte-identical test.jsonl
+byte-identical dev_means.csv
+byte-identical example-report.json
+byte-identical snapshot-report.json
+byte-identical dev.jsonl
+byte-identical dev.csv.gz
+byte-identical test_means.csv
+byte-identical long.csv.gz
+byte-identical long_summary.json
+Result sign counts relabeled positive/negative. Reduced failure identical.
+All estimates, raw measurements, bootstrap endpoints and comparison data unchanged.

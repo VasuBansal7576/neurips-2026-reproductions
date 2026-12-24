@@ -1,0 +1,84 @@
+2026-12-12T00:24:19Z reference/abslatest https://arxiv.org/abs/2605.13063 200 44187
+d84a2ade44c3a6b5d4a6d9310bf60cdaa551c21b547ef2687b0a218f8a8ebe07  reference/abslatest
+2026-12-12T00:24:19Z reference/paper.pdf https://arxiv.org/pdf/2605.13063v1 200 5770770
+858b3b40574e1f10ed83399e574eb63e236a6a94b7075f13bc9937eb3946168c  reference/paper.pdf
+2026-12-12T00:24:24Z reference/paper.html https://arxiv.org/html/2605.13063v1 200 1489862
+99b8599f01b3898f882f17d63e3952f9618e8820d47354669a7722e295b9e118  reference/paper.html
+2026-12-12T00:24:24Z reference/rules.html https://huggingface.co/Neurips-2026-MLIntern-Repro 200 601308
+66c6af011c07f730d331230a778d23795b58221da196710d79ffb13511800b0d  reference/rules.html
+2026-12-12T00:24:25Z reference/form.md https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/neurips26-submission-form/raw/main/README.md 200 5635
+3377edf865024a98a5375a67f0cf7d3fc97d3a9cc2362dfa9338396feda5dc0b  reference/form.md
+2026-12-12T00:24:25Z reference/index.html https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/raw/main/index.html 200 64066
+c0e726050a127eccc37e7a180514e0572d540895aaa380ac69e8df2a17c57814  reference/index.html
+2026-12-12T00:24:26Z reference/card.json https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/raw/main/data/p/2605.13063.json 200 2362
+3373713bb4268855ead769b6540687fc8ebb4eb2c4567e4ef02136015aec302c  reference/card.json
+2026-12-12T00:25:09Z reference/author.json https://api.github.com/users/ehsanaghazadeh/repos?per_page=100 200 226664
+a4b32b318dc0a7b7b5a67ac90921d56195885dbd799b2f36a26e6c3860e6b6bf  reference/author.json
+2026-12-12T00:25:10Z reference/gh-search.json https://api.github.com/search/repositories?q=%22ergodic%20trajectory%20design%22 200 73
+08c082fdf7ca87ba911a2aabb0f0cf2d3e482a6feeaac9713e4578c20b2600b2  reference/gh-search.json
+2026-12-12T00:25:24Z reference/ergodic-pushforward.tree https://api.github.com/repos/EhsanAghazadeh/ergodic-pushforward/git/trees/main?recursive=1 200 8783
+96876c4a108074fe08e2cea2a238b6cc9e129f7a6a11b761ddc8bed3aad21714  reference/ergodic-pushforward.tree
+2026-12-12T00:25:25Z reference/uav_ot_cfm.tree https://api.github.com/repos/EhsanAghazadeh/uav_ot_cfm/git/trees/main?recursive=1 200 34453
+19fbb7f7986965cba705d5e32d8f115d576c721fbbae16a115ddc4f0a0a425c9  reference/uav_ot_cfm.tree
+2026-12-12T00:26:22Z reference/telecom.json https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/EGZHFV 200 50676
+bf4de142eeae9589701b73511296c15d1aea724c02ac8d09c8f6f11f0ce3c747  reference/telecom.json
+2026-12-12T00:26:23Z reference/cfm-head.json https://api.github.com/repos/EhsanAghazadeh/uav_ot_cfm/commits/main 200 8559
+07301a8c211b798ccf41411a7c96d4f9d8a3eb0b9517ba3081689ef5258eeb3b  reference/cfm-head.json
+2026-12-12T00:26:24Z reference/activity-history.json https://api.github.com/repos/EhsanAghazadeh/uav_ot_cfm/commits?path=data/milano_grid_corrected.npy 200 4192
+0d5509fbbfeb70beedf6a9d85c231fea24cb9a12cfaeea76a4f680ff4535d95b  reference/activity-history.json
+2026-12-12T00:26:45Z reference/history.json https://api.github.com/repos/EhsanAghazadeh/uav_ot_cfm/commits?per_page=100 200 274291
+b1a464ae2e64a614747d34191b27ae55c3037e3b7986e1f843d233b4766f1ca6  reference/history.json
+2026-12-12T00:26:46Z reference/orig.tree https://api.github.com/repos/EhsanAghazadeh/uav_ot_cfm/git/trees/0a70dfed6f1311bbe69b1f8df00272675ecb93fa?recursive=1 200 5892
+8af81e344bb7a43fbbc11bc59c9949aa49a34816bf936b7e575f03c34d268d52  reference/orig.tree
+2026-12-12T00:27:32Z reference/may.tree https://api.github.com/repos/EhsanAghazadeh/uav_ot_cfm/git/trees/4a6ee5d68d3993d9d15fda465d119e6c36dad01d?recursive=1 200 20537
+202a837638cfebeff343e1ceec80678a953978175f3e738b702207d5ac8f4768  reference/may.tree
+2026-12-12T00:28:28Z reference/base-hist.json https://api.github.com/repos/EhsanAghazadeh/uav_ot_cfm/commits?path=scripts/run_baselines_nfz_masked.sh 200 33926
+7341822eb4fb36bfacbd476bb83e0c99735c764226672f20001f2f4f5b47c6f4  reference/base-hist.json
+2026-12-12T00:28:36Z reference/prefs-data.json https://huggingface.co/api/datasets?search=telecom%20italia&limit=30 200 2
+4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945  reference/prefs-data.json
+2026-12-12T00:34:54Z reference/ref9.json https://api.crossref.org/works/10.1109/LCOMM.2025.3629065 200 5603
+4c39e7555992b35a26600154fe24276af25b40abc3b3176b48ac5c780b2c0282  reference/ref9.json
+2026-12-12T00:34:55Z reference/rules-checks.py https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/neurips26-submission-form/raw/main/checks.py 200 31330
+a931c098b06f4669d8749179f8ebe8606576c37bbc73258ba389fb26fd7d6924  reference/rules-checks.py
+2026-12-12T00:35:07Z reference/milan-figshare.json https://api.figshare.com/v2/articles?resource_doi=10.1038/sdata.2015.55 200 2
+4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945  reference/milan-figshare.json
+2026-12-12T00:35:09Z reference/hf-milan.json https://huggingface.co/api/datasets?search=milan&limit=250 200 58225
+cd88296c73b23bde96f667428db1fc0ac8e5f2c321f8df5ed8647740149d68a3  reference/hf-milan.json
+2026-12-12T00:35:09Z reference/datacite.json https://api.datacite.org/dois?query=%22telecom%20italia%22%20AND%20milan&page%5Bsize%5D=45 200 151758
+a1d0ae4cb76a0d1ee63ab9fb689f21edf9e1d69fe9e18d4ea79a1fba0130e1a5  reference/datacite.json
+2026-12-12T00:35:22Z reference/warp-pre-may.py https://raw.githubusercontent.com/EhsanAghazadeh/uav_ot_cfm/400b5add4eb10c898e1008a6dcdc559c0b6d8f79/milano_baselines.py 200 26762
+7f334a63dc220aa948cc3dbdd7dbcbffe2d1ba0ae8be267b7b04bb0fe2d0fb8b  reference/warp-pre-may.py
+2026-12-12T00:35:22Z reference/24942454.json https://zenodo.org/api/records/24942454 200 4900
+1c06a592dbdb4333b365608fbeecf89f715192673bff09fa2b4bf6fbe18a943a  reference/24942454.json
+2026-12-12T00:35:23Z reference/24781986.json https://zenodo.org/api/records/24781986 200 4386
+f85560af5323b194e44296d8701e7ad94d92e30c37f27fa5bf05256577d498c2  reference/24781986.json
+2026-12-12T00:35:24Z reference/22721975.json https://zenodo.org/api/records/22721975 200 28630
+254b666a79bcd5b9bb83f6b630b2028a586a35c63142841b3e9edaebefe6920e  reference/22721975.json
+2026-12-12T00:35:34Z reference/milan-replication-readme.md https://zenodo.org/records/24942454/files/README.md?download=1 200 5510
+31054243f23f913a139d10ee2217fd842c76d216f2eb5e7c6bae3a1e4e2c2810  reference/milan-replication-readme.md
+2026-12-12T00:35:52Z reference/cesnet-digests.txt https://zenodo.org/records/22721975/files/SHA256SUMS.txt?download=1 200 6085
+ceafb34b37a1ac80cea709f0346dc0763a24fd40327031d01a48db5f4cd2d0a7  reference/cesnet-digests.txt
+2026-12-12T00:36:32Z reference/milan-source.zip https://zenodo.org/records/24942454/files/code.zip?download=1 200 4127393
+1db88d30dff601cc29c773a2d89bf1628193c998ccbdf87729b46c23edb6dc67  reference/milan-source.zip
+2026-12-12T00:36:42Z reference/kaggle-milan.json https://www.kaggle.com/api/v1/datasets/list?search=mobile%20phone%20activity%20in%20milan 200 11139
+16b91a5a339eb33a62b34b758778e7a9b6956342517cc8ac2dd74ef37c63cd98  reference/kaggle-milan.json
+2026-12-12T00:36:49Z reference/marcodena-meta.json https://www.kaggle.com/api/v1/datasets/view/marcodena/mobile-phone-activity 200 15000
+a4456c22470574ec9a64db0a864c31541ec328402d4faf2bdee21cb8f1ff49e6  reference/marcodena-meta.json
+2026-12-12T00:36:50Z reference/marcodena-files.json https://www.kaggle.com/api/v1/datasets/list/marcodena/mobile-phone-activity?pageSize=150 200 6280
+ea23c24b67791ae3d45807eb23d85f6c8ba48dce4e5edf40b380146ab2ee50ee  reference/marcodena-files.json
+2026-12-12T00:36:50Z reference/freckled-meta.json https://www.kaggle.com/api/v1/datasets/view/freckled/telecom 200 5076
+dc2e7a46421533b0a33d30a2c2f8ea3d5a567fe75b9967120126ca5ce39c080d  reference/freckled-meta.json
+2026-12-12T00:36:51Z reference/freckled-files.json https://www.kaggle.com/api/v1/datasets/list/freckled/telecom?pageSize=150 200 748
+89fc3963ea25292c23b9e278d26b9e83abefcafdfc876ed5ff0f3c678908d592  reference/freckled-files.json
+2026-12-12T00:43:08Z reference/kaggle-telecom%20italia.json https://www.kaggle.com/api/v1/datasets/list?search=telecom%20italia 200 25115
+ed37de80303aff1b7efbd2efdf4d40120df4db4046c3c16c06cd3756ad46e603  reference/kaggle-telecom%20italia.json
+2026-12-12T00:43:09Z reference/kaggle-milan%20CDR.json https://www.kaggle.com/api/v1/datasets/list?search=milan%20CDR 200 3761
+4b8484bacf0d9e72cd876628d7028aad237e92c8a0d2b62148d81712909b5c9a  reference/kaggle-milan%20CDR.json
+2026-12-12T00:43:10Z reference/kaggle-sms%20milan.json https://www.kaggle.com/api/v1/datasets/list?search=sms%20milan 200 16763
+1f6df805f6e7155613a851db28a3e9507544bede9cba9621a97220cc3614fd0b  reference/kaggle-sms%20milan.json
+2026-12-12T00:43:23Z reference/dkg-view.json https://www.kaggle.com/api/v1/datasets/view/dkgmgo/telecom-italia-milan 200 4282
+757071e28e628f2229200a59b117b11e9b0cc521a1dbb7eea25c375a80c5aad1  reference/dkg-view.json
+2026-12-12T00:43:23Z reference/dkg-files.json https://www.kaggle.com/api/v1/datasets/list/dkgmgo/telecom-italia-milan?pageSize=150 200 24132
+d3cad5cf2f98f4e6816a61593c40c68a2e64290af201b45af32785c730b4fbf7  reference/dkg-files.json
+2026-12-12T00:46:10Z reference/plot_all_methods.py https://raw.githubusercontent.com/EhsanAghazadeh/uav_ot_cfm/c3f104b2c6dd0ce262f0a01da4b6b843f0716124/plotting/plot_all_methods.py 200 5384
+ba18050e383b6e33cc13a64d082753d902669bf791bebd72e8b2c28bc7183867  reference/plot_all_methods.py

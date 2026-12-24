@@ -1,0 +1,20 @@
+runtime {"@libsql/client":"0.18.0","@mastra/core":"1.89.0","@mastra/libsql":"1.34.0","engine":"mastra","libsql":"0.5.29","node":"v26.13.0","python":"3.12.12","sqlite":"3.50.4","zod":"4.6.7"}
+mastra plain prefix before {"after":null,"attempts":0,"before":{},"cut":"before","effects":0,"exit":-9,"intent":1,"phase":"start","reply":null,"stored":["1"],"tick":1}
+mastra plain prefix after {"after":null,"attempts":1,"before":{},"cut":"after","effects":1,"exit":-9,"intent":1,"phase":"start","reply":null,"stored":["1"],"tick":1}
+mastra plain prefix none {"after":{"1":{"native":{"activeStepsPath":{},"status":"success"},"prepared":1,"reply":{"attempt":1,"receipt":1,"status":"committed"},"v":1}},"attempts":1,"before":{},"cut":"none","effects":1,"exit":0,"intent":1,"phase":"start","reply":{"attempt":1,"receipt":1,"status":"committed"},"stored":["1"],"tick":1}
+mastra plain clean effects [1] a3e90216aebb49984537656854414290aab7f85ebe8d7bbb5b5fabacae4fed9d
+mastra plain before_keep effects [1] c1d63595bf53e891641a2449cb251def49309d509e9706b9ba8e1e67e6e50367
+mastra plain before_old effects [1, 2] ca2e579f1a1ce33256fd7599d914f12475fd06adce9d552ee51f2531eb8e1ff9
+mastra plain before_new effects [2, 1] bd3a4830ce4d123d343f72b1ceaff01f06c8218945c05dd935e4115918d118bf
+mastra plain before_restore effects [2, 1] 404ec14ef2649964f93b89f1b51bdbf945afe8064c53f2a5cefecff61371003d
+mastra plain before_revoke effects [1] 0a043b8dc45f988c8cbf6b0a7b9bd8d15a3ad433f339653727b7fa122c634604
+mastra plain after_keep effects [1, 1] d8fe6d1fbd0d566bfa74a7f4ea1968e4809b6f8d194b78b18697bc4312fec9ef
+mastra plain after_old effects [1, 1, 2] 4c06f476e2434272ea6583fa22064cab2e465a99a2686cdf34f08ab4420a1a30
+mastra plain after_new effects [1, 2, 1] 34f8ce2b74cd083cf852469a192be6beaa022619af899b12615320488edfbd0a
+mastra plain after_restore effects [1, 2, 1] 3dbcd12928007643e126414ed6ebb7603c3b19257eb7b89a51a8e0a1f6c9d8a2
+mastra plain after_revoke effects [1, 1] 09c6d3b33eb75a959558c5781ebd45bf4a9c921c39ce3a3f834207cbb14b8a63
+mastra plain scarce_retry effects [1] f65bee7c889164c07ab6a745564f1c401e972ea7022839284a56516c3e6ddea4
+mastra plain scarce_current effects [2] abf3c04614f0dc2225d344361f8c5f2707bbb8dc2997d82b07638264c26276ff
+real 42.12
+user 24.29
+sys 4.65

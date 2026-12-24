@@ -1,0 +1,8 @@
+v26.13.0
+PASS engineering fixtures, discarded support, orientation, internal edges and disc equality
+PASS 30 cross-language checks covering six primary paths, two secondary rescorings and all planner/scorer combinations
+Prepared 10 assets. Three fitted maps, two fixed planners, one scoring field.
+Independent measured values prepared. Read before writing the interpretation.
+ 5186607 reproduction/site/data.js
+ 1306590 explainer/site/data.js
+ 6493197 total

@@ -1,0 +1,62 @@
+{
+  "cut": "after",
+  "logical": [
+    {
+      "attempts": 1,
+      "code": 87,
+      "commits": 1,
+      "exit_at": "after",
+      "phase": "submit"
+    },
+    {
+      "attempts": 2,
+      "code": 0,
+      "commits": 1,
+      "pending": [
+        "dispatch"
+      ],
+      "phase": "resume",
+      "reply": {
+        "applied": 1,
+        "attempt": 2,
+        "receipt": 1,
+        "request": 1,
+        "status": "reused"
+      }
+    }
+  ],
+  "mode": "slot",
+  "order": "unchanged",
+  "receiver": {
+    "attempts": [
+      {
+        "active": 1,
+        "id": 1,
+        "receipt": 1,
+        "status": "committed",
+        "v": 1
+      },
+      {
+        "active": 1,
+        "id": 2,
+        "receipt": 1,
+        "status": "reused",
+        "v": 1
+      }
+    ],
+    "effects": [
+      {
+        "active": 1,
+        "id": 1,
+        "token": "report",
+        "v": 1
+      }
+    ],
+    "instructions": [
+      {
+        "after_attempt": 0,
+        "v": 1
+      }
+    ]
+  }
+}

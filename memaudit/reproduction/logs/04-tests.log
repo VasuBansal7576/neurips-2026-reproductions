@@ -1,0 +1,10 @@
+test_clipping (test_model.Verification.test_clipping) ... ok
+test_corruption (test_model.Verification.test_corruption) ... ok
+test_independent_product (test_model.Verification.test_independent_product) ... ok
+test_orders (test_model.Verification.test_orders) ... ok
+test_zero_budget (test_model.Verification.test_zero_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.316s
+
+OK

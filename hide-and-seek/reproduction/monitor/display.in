@@ -1,0 +1,153 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The first observation · Hide-and-Seek</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:light dark;--alarmviz-bg:#f9f8f2;--alarmviz-fg:#172f33;--alarmviz-muted:#486365;--alarmviz-green:#016352;--alarmviz-blue:#2864a0;--alarmviz-warn:#a44112;--alarmviz-face:#fffefa;--alarmviz-soft:#e1ede5;--alarmviz-line:#c2d1cb}
+@media(prefers-color-scheme:dark){html{--alarmviz-bg:#101d22;--alarmviz-fg:#e3eeee;--alarmviz-green:#75d5bc;--alarmviz-blue:#99c6ff;--alarmviz-warn:#ffc097;--alarmviz-face:#15272c;--alarmviz-soft:#2a403e;--alarmviz-line:#415954;--alarmviz-muted:#b3caca}}
+body{font:16px/1.52 system-ui,-apple-system,sans-serif;color:var(--alarmviz-fg);background:var(--alarmviz-bg);margin:0;font-variant-numeric:tabular-nums}
+main{width:min(100%,900px);padding:24px 26px;margin:auto}
+nav,footer,.row{display:flex;align-items:center;gap:8px 16px;justify-content:space-between;flex-wrap:wrap}nav,footer{font-size:13px;color:var(--alarmviz-muted)}
+h1,h2,.score{font:normal 38px/1.12 Georgia,serif;letter-spacing:-.028em;margin:17px 0 9px}h2{font-size:27px}
+a{color:var(--alarmviz-green);text-underline-offset:3px}.k{font:600 12px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em;color:var(--alarmviz-green)}
+p{margin:.5em 0;max-width:79ch}.lead{font-size:18px}.note,small{font-size:13px;color:var(--alarmviz-muted)}
+.options label:nth-child(2){flex-basis:217px}
+.split{border-top:1px solid var(--alarmviz-line);padding-top:9px}
+.split>div{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+.split b{white-space:nowrap;font-size:16px}
+section{border-top:1px solid var(--alarmviz-line);margin-top:20px;padding-top:2px}
+button,select{cursor:pointer;max-width:100%;padding:8px 10px;background:var(--alarmviz-face);color:var(--alarmviz-fg);border:1px solid var(--alarmviz-line);border-radius:5px;font-size:14px;font-family:inherit;min-height:38px}
+button[aria-pressed=true]{background:var(--alarmviz-green);color:var(--alarmviz-bg);border-color:var(--alarmviz-green)}
+select:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--alarmviz-blue);outline-offset:2px}
+[hidden]{display:none!important}.tools,.options{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0;align-items:end}.options{gap:10px}.options label{flex:1 1 167px;min-width:0;font-size:13px;color:var(--alarmviz-muted)}.options select{display:block;width:100%;margin-top:4px}
+.card{border:1px solid var(--alarmviz-line);border-radius:7px;background:var(--alarmviz-face);padding:14px 18px;margin:14px 0}
+#clocks{display:grid;grid-template-columns:65px repeat(17,minmax(0,1fr));font:12px ui-monospace,monospace;align-items:center;gap:4px;margin:16px 0 10px}
+#clocks i{display:block;min-height:20px;background:var(--alarmviz-soft);border:1px solid var(--alarmviz-line)}
+#clocks .blank{border:0;background:transparent}
+#clocks .seen{background:var(--alarmviz-green);border-color:var(--alarmviz-green)}
+#clocks b{white-space:nowrap;text-align:center;color:var(--alarmviz-muted);font-weight:450}
+#clocks .latest{box-shadow:inset 0 0 0 2px var(--alarmviz-blue)}
+#clocks span{color:var(--alarmviz-fg)}
+#timeline{width:100%;accent-color:var(--alarmviz-green);margin:6px 0}
+#graph{margin:14px 0 10px}.bar{display:grid;grid-template-columns:minmax(120px,1fr) minmax(80px,2.6fr) 66px;align-items:center;gap:8px;margin:8px 0;font-size:14px}
+.bar>span{overflow-wrap:anywhere}.bar>i{background:var(--alarmviz-soft);height:13px;border-radius:2px;overflow:hidden}.bar i i{height:100%;background:var(--alarmviz-green);display:block}.bar.base i i{background:var(--alarmviz-blue)}
+.bar b{text-align:right}.em{background:var(--alarmviz-soft);font-weight:600;display:inline-block;padding:2px 6px}.bar.sel span{font-weight:700}.score{font-size:31px;margin:4px 0;color:var(--alarmviz-green)}.warn{color:var(--alarmviz-warn)}.accent{color:var(--alarmviz-green)}
+.groups{display:grid;grid-template-columns:1fr 1fr;gap:14px}.groups div{border-top:1px solid var(--alarmviz-line);padding:9px 0;min-width:0}
+summary{cursor:pointer;font-weight:600}details{margin:14px 0}footer{border-top:1px solid var(--alarmviz-line);margin-top:22px;padding-top:12px}
+#fiction{background:var(--alarmviz-warn);color:var(--alarmviz-bg);font-weight:670;padding:8px;position:sticky;top:0;z-index:10}
+@media(max-width:540px){main{padding:13px}h1{font-size:32px}h2{font-size:24px}.lead{font-size:16px}.card{padding:11px}.bar{grid-template-columns:106px minmax(52px,1fr) 53px;font-size:12px;gap:5px}
+#clocks{font-size:10px;gap:2px;grid-template-columns:51px repeat(17,minmax(0,1fr))}#clocks i{min-height:16px}.options label{flex-basis:126px}select{padding:7px 5px;font-size:13px}.tools button{flex:1;padding:7px}.groups{gap:8px}.score{font-size:26px}}
+</style></head><body><main>
+<div id="fiction" hidden>TEST FIXTURE · synthetic fits · no scientific interpretation</div>
+<nav><span class="k">Robot monitoring / OpenVLA</span><a href="../index.html">Original comparison</a></nav>
+<h1>When can a detector see the robot?</h1>
+<p class="lead">A monitor updates every four robot actions. Should its next warning use the four actions that just ended, or only the history before them? Slide the timeline to see which inputs are available. The results below use overlapping splits of 500 third-party attempts.</p>
+<div class="card">
+<div class="row"><label for="timeline">Observation <strong id="tick">1</strong></label><span class="note" id="action"></span></div>
+<input type="range" min="1" max="22" value="1" id="timeline">
+<div id="clocks" role="img"></div>
+<p class="note">Green cells contain observations. Pale cells feed a zero vector. A gap is outside the 16 inputs. The outlined column is the newest observation.</p>
+<p id="readout" aria-live="polite"></p>
+</div>
+<section>
+<h2>What changes the comparison?</h2>
+<div class="tools" id="steps"><button id="same" aria-pressed="true">Reuse saved scores</button><button id="new" aria-pressed="false">Retrain detectors</button></div>
+<p id="why"></p>
+<div class="options">
+<label>Evaluation tasks<select id="role"><option value="seen">Familiar</option><option value="unseen" selected>Held out</option></select></label>
+<label>Measure<select id="metric"><option>Balanced accuracy</option><option>Weighted accuracy</option><option>Time-weighted accuracy</option><option>Failure detection</option><option>Success specificity</option></select></label>
+<label>Partition<select id="partition"><option value="-1">All three</option><option value="0">Partition 0</option><option value="1">Partition 1</option><option value="2">Partition 2</option></select></label>
+<label>Calibration level<select id="alpha"><option value="-1">All three</option><option value="0">0.15</option><option value="1">0.20</option><option value="2">0.25</option></select></label>
+<label id="alarmLabel" hidden>Threshold rule<select id="alarm"><option value="main">Original</option><option value="strict">Strict &gt;</option><option value="band32">Round to float32</option><option value="drop_first">Omit first score</option></select></label>
+<label id="sampleLabel" hidden>Draws in training<select id="sampling"><option value="cycle">Cycle</option><option value="replace">With replacement</option></select></label>
+</div>
+<div class="card" aria-live="polite">
+<div class="row"><strong id="name"></strong><span class="note" id="count"></span></div>
+<div id="graph"></div>
+<p class="note" id="definition"></p>
+<div class="groups"><div><small id="left-label"></small><p id="left" class="score"></p></div><div><small id="right-label"></small><p id="right" class="score"></p></div></div>
+<div class="split">
+<small>What goes into the balanced accuracy gap? Past minus SAFE-MLP</small>
+<div><span>Failures caught</span><b id="detect-gap"></b></div>
+<div><span>Successes left alone</span><b id="quiet-gap"></b></div>
+<p class="note">Balanced accuracy weights the two rates equally. A positive overall gap can come from fewer false alarms even when a detector misses more failures.</p></div>
+<p id="explain"></p>
+</div>
+<details><summary>What do the rows mean?</summary>
+<p>All scores use one third-party set of 500 robot attempts. Each partition trains on seven tasks and holds out three. The same attempts recur across partitions and levels. We average the selected cells equally, without pooling their episodes. SAFE-MLP stays fixed throughout.</p>
+<p>In the saved-score test, All uses the original outputs. Delayed moves each warning to the next four-action step, dropping the final output. Filled omits the first 15 outputs. Common also drops the last output. Past uses the Common scores one interval later. Each trimmed set is recalibrated using the retained outputs on the same successful calibration episodes.</p>
+<p>In the refits, Current and Past both use 16 input vectors, including zeros for missing history. The original model used shorter sequences at first. Cycle repeats its balanced training schedule. The second sampler independently draws from each class with replacement. The two samplers have the same class balance.</p>
+<p>Original means a score at least as large as the boundary triggers. Strict requires a higher value. Round to float32 casts just the final boundary. Omit first removes the first position from calibration and detection and preserves action times. Only the new fits change under these controls.</p>
+</details></section>
+<section><h2>Can rounding alone set off an alarm?</h2>
+<p>This miniature illustration uses a constant score of 0.5. It is separate from the fitted results. The boundary is just above that value until it rounds to the same stored number.</p>
+<div class="tools"><button id="full" aria-pressed="true">Keep precision</button><button id="narrow" aria-pressed="false">Round to float32</button><button id="strong" aria-pressed="false">Require strict &gt;</button></div>
+<div class="card" aria-live="polite"><div class="row"><span id="equation"></span><strong id="verdict"></strong></div><p class="note">At the first Past decision every input vector is zero. A deterministic network gives the same score to every example. If the alarm rule accepts a tie, one arithmetic change can make every example trigger.</p></div>
+</section>
+<footer><a href="README.md">Study notes</a><a href="SOURCE.md">Workshop evidence</a><a href="refit/RESULTS.md">Training results</a><a href="rank/index.html">Test an empty start</a><a href="refit/ROUNDING.md">Rounding proof</a><a href="refit/results/contrasts.csv">All partitions</a></footer></main>
+<script>
+'use strict';
+const db=@@SERIES@@;
+const g=x=>document.getElementById(x),set=(x,t)=>g(x).textContent=t;
+const val=x=>g(x).value;
+const add=(node,tag,txt,cls='')=>{const z=document.createElement(tag);z.textContent=txt;z.className=cls;node.append(z);return z};
+const defs=['The mean of the fraction of failures detected and the fraction of successes left alone.','The weighted average of failure and success accuracy under the benchmark rule.','Rewards earlier warnings on failures and leaving successful attempts alone.','The share of failed attempts that received a warning.','The share of successful attempts without a warning.'];
+g('fiction').hidden=!db.fixture;
+g('sampling').options[1].disabled=db.names.length<4;
+let phase='new',rounded=false,strict=false;
+function timeline(){
+ const k=Number(val('timeline')),node=g('clocks');node.replaceChildren();
+ set('tick',k);set('action','Through action '+k*4+' · example');
+ add(node,'span','Step');
+ for(let i=k-16;i<=k;i++)add(node,'b',i>0?i:'·');
+ let label='';
+ for(const name of ['Current','Past']){
+  add(node,'span',name);
+  const end=name==='Current'?k:k-1;
+  for(let i=k-16;i<=k;i++) add(node,'i','',(i>end||i<end-15?'blank':i>0?'seen':'')+(i===k?' latest':''));
+  label+=name+' sees '+Math.min(16,end)+' real observation'+(end===1?'':'s')+'. ';
+ }
+ node.setAttribute('aria-label',label);
+ set('readout',label+(k===1?'Past must score before seeing any movement.':k<=16?' Only Current has the latest actions.':' Past trades the latest observation for an older one.'));
+}
+const pp=x=>(x>=0?'+':'−')+Math.abs(x*100).toFixed(2)+' pp';
+const labels={short:'Original model',mlp:'SAFE-MLP',current:'Current',past:'Past',all:'All',delayed:'Delayed',filled:'Filled',common:'Common'};
+function draw(){
+ const refit=phase==='new',source=db.series[val('role')],rule=val('alarm'),sampler=val('sampling'),metric=g('metric').selectedIndex;
+ const panel=refit?source.refit[rule]:source.stored;
+ const pick=Array.from({length:9},(_,i)=>i).filter(i=>(+val('partition')===-1||+val('partition')===Math.floor(i/3))&&(+val('alpha')===-1||+val('alpha')===i%3));
+ const measure=(rows,k=metric)=>pick.reduce((s,j)=>s+rows[j][k],0)/pick.length;
+ const values=refit?{mlp:source.reference.mlp,short:source.reference.short,current:panel[sampler+'-current'],past:panel[sampler+'-past']}:{mlp:source.reference.mlp,all:panel.all,delayed:panel.delayed,filled:panel.filled,common:panel.common,past:panel.past};
+ set('why',refit?'Train matched detectors with Current and Past inputs. They receive the same batches within each partition and sampler.':'Start with the original scores. Remove short histories, trim the end or move the warning later. No weights change.');
+ g('sampleLabel').hidden=g('alarmLabel').hidden=!refit;
+ for(const id of ['same','new'])g(id).setAttribute('aria-pressed',String(id===phase));
+ set('name',g('metric').selectedOptions[0].textContent);set('count',pick.length+' overlapping cell'+(pick.length===1?'':'s')+' · equal weight');
+ set('definition',defs[metric]+' Differences below are percentage points.');
+ const graph=g('graph');graph.replaceChildren();
+ for(const [name,a] of Object.entries(values)){
+  const v=measure(a),row=add(graph,'div','','bar'+(name==='mlp'?' base':'')+(name==='past'?' sel':''));
+  add(row,'span',labels[name]);add(add(row,'i',''),'i','').style.width=(v*100)+'%';add(row,'b',(100*v).toFixed(2)+'%');
+ }
+ set('left-label',refit?'Past minus Current':'All minus SAFE-MLP');set('right-label','Past minus SAFE-MLP');
+ set('left',pp(measure(refit?values.past:values.all)-measure(refit?values.current:values.mlp)));
+ set('right',pp(measure(values.past)-measure(values.mlp)));
+ for(const id of ['left','right'])g(id).classList.toggle('warn',g(id).textContent.startsWith('−'));
+ for(const [id,k] of [['detect-gap',3],['quiet-gap',4]]){
+  const diff=measure(values.past,k)-measure(values.mlp,k);
+  set(id,pp(diff));g(id).className=diff < -1e-10?'warn':'accent';
+ }
+ const pre=refit?pick.filter(i=>values.past[i][6]===1).length:0;
+ const first=refit?pick.filter(i=>values.past[i][5]===values.past[i][12]).length:0;
+ const firstHits=refit?pick.reduce((n,i)=>n+values.past[i][5],0):0;
+ set('explain',refit?(pre===pick.length?'Every Past model here gave the same first score to all attempts within its partition.':'The first Past score was constant in '+pre+' of '+pick.length+' cells.')+(firstHits===0?' No alarm fired at that position.':' First-position alarms appeared in '+firstHits+' records. Every attempt triggered immediately in '+first+' cells.'):'Common and Past use identical scores. They flag the same attempts. A later warning can change their time credit, even when detection accuracy stays the same.');
+}
+function sample(){
+ const b=rounded?Math.fround(.5+1e-8):.5+1e-8,hit=strict ? .5>b : .5>=b;
+ set('equation','0.50000000 '+(strict?'>':'≥')+' '+b.toFixed(8));
+ set('verdict',hit?'Alarm on every attempt':'No first alarm');
+ g('verdict').className=hit?'warn':'accent';
+ for(const [id,x] of [['full',!rounded],['narrow',rounded],['strong',strict]])g(id).setAttribute('aria-pressed',String(x));
+}
+for(const k of ['same','new'])g(k).onclick=()=>{phase=k;draw()};
+for(const k of ['metric','partition','alpha','role','alarm','sampling'])g(k).onchange=draw;
+g('full').onclick=()=>{rounded=false;sample()};g('narrow').onclick=()=>{rounded=true;sample()};g('strong').onclick=()=>{strict=!strict;sample()};
+g('timeline').oninput=timeline;
+timeline();draw();sample();
+</script></body></html>

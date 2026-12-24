@@ -1,0 +1,7 @@
+PASS lesson and challenge, innerWidth branch 320
+PASS lesson and challenge, innerWidth branch 390
+PASS lesson and challenge, innerWidth branch 1024
+PASS lesson and challenge, innerWidth branch 1280
+PASS 352 lab choices, 11 exported cases, both decision branches and four shortcut buttons
+PASS 96 legacy controls
+Node v26.13.0 with parse5 5.1.1 and a minimal DOM harness. No browser, CSS layout or assistive-technology audit.

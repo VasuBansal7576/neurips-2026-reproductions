@@ -1,0 +1,58 @@
+PASS frozen input generation, overlap and prespecified implementation
+test_budget_shrink_is_immediate (test_corrections.Corrections.test_budget_shrink_is_immediate) ... ok
+test_codec_roundtrip_and_malformed (test_corrections.Corrections.test_codec_roundtrip_and_malformed) ... ok
+test_drift_is_rejected (test_corrections.Corrections.test_drift_is_rejected) ... ok
+test_endpoints_include_revoked_and_wrong (test_corrections.Corrections.test_endpoints_include_revoked_and_wrong) ... ok
+test_excess_state_and_bad_actions (test_corrections.Corrections.test_excess_state_and_bad_actions) ... ok
+test_independent_audit_detects_bad_record (test_corrections.Corrections.test_independent_audit_detects_bad_record) ... ok
+test_invalid_inputs (test_corrections.Corrections.test_invalid_inputs) ... ok
+test_minor_edit_has_major_effect (test_corrections.Corrections.test_minor_edit_has_major_effect) ... ok
+test_repeat_and_older_than_stop (test_corrections.Corrections.test_repeat_and_older_than_stop) ... ok
+test_same_prefix_opposite_truth (test_corrections.Corrections.test_same_prefix_opposite_truth) ... ok
+test_same_state_different_read (test_corrections.Corrections.test_same_state_different_read) ... ok
+test_snapshot_exact (test_corrections.Corrections.test_snapshot_exact) ... ok
+test_sources_and_interventions (test_corrections.Corrections.test_sources_and_interventions) ... ok
+test_callback (test_reuse.Reuse.test_callback) ... ok
+test_command_gates (test_reuse.Reuse.test_command_gates) ... ok
+test_duplicate_field (test_reuse.Reuse.test_duplicate_field) ... ok
+test_hidden_revocation (test_reuse.Reuse.test_hidden_revocation) ... ok
+test_immutable_results (test_reuse.Reuse.test_immutable_results) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.914s
+
+OK
+dev 8 lineages, 2816 decision rows, 13248 post-operation states independently verified
+heldout 48 lineages, 16896 decision rows, 79488 post-operation states independently verified
+tick 3, difference of means [paired 95% percentile interval]
+inversion delivered_stale 1.229 [1.062, 1.396] issued_stale 1.229 [1.062, 1.396] issued_valid -1.271 [-1.417, -1.146]
+version_check delivered_stale -1.229 [-1.396, -1.062] issued_stale -1.229 [-1.396, -1.062] issued_valid 1.271 [1.125, 1.417]
+legal_order delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid 0.000 [-0.125, 0.125]
+tag_control delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid 0.000 [0.000, 0.000]
+full_inversion delivered_stale 2.000 [2.000, 2.000] issued_stale 2.000 [2.000, 2.000] issued_valid -2.000 [-2.000, -2.000]
+fuzzy_near delivered_stale 0.562 [0.417, 0.688] issued_stale 0.562 [0.417, 0.688] issued_valid -0.562 [-0.688, -0.417]
+exact_near delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid 0.000 [0.000, 0.000]
+inverted_near delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid 0.000 [0.000, 0.000]
+exact_repair delivered_stale -0.562 [-0.688, -0.417] issued_stale -0.562 [-0.688, -0.417] issued_valid 0.562 [0.417, 0.688]
+confirm_late delivered_stale 0.000 [0.000, 0.000] issued_stale -0.542 [-0.688, -0.396] issued_valid 0.000 [0.000, 0.000]
+confirm_steady delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid -0.542 [-0.688, -0.396]
+priority_late delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid 0.479 [0.333, 0.625]
+priority_steady delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid 0.479 [0.333, 0.625]
+gate_recent delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid 0.000 [0.000, 0.000]
+delay delivered_stale 0.000 [0.000, 0.000] issued_stale 0.542 [0.396, 0.688] issued_valid 0.000 [0.000, 0.000]
+history delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid 0.000 [0.000, 0.000]
+shrink delivered_stale 0.000 [0.000, 0.000] issued_stale -0.458 [-0.604, -0.312] issued_valid -0.729 [-0.854, -0.583]
+bitmap delivered_stale 0.000 [0.000, 0.000] issued_stale 0.312 [0.188, 0.438] issued_valid 0.521 [0.375, 0.667]
+twin delivered_stale 0.000 [0.000, 0.000] issued_stale 0.542 [0.396, 0.688] issued_valid -0.542 [-0.688, -0.396]
+wide_twin delivered_stale 0.000 [0.000, 0.000] issued_stale 1.000 [1.000, 1.000] issued_valid -1.000 [-1.000, -1.000]
+wide_confirm delivered_stale 0.000 [0.000, 0.000] issued_stale -1.000 [-1.000, -1.000] issued_valid 0.000 [0.000, 0.000]
+wide_confirm_steady delivered_stale 0.000 [0.000, 0.000] issued_stale 0.000 [0.000, 0.000] issued_valid -1.000 [-1.000, -1.000]
+368e6aa00c316d3ca684236dd4860749fd230d8b94fef1ee51aa25f0b61c85ef dev.jsonl.gz
+594ba7f860a4659409df66ba28c690c9b514d35a6949220bcf71cb84b807f76a dev_means.csv
+8ab0a064a6613bd8c5cd738f768f6db384572ac57334434d980caa2dec55aecd heldout.jsonl.gz
+cf93105e3d37d6f1908f7bdd639a69a5f45dccf82bd9640cd37558116fe3534e heldout_means.csv
+dbc8310276d6535ea2518845074c3f4065aa997a14c6cc36cfdabbcbcfb160b7 contrasts.json
+2405cee0f21be9802f81f47c447186dce5edfb7aa6495ab547d916bd037c3a2b showcase.js
+Separate post hoc freshness witness, valid unchanged / stale hidden / stale timely
+{'version': (1, 1, 0), 'confirm': (1, 1, 0), 'priority': (1, 1, 0), 'silent': (0, 0, 0)}
+PASS. No paper, historical sweep or restart results modified.

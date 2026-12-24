@@ -1,0 +1,5 @@
+PASS sampler+Sinkhorn assignment at sizes 8, 23, 200
+Table 1 actual parameter count 725250
+  NFZ on (1 disc(s)): c=(0.190,0.030) r=0.100  margin=0.050  lambda=5.000  steps=8  reject_targets=False
+PASS two Adam steps, CFM and differentiable RK4 penalty, parameters, RK4 inference
+PASS resume preserves weights, optimizer, scheduler, random states and outputs bitwise on tiny CPU fixture

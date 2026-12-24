@@ -1,0 +1,5 @@
+Using CPython 3.12.12 interpreter at: [read-only local dependency]
+Resolved 1 package in 451ms
+Prepared 1 package in 269ms
+Installed 1 package in 5ms
+ + pot==0.9.6.post1

@@ -1,0 +1,77 @@
+[read-only local dependency]:1873: UserWarning: gr.Workflow is currently in beta. Its API and UX may change in future releases.
+  warnings.warn(
+PASS graph bindings, input ranges, canonical integers and bounded inputs
+Graph output 21 1001 16
+Additional test    fit 21    angles 1001    3,200 points per arm
+Equal horizon. Both planners receive the same masked field.
+
+After 15 excursions
+OT-CFM +NFZ    ρ 0.5453    inside 0/3000 (0.0000%)
+Time-warp    ρ 0.6895    inside 28/3000 (0.9333%)
+Learned advantage    Δρ -0.1442    reduction +0.9333 pp
+
+After 16 excursions
+OT-CFM +NFZ    ρ 0.5625    inside 0/3200 (0.0000%)
+Time-warp    ρ 0.6859    inside 32/3200 (1.0000%)
+Learned advantage    Δρ -0.1234    reduction +1.0000 pp
+
+Coverage lead    time-warp → time-warp
+Fewer hits    OT-CFM → OT-CFM
+
+Diagnostic only. Hide the disc from time-warp while keeping the score fixed.
+ρ 0.5590    inside 442/3200 (13.8125%)
+
+Recomputed last learned excursion. Earlier learned points are archived.
+Maximum coordinate drift from saved control    6e-08
+This draw cannot establish the three-seed Table 1 claim.
+PASS agreement with real training outputs at the selected control
+Graph output 42 1008 2
+Additional test    fit 42    angles 1008    400 points per arm
+Equal horizon. Both planners receive the same masked field.
+
+After 1 excursions
+OT-CFM +NFZ    ρ 0.2029    inside 0/200 (0.0000%)
+Time-warp    ρ 0.3503    inside 4/200 (2.0000%)
+Learned advantage    Δρ -0.1474    reduction +2.0000 pp
+
+After 2 excursions
+OT-CFM +NFZ    ρ 0.2477    inside 0/400 (0.0000%)
+Time-warp    ρ 0.4430    inside 4/400 (1.0000%)
+Learned advantage    Δρ -0.1952    reduction +1.0000 pp
+
+Coverage lead    time-warp → time-warp
+Fewer hits    OT-CFM → OT-CFM
+
+Diagnostic only. Hide the disc from time-warp while keeping the score fixed.
+ρ 0.4597    inside 32/400 (8.0000%)
+
+Recomputed last learned excursion. Earlier learned points are archived.
+Maximum coordinate drift from saved control    1.2e-07
+This draw cannot establish the three-seed Table 1 claim.
+PASS agreement with real training outputs at the selected control
+Graph output 63 1016 64
+Additional test    fit 63    angles 1016    12,800 points per arm
+Equal horizon. Both planners receive the same masked field.
+
+After 63 excursions
+OT-CFM +NFZ    ρ 0.8130    inside 0/12600 (0.0000%)
+Time-warp    ρ 0.8030    inside 104/12600 (0.8254%)
+Learned advantage    Δρ +0.0099    reduction +0.8254 pp
+
+After 64 excursions
+OT-CFM +NFZ    ρ 0.8151    inside 0/12800 (0.0000%)
+Time-warp    ρ 0.8057    inside 104/12800 (0.8125%)
+Learned advantage    Δρ +0.0094    reduction +0.8125 pp
+
+Coverage lead    OT-CFM → OT-CFM
+Fewer hits    OT-CFM → OT-CFM
+
+Diagnostic only. Hide the disc from time-warp while keeping the score fixed.
+ρ 0.6840    inside 1214/12800 (9.4844%)
+
+Recomputed last learned excursion. Earlier learned points are archived.
+Maximum coordinate drift from saved control    1.2e-07
+This draw cannot establish the three-seed Table 1 claim.
+PASS agreement with real training outputs at the selected control
+PASS refuses cross-case branches and altered metrics
+PASS registered Gradio endpoint with real text and image postprocessing

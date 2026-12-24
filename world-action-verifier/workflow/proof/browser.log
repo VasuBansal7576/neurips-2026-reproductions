@@ -1,0 +1,67 @@
+ENV/lib/python3.11/site-packages/gradio/workflow.py:1873: UserWarning: gr.Workflow is currently in beta. Its API and UX may change in future releases.
+  warnings.warn(
+inputs [('Board 0–2735 · Try 342, 196 or 278', 342), ('Your move · 0 log, 1 left, 2 right, 3 forward, 4 pick up, 5 drop, 6 toggle, 7 swap', 0), ('Score on new task · key facing box', True)]
+api ## Best gain · WAV 41551
+launch 1300 App
+Workflow
+Forkyard · What can one move teach?
+Board 0–2735 · Try 342, 196 or 278
+Your move · 0 log, 1 left, 2 right, 3 forward, 4 pick up
+['block  svelte-1plpy97 padded hide-container auto-margin', 'row  svelte-7xavid unequal-height', 'column  svelte-siq5d6', 'block  svelte-1plpy97 padded auto-margin', 'block svelte-16ty2ow container', 'block  svelte-1plpy97 padded auto-margin', 'block svelte-16ty2ow container', 'block  svelte-1plpy97 padded auto-margin', 'column  svelte-siq5d6', 'block  svelte-1plpy97 padded auto-margin', 'block  svelte-1plpy97 auto-margin']
+overflow 0
+canvas d
+0.01s
+scoreboard()
+result
+json
+markdown
+out
+Start and three futures
+0.02s
+atlas()
+result
+json
+image
+out
+Scoreboard
+613 chars
+Best gain · WAV
+
+Key facing box · 1.61474 nats before · 9,576 tests
+
+Choice	Action	Observed	After ↓	Gain ↑
+WAV	Toggle	deposit	1.56668	+0.04807
+BALD	Swap	still	1.62717	-0.01243
+Log	Right	right	1.59430	+0.02044
+
+WAV sought still. The forward model expected flip and saw deposit.
+
+Both selectors saw 5 distinct goals. The log says Right. Each update starts fresh. Negative gain means the label made predictions worse.
+
+Board 342 · blue key at B1, facing south at C1, red box at C2, red ball at A3. Hand held red box.
+
+Start and three futures
+41 KB
+?
+⤢
+−
+65%
++
+Run
+App
+Workflow
+Runs
+·
+Use via API
+·
+Built with Gradio
+·
+Settings
+launch 390 App
+Workflow
+Forkyard · What can one move teach?
+Board 0–2735 · Try 342, 196 or 278
+Your move · 0 log, 1 left, 2 right, 3 forward, 4 pick up
+['block  svelte-1plpy97 padded hide-container auto-margin', 'row  svelte-7xavid unequal-height', 'column  svelte-siq5d6', 'block  svelte-1plpy97 padded auto-margin', 'block svelte-16ty2ow container', 'block  svelte-1plpy97 padded auto-margin', 'block svelte-16ty2ow container', 'block  svelte-1plpy97 padded auto-margin', 'column  svelte-siq5d6', 'block  svelte-1plpy97 padded auto-margin', 'block  svelte-1plpy97 auto-margin']
+overflow 0
+Closing server running on port: 7860

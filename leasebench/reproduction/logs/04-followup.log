@@ -1,0 +1,19 @@
+103 boundary checks; adaptive minus gate {'-1/4': {'n': 864, 'mean': Fraction(91, 8192), 'min': Fraction(0, 1), 'max': Fraction(7, 80), 'win': 288, 'tie': 576, 'loss': 0}, '0': {'n': 864, 'mean': Fraction(30983, 2621440), 'min': Fraction(0, 1), 'max': Fraction(7, 80), 'win': 576, 'tie': 288, 'loss': 0}, '1/4': {'n': 864, 'mean': Fraction(210793, 39321600), 'min': Fraction(-3, 20), 'max': Fraction(7, 80), 'win': 576, 'tie': 232, 'loss': 56}}
+        4.11 real         3.95 user         0.04 sys
+            21725184  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                2402  page reclaims
+                  21  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   5  voluntary context switches
+                3487  involuntary context switches
+         31309137239  instructions retired
+          8309989141  cycles elapsed
+            17514784  peak memory footprint

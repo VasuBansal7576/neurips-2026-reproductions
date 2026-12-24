@@ -1,0 +1,15 @@
+[
+  {"id":"clean",          "cut":"none",   "change":"keep",   "slots":0, "actions":[]},
+  {"id":"before_keep",    "cut":"before", "change":"keep",   "slots":2, "actions":["retry"]},
+  {"id":"before_old",     "cut":"before", "change":"edit",   "slots":2, "actions":["retry","replace"]},
+  {"id":"before_new",     "cut":"before", "change":"edit",   "slots":2, "actions":["replace","retry"]},
+  {"id":"before_restore", "cut":"before", "change":"edit",   "slots":2, "actions":["replace","restore","retry"]},
+  {"id":"before_revoke",  "cut":"before", "change":"revoke", "slots":2, "actions":["retry"]},
+  {"id":"after_keep",     "cut":"after",  "change":"keep",   "slots":2, "actions":["retry"]},
+  {"id":"after_old",      "cut":"after",  "change":"edit",   "slots":2, "actions":["retry","replace"]},
+  {"id":"after_new",      "cut":"after",  "change":"edit",   "slots":2, "actions":["replace","retry"]},
+  {"id":"after_restore",  "cut":"after",  "change":"edit",   "slots":2, "actions":["replace","restore","retry"]},
+  {"id":"after_revoke",   "cut":"after",  "change":"revoke", "slots":2, "actions":["retry"]},
+  {"id":"scarce_retry",   "cut":"before", "change":"edit",   "slots":1, "actions":["retry"]},
+  {"id":"scarce_current", "cut":"before", "change":"edit",   "slots":1, "actions":["replace"]}
+]

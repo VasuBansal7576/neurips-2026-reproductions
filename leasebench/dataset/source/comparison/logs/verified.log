@@ -1,0 +1,27 @@
+Source run.py dd08015aa8db8eccfc95f7426dfb072651eaf8bd81e89410e6be8a7dd85fe50f
+Source supervisor.py 34d225abd20077a586be9ba639fbf34e330bb64758b06cc9eeddd8ab74aae3ce
+Source worker.py 7d1fc973beb1cbcfedb62d53cec56d089a5593727e9d8218e95d9f5e4a967d6e
+Source receiver.py 98310dba4ee30d5beea5cfe25c1d156d20006f1a03ffefd598b1c0040324c49a
+Source mastra.mjs 79bd94227e9930e546d4673b572eae86eed24b3800d90585278a6c7eb3cf2838
+Source requirements.txt b3715a71e1595f45e6c3f0758fe71631fe9cc9a51af502c6641865990951f9cc
+Source package.json 3bd898241f57c8c502921181f3cfbb5d2ebef5be6fefa6bba321432b20effbec
+Source package-lock.json cc45b03a0e862dc4ebdbc2924903ae9e4b77955396aa956bea2ff9a7244abaa0
+Source schedules.json 9de0e0f531ab0332d3c7b55eeac792144b051aa27db0a6c2f99845b80dc2886c
+Source PROTOCOL.md ec19ea1e62c6a0868dbda723b704b0a5fc7fb0c08b8b931e142210240cd09e2b
+Identical langgraph-guard.jsonl 13 05e9fb4fc3492490a1951f51f810ad8725efcf2a72ba64873c9f7649c8d443a3
+Identical langgraph-plain.jsonl 13 28b153183a105c80d1573317023d0d991b8bc46334e2741a6d86f18595f3400f
+Identical langgraph-version.jsonl 13 ef3638c61c8bbd9eaf25be7d18d6c71c2d76663119e6b52cd9d477fc053e5ed8
+Identical mastra-guard.jsonl 13 f73dbb09fa77ca6d646c4f0b42664cad810d48ef610b7145f4240d6cd9495139
+Identical mastra-plain.jsonl 13 daf5aa533849272eb009b957fbe8408583462fc4ff825c7b89c6f44c9705b6a3
+Identical mastra-version.jsonl 13 171b34f450799b19d69427e2051660e79aba0dfdfc40c0e92613941ae8c4b1af
+Identical minimal-guard.jsonl 13 6a059501841c49984eaaf4472a4b362df614524665ea6eb58a7773e43bbe92b8
+Identical minimal-plain.jsonl 13 961f3691f062ff631b35e38795fb612913dfed6ec90836ffafd6b01e5185534e
+Identical minimal-version.jsonl 13 a7130c92a987bb7744e44a7f592eef33284c29fac4308095d81334622012e5cf
+Matched study normalized records identical 117
+first verified per-row log hashes for 117 records, wall times as logged {"first-lg-guard": 73.97, "first-lg-plain": 76.65, "first-lg-version": 75.03, "first-mastra-guard": 44.79, "first-mastra-plain": 42.78, "first-mastra-version": 43.3, "first-native": 16.14}
+repeat verified per-row log hashes for 117 records, wall times as logged {"repeat-lg-guard": 72.44, "repeat-lg-plain": 74.1, "repeat-lg-version": 72.09, "repeat-mastra-guard": 40.85, "repeat-mastra-plain": 42.12, "repeat-mastra-version": 40.93, "repeat-minimal": 6.5}
+Sum of separately timed repeat groups (s) 349.03
+The two four-row default probes also agree on this host. No inference to other timings.
+Earlier tool contents preserved except updated entry page and card.
+reproduction all earlier release files unchanged.
+explainer all earlier release files unchanged.

@@ -1,0 +1,4 @@
+native SciPy maximum |PMF difference| 2.168404344971009e-19
+independent maximum |PMF difference| 3.2526065174565133e-19
+target float64 little endian payload SHA-256 7c27abfec997102ff48514f618d5fa0e289deb1ac6880d17cc6a2e1c9faef7dc sum 1.0 zero cells 73
+unmasked float64 little endian payload SHA-256 ecb0d6dcee20ccda525445b210f156b8cfe2c0426f93f9d0cf018a5545315762 sum 1.0 zero cells 0

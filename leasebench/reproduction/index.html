@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three optimal policies · 2605.06145v2</title>
+<style>
+*{box-sizing:border-box}body{background:#f9f7f0;color:#172f37;margin:0;font:16px/1.55 system-ui,sans-serif}main{max-width:1040px;margin:auto;padding:32px 22px}
+h1,h2{font:normal clamp(38px,5.5vw,68px)/1.06 Georgia,serif;letter-spacing:-.04em;margin:20px 0}h2{font-size:34px}p{max-width:770px}header,.line,nav{display:flex;align-items:center;flex-wrap:wrap;gap:14px;justify-content:space-between}
+header{font:600 13px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.075em;border-bottom:1px solid #b8c5c5;padding-bottom:18px}a{color:#145a5c;text-underline-offset:4px}
+article{display:grid;grid-template-columns:1fr 2fr;gap:30px;background:white;padding:24px;border:1px solid #c8d4d3;border-radius:16px;margin:22px 0}
+label{display:block;font-weight:600}input{width:100%;height:24px;margin:6px 0 13px;accent-color:#126266}output{float:right;color:#9c3c22}button{background:#143d42;border:0;padding:10px 16px;color:white;font:inherit;border-radius:6px;cursor:pointer}
+button:hover{background:#105d5a}:focus-visible{outline:3px solid #ba4a23;outline-offset:3px}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%;text-align:right}td,th{padding:12px 5px;border-bottom:1px solid #c8d4d3}th:first-child{text-align:left}td.top{background:#d4f0e6;font-weight:bold;text-decoration:underline}
+#result{color:#843319;font-weight:600}#result,p{overflow-wrap:anywhere}code{background:#e7ece8;padding:3px 7px;border-radius:4px}
+nav{justify-content:start;margin:20px 0}img{display:block;width:100%;margin:15px auto;max-width:900px}section{border-top:1px solid #bccbc9;margin-top:32px;padding:14px 0}
+@media(max-width:760px){article{grid-template-columns:1fr;padding:15px;gap:15px}main{padding:18px 12px}th,td{font-size:13px;padding:9px 2px}table{font-size:13px}}
+</style>
+<main><header><span>2605.06145v2 · Proposition 4.1</span><a href="https://arxiv.org/abs/2605.06145v2">Paper ↗</a></header>
+<h1>One goal, three optimal policies</h1>
+<p><strong>Verified for the assigned finite example.</strong> The paper gives a symbolic construction. The organizers chose these probabilities. Try changing them to see exactly when the objectives split.</p>
+<p>A direct jump takes one step. Walking first gives a second jump option on step two. Walking twice gets you to a safe crossing on step three. Success and failure both absorb.</p>
+<article><div><label for="p">Direct success <output id="po"></output></label><input id="p" type="range" min="0" max="100" value="36">
+<label for="q">Later success <output id="qo"></output></label><input id="q" type="range" min="0" max="100" value="50">
+<label for="g">Discount γ <output id="go"></output></label><input id="g" type="range" min="0" max="99" value="65">
+<button id="reset">Restore fixture</button></div>
+<div><strong>Exact scores &nbsp; / &nbsp; K = 2</strong><table><thead><tr><th>Objective</th><th>Jump</th><th>Later</th><th>Safe</th><th>Gap</th></tr></thead>
+<tbody id="matrix"></tbody></table>
+<p id="result" aria-live="polite"></p><small>Best scores underlined. Gap is the difference between the two highest route values. Rewards start after the first move.</small></div></article>
+<details><summary>Why these scores?</summary><p>Each row uses p, q and γ from the sliders. A successful arrival stays successful. Summing the normalized geometric tail gives occupancy scores (p, γq, γ²). At time 2 they become (p, q, 0). For discounted first arrival by time 2 they become (p, γq, 0). The safe route and later jump both start by walking.</p></details>
+<p>Rerun the exact solver, independent verifier, simulation and plots locally with <code>python3 reproduce.py</code> from a copy of this Space.</p>
+<nav><a href="README.md">Methods &amp; results</a><a href="results/certificate.json">Certificate</a><a href="results.json">Exact results</a><a href="results/regions.csv" download>Region data</a></nav>
+<section><h2>What if success expires?</h2><p>Original extension · 864 simulated workflows, no live agents. A receipt can expire or be invalidated after a successful send. Durable storage preserves prepared evidence on blocked ticks. The scoring rule decides what gets optimized.</p>
+<img src="results/outcomes.svg" alt="An eager policy hits 80.9% but hands off 47.0%. Gating raises handoff to 65.2%. The deadline planner achieves 75.3%.">
+<p>The gate waits until a delivery could last to handoff. It sometimes loses. With four ticks, three tokens, a two-tick lease and a certain revision at tick three, the sign flips at a block probability of 4/9.</p>
+<img src="results/boundary.svg" alt="Gate advantage crosses below zero at 4/9 before returning to zero when every tick is blocked.">
+<nav><a href="PROTOCOL.md">Design</a><a href="results/grid.csv" download>All comparisons</a><a href="results/deadline.csv" download>Deadline changes</a><a href="logs/06-full.log">Run log</a></nav></section></main>
+<script>
+const $=id=>document.getElementById(id);
+function draw(){
+ const [p,q,g]=['p','q','g'].map(id=>{const n=+$(id).value;$(id+'o').textContent=(n/100).toFixed(2);return n});
+ const rows=[[100*p,g*q,g*g],[100*p,100*q,0],[100*p,g*q,0]];
+ $('matrix').replaceChildren();const sets=rows.map((row,i)=>{
+ const tr=$('matrix').insertRow(),h=document.createElement('th');h.scope='row';h.textContent=['Occupancy','At 2','First by 2'][i];tr.append(h);
+ const [a,b]=[...row].sort((x,y)=>y-x);[...row,a-b].forEach((v,j)=>{const td=tr.insertCell();td.textContent=(v/10000).toFixed(4);if(j<3&&v===a)td.className='top'});
+ return row.flatMap((v,j)=>v===a?[j]:[]);
+ });
+ const split=sets.every(x=>x.length===1)&&new Set(sets.flat()).size===3;
+ $('result').textContent=split?'Three distinct routes. Occupancy and exact timing share the first move.':'Some optimal routes overlap. '+sets.map(s=>s.map(j=>['Jump','Later','Safe'][j]).join(' or ')).join(' / ')+'.';
+}
+document.querySelectorAll('input').forEach(el=>el.oninput=draw);
+$('reset').onclick=()=>{['p','q','g'].forEach(id=>$(id).value=$(id).defaultValue);draw()};draw();
+</script></html>

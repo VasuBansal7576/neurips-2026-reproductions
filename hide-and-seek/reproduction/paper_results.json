@@ -1,0 +1,293 @@
+{
+  "aggregation": "Pool trajectories per panel. Average alpha within a partition, then summarize three partitions.",
+  "claim": "Do trajectory-level contrastive losses improve detection against both uniform-label baselines on both task roles?",
+  "claim_id": "2605.30834/table-1-openvla",
+  "comparison": "Direction of matched differences. No numeric equivalence margin.",
+  "entrypoint": "python -B -S check_release.py",
+  "hardware": "One NVIDIA L4, Linux x86_64, Python 3.12.16, CUDA 12.8",
+  "paper": "2605.30834v2 Table 1 OpenVLA LIBERO-10",
+  "primary_contrasts": 12,
+  "primary_hns_mean_wins": 3,
+  "protocol": "protocol/OPERATIONS.md",
+  "results": [
+    {
+      "difference": -0.074077229234362,
+      "measured": 0.777922770765638,
+      "measured_partitions": [
+        0.7164343360234776,
+        0.8120748299319728,
+        0.8052591463414634
+      ],
+      "measured_sd": 0.0533594798604912,
+      "method": "hide_seek",
+      "metric": "bACC",
+      "reported": 0.852,
+      "reported_sd": 0.051,
+      "role": "seen"
+    },
+    {
+      "difference": -0.07204761904761903,
+      "measured": 0.780952380952381,
+      "measured_partitions": [
+        0.7365079365079366,
+        0.8063492063492064,
+        0.8
+      ],
+      "measured_sd": 0.038620714478083934,
+      "method": "hide_seek",
+      "metric": "wACC",
+      "reported": 0.853,
+      "reported_sd": 0.052,
+      "role": "seen"
+    },
+    {
+      "difference": -0.06695811523263362,
+      "measured": 0.5930418847673664,
+      "measured_partitions": [
+        0.5273096675884643,
+        0.6151622187336473,
+        0.6366537679799875
+      ],
+      "measured_sd": 0.05793112249639846,
+      "method": "hide_seek",
+      "metric": "TWA",
+      "reported": 0.66,
+      "reported_sd": 0.035,
+      "role": "seen"
+    },
+    {
+      "difference": -0.11908756250225261,
+      "measured": 0.7149124374977474,
+      "measured_partitions": [
+        0.8548387096774194,
+        0.6309067688378033,
+        0.6589918339780193
+      ],
+      "measured_sd": 0.12199063060562187,
+      "method": "hide_seek",
+      "metric": "bACC",
+      "reported": 0.834,
+      "reported_sd": 0.036,
+      "role": "unseen"
+    },
+    {
+      "difference": -0.09096296296296291,
+      "measured": 0.737037037037037,
+      "measured_partitions": [
+        0.8466666666666667,
+        0.6844444444444444,
+        0.68
+      ],
+      "measured_sd": 0.09496804747467573,
+      "method": "hide_seek",
+      "metric": "wACC",
+      "reported": 0.828,
+      "reported_sd": 0.034,
+      "role": "unseen"
+    },
+    {
+      "difference": -0.08342377428238323,
+      "measured": 0.5795762257176168,
+      "measured_partitions": [
+        0.6805697038294661,
+        0.5703858083168428,
+        0.48777316500654133
+      ],
+      "measured_sd": 0.09672628481713348,
+      "method": "hide_seek",
+      "metric": "TWA",
+      "reported": 0.663,
+      "reported_sd": 0.01,
+      "role": "unseen"
+    },
+    {
+      "difference": 0.041787792790111467,
+      "measured": 0.8647877927901114,
+      "measured_partitions": [
+        0.8194546343849352,
+        0.8983843537414966,
+        0.8765243902439024
+      ],
+      "measured_sd": 0.040752741493924514,
+      "method": "safe_mlp",
+      "metric": "bACC",
+      "reported": 0.823,
+      "reported_sd": 0.036,
+      "role": "seen"
+    },
+    {
+      "difference": 0.04978306878306882,
+      "measured": 0.8687830687830688,
+      "measured_partitions": [
+        0.8317460317460318,
+        0.8984126984126984,
+        0.8761904761904762
+      ],
+      "measured_sd": 0.03394500514782104,
+      "method": "safe_mlp",
+      "metric": "wACC",
+      "reported": 0.819,
+      "reported_sd": 0.034,
+      "role": "seen"
+    },
+    {
+      "difference": 0.0028342500674649607,
+      "measured": 0.632834250067465,
+      "measured_partitions": [
+        0.5656250587881182,
+        0.6917582417582417,
+        0.6411194496560351
+      ],
+      "measured_sd": 0.0634734461070966,
+      "method": "safe_mlp",
+      "metric": "TWA",
+      "reported": 0.63,
+      "reported_sd": 0.056,
+      "role": "seen"
+    },
+    {
+      "difference": -0.02908241329984007,
+      "measured": 0.74591758670016,
+      "measured_partitions": [
+        0.8421052631578947,
+        0.8274949826673964,
+        0.5681525142751888
+      ],
+      "measured_sd": 0.15412229171892755,
+      "method": "safe_mlp",
+      "metric": "bACC",
+      "reported": 0.775,
+      "reported_sd": 0.062,
+      "role": "unseen"
+    },
+    {
+      "difference": 0.019000000000000017,
+      "measured": 0.76,
+      "measured_partitions": [
+        0.8266666666666667,
+        0.8066666666666666,
+        0.6466666666666666
+      ],
+      "measured_sd": 0.09865765724632494,
+      "method": "safe_mlp",
+      "metric": "wACC",
+      "reported": 0.741,
+      "reported_sd": 0.082,
+      "role": "unseen"
+    },
+    {
+      "difference": -0.019109352105607824,
+      "measured": 0.5708906478943921,
+      "measured_partitions": [
+        0.6228013945119208,
+        0.6722294149018287,
+        0.4176411342694268
+      ],
+      "measured_sd": 0.13499941618256212,
+      "method": "safe_mlp",
+      "metric": "TWA",
+      "reported": 0.59,
+      "reported_sd": 0.039,
+      "role": "unseen"
+    },
+    {
+      "difference": 0.06633880860291075,
+      "measured": 0.7363388086029108,
+      "measured_partitions": [
+        0.6787723159696747,
+        0.66921768707483,
+        0.8610264227642277
+      ],
+      "measured_sd": 0.10808826752825962,
+      "method": "safe_lstm",
+      "metric": "bACC",
+      "reported": 0.67,
+      "reported_sd": 0.1,
+      "role": "seen"
+    },
+    {
+      "difference": 0.0641005291005291,
+      "measured": 0.7291005291005291,
+      "measured_partitions": [
+        0.6666666666666666,
+        0.6793650793650794,
+        0.8412698412698413
+      ],
+      "measured_sd": 0.09734874609191048,
+      "method": "safe_lstm",
+      "metric": "wACC",
+      "reported": 0.665,
+      "reported_sd": 0.104,
+      "role": "seen"
+    },
+    {
+      "difference": 0.032365957762374054,
+      "measured": 0.625365957762374,
+      "measured_partitions": [
+        0.5712955255187464,
+        0.6134288330716902,
+        0.6913735146966854
+      ],
+      "measured_sd": 0.060922508817882845,
+      "method": "safe_lstm",
+      "metric": "TWA",
+      "reported": 0.593,
+      "reported_sd": 0.039,
+      "role": "seen"
+    },
+    {
+      "difference": 0.040497499362340594,
+      "measured": 0.7264974993623406,
+      "measured_partitions": [
+        0.6968496510092436,
+        0.7448458310527276,
+        0.7377970160250507
+      ],
+      "measured_sd": 0.0259165513195676,
+      "method": "safe_lstm",
+      "metric": "bACC",
+      "reported": 0.686,
+      "reported_sd": 0.133,
+      "role": "unseen"
+    },
+    {
+      "difference": 0.08807407407407408,
+      "measured": 0.7540740740740741,
+      "measured_partitions": [
+        0.7377777777777778,
+        0.7488888888888889,
+        0.7755555555555556
+      ],
+      "measured_sd": 0.019415322106786898,
+      "method": "safe_lstm",
+      "metric": "wACC",
+      "reported": 0.666,
+      "reported_sd": 0.152,
+      "role": "unseen"
+    },
+    {
+      "difference": 0.045711307595269646,
+      "measured": 0.5987113075952697,
+      "measured_partitions": [
+        0.633455588930971,
+        0.6308450170519136,
+        0.5318333168029244
+      ],
+      "measured_sd": 0.0579327455822671,
+      "method": "safe_lstm",
+      "metric": "TWA",
+      "reported": 0.553,
+      "reported_sd": 0.108,
+      "role": "unseen"
+    }
+  ],
+  "runtime_min": 33.783368,
+  "runtime_scope": "Recorded primary fit and predict command only. Pilot, input, controls and offline checks excluded.",
+  "scope": "Independent s7 panel. Historical data and splits unverified.",
+  "source_sha256": "df55366758d2f59c1233043d08da1daffeedca313258acb19b0d760fda85c298",
+  "tolerance": null,
+  "training": "python -u reproduce.py --data \"$S7\" --out \"$OUT\" --device cuda --arm primary --wall-seconds \"$WALL\" --budget \"$LIMITS\"",
+  "uncertainty": "Sample standard deviation across three dependent task partitions. Population SD retained.",
+  "units": "Fraction, higher is better. Difference equals measured minus reported.",
+  "verdict": "inconclusive"
+}

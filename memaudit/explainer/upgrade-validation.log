@@ -1,0 +1,14 @@
+PASS lesson and challenge, innerWidth branch 320
+PASS lesson and challenge, innerWidth branch 390
+PASS lesson and challenge, innerWidth branch 1024
+PASS lesson and challenge, innerWidth branch 1280
+PASS 352 lab choices, receipt flags, matched-inbox hints, 11 exported cases, both decision branches and four shortcut buttons
+PASS 96 legacy controls
+Node v26.13.0 with parse5 5.1.1 and a minimal DOM harness. No browser, CSS layout or assistive-technology audit.
+
+2026-12-12 additional offline rendering check, CSS widths 320, 390, 768 and 1280.
+Inlined local assets, nominal height 844 px for the dialog maximum. Each width passed all nine states.
+No horizontal page or dialog overflow. Verified valid and revoked outcomes under both timing choices.
+Focus on opening, return to the first choice on reset and return to the opener after closing passed.
+Selected axe-core 4.10.3 WCAG checks on the open revoked-case result reported no violations.
+Contrast required manual review in some layouts. No live screen-reader or end-user study.

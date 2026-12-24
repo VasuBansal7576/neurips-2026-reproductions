@@ -1,0 +1,12 @@
+test_provenance (test_export.Audit.test_provenance) ... ok
+test_reader (test_export.Audit.test_reader) ... ok
+test_exhaustive (test_replay.Checks.test_exhaustive) ... ok
+test_honest_failures (test_replay.Checks.test_honest_failures) ... ok
+test_pairing (test_replay.Checks.test_pairing) ... ok
+test_resurrection (test_replay.Checks.test_resurrection) ... ok
+test_validation (test_replay.Checks.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.586s
+
+OK

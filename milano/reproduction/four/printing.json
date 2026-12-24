@@ -1,0 +1,185 @@
+[
+  {
+    "assumption": "printed",
+    "intersection": [],
+    "percent_decimals": 3,
+    "recovered_totals": {
+      "masked": 538,
+      "plain": 6992
+    },
+    "seconds_decimals": 1,
+    "totals_from_dwell": [
+      6989,
+      6990,
+      6991
+    ],
+    "totals_from_percent": [],
+    "zone": "one"
+  },
+  {
+    "assumption": "one_less_pct_digit",
+    "intersection": [],
+    "percent_decimals": 2,
+    "recovered_totals": {
+      "masked": 538,
+      "plain": 6992
+    },
+    "seconds_decimals": 1,
+    "totals_from_dwell": [
+      6989,
+      6990,
+      6991
+    ],
+    "totals_from_percent": [
+      6993,
+      6994,
+      6995,
+      6996,
+      6997,
+      6998,
+      6999,
+      7000
+    ],
+    "zone": "one"
+  },
+  {
+    "assumption": "three_significant_figures",
+    "intersection": [
+      6993,
+      6994,
+      6995,
+      6996,
+      6997,
+      6998,
+      6999,
+      7000
+    ],
+    "percent_decimals": 2,
+    "recovered_totals": {
+      "masked": 538,
+      "plain": 6992
+    },
+    "seconds_decimals": 0,
+    "totals_from_dwell": [
+      6975,
+      6976,
+      6977,
+      6978,
+      6979,
+      6980,
+      6981,
+      6982,
+      6983,
+      6984,
+      6985,
+      6986,
+      6987,
+      6988,
+      6989,
+      6990,
+      6991,
+      6992,
+      6993,
+      6994,
+      6995,
+      6996,
+      6997,
+      6998,
+      6999,
+      7000,
+      7001,
+      7002,
+      7003,
+      7004,
+      7005
+    ],
+    "totals_from_percent": [
+      6993,
+      6994,
+      6995,
+      6996,
+      6997,
+      6998,
+      6999,
+      7000
+    ],
+    "zone": "one"
+  },
+  {
+    "assumption": "printed",
+    "intersection": [],
+    "percent_decimals": 3,
+    "recovered_totals": {
+      "masked": 788,
+      "plain": 14120
+    },
+    "seconds_decimals": 1,
+    "totals_from_dwell": [
+      788,
+      789,
+      790
+    ],
+    "totals_from_percent": [
+      791
+    ],
+    "zone": "four"
+  },
+  {
+    "assumption": "one_less_pct_digit",
+    "intersection": [
+      788,
+      789,
+      790
+    ],
+    "percent_decimals": 2,
+    "recovered_totals": {
+      "masked": 788,
+      "plain": 14120
+    },
+    "seconds_decimals": 1,
+    "totals_from_dwell": [
+      788,
+      789,
+      790
+    ],
+    "totals_from_percent": [
+      788,
+      789,
+      790,
+      791,
+      792,
+      793,
+      794
+    ],
+    "zone": "four"
+  },
+  {
+    "assumption": "three_significant_figures",
+    "intersection": [
+      788,
+      789,
+      790
+    ],
+    "percent_decimals": 2,
+    "recovered_totals": {
+      "masked": 788,
+      "plain": 14120
+    },
+    "seconds_decimals": 1,
+    "totals_from_dwell": [
+      788,
+      789,
+      790
+    ],
+    "totals_from_percent": [
+      788,
+      789,
+      790,
+      791,
+      792,
+      793,
+      794
+    ],
+    "zone": "four"
+  }
+]

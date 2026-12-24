@@ -1,0 +1,4 @@
+# Training and synthetic fixtures only. Select a compatible official PyTorch
+# wheel for the host and accelerator. The study used the CUDA 12.8 build.
+numpy==2.2.6
+torch==2.8.0

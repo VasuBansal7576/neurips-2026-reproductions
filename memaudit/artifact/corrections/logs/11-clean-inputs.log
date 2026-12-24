@@ -1,0 +1,56 @@
+{
+  "protocol_sha256": "9a73ac83d12a3c8374ea6582bca6e6ac663bbbbbd7301c4d4fc2e679b8447cf9",
+  "counts": {
+    "dev": 8,
+    "heldout": 48
+  },
+  "arms": [
+    "late",
+    "legal",
+    "inverted",
+    "far",
+    "inverted_far",
+    "on_time",
+    "steady",
+    "wide",
+    "wide_steady",
+    "wide_inverted",
+    "low"
+  ],
+  "skipped_colliding_seeds": [
+    31010,
+    31044,
+    31056
+  ],
+  "unique": {
+    "dev": {
+      "case": 88,
+      "issued": 24,
+      "delivered": 56,
+      "structure": 40,
+      "content": 24,
+      "tray": 104
+    },
+    "heldout": {
+      "case": 528,
+      "issued": 144,
+      "delivered": 336,
+      "structure": 240,
+      "content": 144,
+      "tray": 624
+    }
+  },
+  "overlaps": {
+    "case": 0,
+    "issued": 0,
+    "delivered": 0,
+    "structure": 0,
+    "content": 0,
+    "tray": 0
+  },
+  "files": {
+    "dev.jsonl": "bfbd11cefaf7acca0918e1788a6cb2f5c88cdaf8cc5531c32611ed9e8ed829ac",
+    "heldout.jsonl": "340a44dbf9202a8bc7c25b406985091169078cc2f3273748452fdcac0461116f"
+  }
+}
+Verified protocol, sources, lineage and all case hashes.

@@ -1,0 +1,35 @@
+eager False none commits 1 handoff 0
+eager False before_receiver commits 1 handoff 0
+eager False after_commit commits 2 handoff 0
+eager False after_checkpoint commits 1 handoff 0
+eager True none commits 1 handoff 0
+eager True before_receiver commits 1 handoff 0
+eager True after_commit commits 1 handoff 0
+eager True after_checkpoint commits 1 handoff 0
+gate False none commits 1 handoff 1
+gate False before_receiver commits 1 handoff 1
+gate False after_commit commits 2 handoff 1
+gate False after_checkpoint commits 1 handoff 1
+gate True none commits 1 handoff 1
+gate True before_receiver commits 1 handoff 1
+gate True after_commit commits 1 handoff 1
+gate True after_checkpoint commits 1 handoff 1
+Passed 16 cells including 12 forced exits and fresh-process resumes.
+       39.67 real        33.40 user         2.88 sys
+            99008512  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              507570  page reclaims
+                 170  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1387  voluntary context switches
+               44992  involuntary context switches
+           768021057  instructions retired
+           381609381  cycles elapsed
+            19022208  peak memory footprint

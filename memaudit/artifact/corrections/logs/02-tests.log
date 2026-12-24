@@ -1,0 +1,18 @@
+test_budget_shrink_is_immediate (test_corrections.Corrections.test_budget_shrink_is_immediate) ... ok
+test_codec_roundtrip_and_malformed (test_corrections.Corrections.test_codec_roundtrip_and_malformed) ... ok
+test_drift_is_rejected (test_corrections.Corrections.test_drift_is_rejected) ... ok
+test_endpoints_include_revoked_and_wrong (test_corrections.Corrections.test_endpoints_include_revoked_and_wrong) ... ok
+test_excess_state_and_bad_actions (test_corrections.Corrections.test_excess_state_and_bad_actions) ... ok
+test_independent_audit_detects_bad_record (test_corrections.Corrections.test_independent_audit_detects_bad_record) ... ok
+test_invalid_inputs (test_corrections.Corrections.test_invalid_inputs) ... ok
+test_minor_edit_has_major_effect (test_corrections.Corrections.test_minor_edit_has_major_effect) ... ok
+test_repeat_and_older_than_stop (test_corrections.Corrections.test_repeat_and_older_than_stop) ... ok
+test_same_prefix_opposite_truth (test_corrections.Corrections.test_same_prefix_opposite_truth) ... ok
+test_same_state_different_read (test_corrections.Corrections.test_same_state_different_read) ... ok
+test_snapshot_exact (test_corrections.Corrections.test_snapshot_exact) ... ok
+test_sources_and_interventions (test_corrections.Corrections.test_sources_and_interventions) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.388s
+
+OK

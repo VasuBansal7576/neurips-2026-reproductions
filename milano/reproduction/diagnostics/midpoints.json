@@ -1,0 +1,444 @@
+{
+  "plan_sha256": "5390bddfe027e8cae2af97436799fa4229a0b9582b3aac8dfa084faa32a4303a",
+  "role": "post-hoc, geometry-conditioned queries only",
+  "series": [
+    {
+      "endpoint_max_error": 7.264316082000732e-08,
+      "hits": 3,
+      "min_absolute_boundary_gap": 0.0037004817032699477,
+      "rows": [
+        {
+          "cycle_index": 5,
+          "distance": 0.1125924701406641,
+          "first_sample": 1003,
+          "inside": false,
+          "mapped_midpoint": [
+            0.07876837998628616,
+            0.012547463178634644
+          ],
+          "phase": 0.04,
+          "second_sample": 1004
+        },
+        {
+          "cycle_index": 6,
+          "distance": 0.11071804708151907,
+          "first_sample": 1204,
+          "inside": false,
+          "mapped_midpoint": [
+            0.09612858295440674,
+            -0.028708117082715034
+          ],
+          "phase": 0.05,
+          "second_sample": 1205
+        },
+        {
+          "cycle_index": 17,
+          "distance": 0.10815425753410307,
+          "first_sample": 3407,
+          "inside": false,
+          "mapped_midpoint": [
+            0.28766968846321106,
+            0.07645401358604431
+          ],
+          "phase": 0.08,
+          "second_sample": 3408
+        },
+        {
+          "cycle_index": 19,
+          "distance": 0.11636703048419075,
+          "first_sample": 3803,
+          "inside": false,
+          "mapped_midpoint": [
+            0.07569229602813721,
+            0.008204711601138115
+          ],
+          "phase": 0.04,
+          "second_sample": 3804
+        },
+        {
+          "cycle_index": 23,
+          "distance": 0.1202548230958211,
+          "first_sample": 4603,
+          "inside": false,
+          "mapped_midpoint": [
+            0.1767774373292923,
+            0.14952567219734192
+          ],
+          "phase": 0.04,
+          "second_sample": 4604
+        },
+        {
+          "cycle_index": 40,
+          "distance": 0.09579598701441479,
+          "first_sample": 8008,
+          "inside": true,
+          "mapped_midpoint": [
+            0.2821836769580841,
+            0.00394158810377121
+          ],
+          "phase": 0.09,
+          "second_sample": 8009
+        },
+        {
+          "cycle_index": 43,
+          "distance": 0.09188476516706258,
+          "first_sample": 8608,
+          "inside": true,
+          "mapped_midpoint": [
+            0.2579810619354248,
+            -0.03181735426187515
+          ],
+          "phase": 0.09,
+          "second_sample": 8609
+        },
+        {
+          "cycle_index": 44,
+          "distance": 0.10370048170326995,
+          "first_sample": 8805,
+          "inside": false,
+          "mapped_midpoint": [
+            0.12696044147014618,
+            -0.05233956500887871
+          ],
+          "phase": 0.06,
+          "second_sample": 8806
+        },
+        {
+          "cycle_index": 51,
+          "distance": 0.10919564927669975,
+          "first_sample": 10204,
+          "inside": false,
+          "mapped_midpoint": [
+            0.0973009392619133,
+            -0.02771112509071827
+          ],
+          "phase": 0.05,
+          "second_sample": 10205
+        },
+        {
+          "cycle_index": 62,
+          "distance": 0.09625774246024538,
+          "first_sample": 12403,
+          "inside": true,
+          "mapped_midpoint": [
+            0.09442728012800217,
+            0.04146334156394005
+          ],
+          "phase": 0.04,
+          "second_sample": 12404
+        },
+        {
+          "cycle_index": 78,
+          "distance": 0.11345708322874123,
+          "first_sample": 15604,
+          "inside": false,
+          "mapped_midpoint": [
+            0.09374196082353592,
+            -0.030057469382882118
+          ],
+          "phase": 0.05,
+          "second_sample": 15605
+        },
+        {
+          "cycle_index": 103,
+          "distance": 0.12033712966647776,
+          "first_sample": 20603,
+          "inside": false,
+          "mapped_midpoint": [
+            0.17739860713481903,
+            0.14967551827430725
+          ],
+          "phase": 0.04,
+          "second_sample": 20604
+        },
+        {
+          "cycle_index": 115,
+          "distance": 0.1159569535393712,
+          "first_sample": 23003,
+          "inside": false,
+          "mapped_midpoint": [
+            0.07603602856397629,
+            0.008593732491135597
+          ],
+          "phase": 0.04,
+          "second_sample": 23004
+        }
+      ],
+      "seed": 21,
+      "unique_intervals": 13,
+      "weight_sha256": "4ef33a0ceb532b7edbac4cf4d5842ed71e0aa13394c89dea4343d52759913bb0"
+    },
+    {
+      "endpoint_max_error": 5.960464477539063e-08,
+      "hits": 0,
+      "min_absolute_boundary_gap": 0.003635061742854967,
+      "rows": [
+        {
+          "cycle_index": 5,
+          "distance": 0.10363506174285497,
+          "first_sample": 1004,
+          "inside": false,
+          "mapped_midpoint": [
+            0.13455136120319366,
+            0.11755383759737015
+          ],
+          "phase": 0.05,
+          "second_sample": 1005
+        },
+        {
+          "cycle_index": 6,
+          "distance": 0.11352005943220803,
+          "first_sample": 1206,
+          "inside": false,
+          "mapped_midpoint": [
+            0.11578714102506638,
+            -0.055902592837810516
+          ],
+          "phase": 0.07,
+          "second_sample": 1207
+        },
+        {
+          "cycle_index": 19,
+          "distance": 0.10782694927354015,
+          "first_sample": 3804,
+          "inside": false,
+          "mapped_midpoint": [
+            0.08283286541700363,
+            0.01808965764939785
+          ],
+          "phase": 0.05,
+          "second_sample": 3805
+        },
+        {
+          "cycle_index": 23,
+          "distance": 0.11135355033313271,
+          "first_sample": 4605,
+          "inside": false,
+          "mapped_midpoint": [
+            0.18425555527210236,
+            0.14120528101921082
+          ],
+          "phase": 0.06,
+          "second_sample": 4606
+        },
+        {
+          "cycle_index": 29,
+          "distance": 0.11856944082513785,
+          "first_sample": 5803,
+          "inside": false,
+          "mapped_midpoint": [
+            0.1300009936094284,
+            0.13226842880249023
+          ],
+          "phase": 0.04,
+          "second_sample": 5804
+        },
+        {
+          "cycle_index": 51,
+          "distance": 0.1100160071394829,
+          "first_sample": 10206,
+          "inside": false,
+          "mapped_midpoint": [
+            0.1180238425731659,
+            -0.05320429429411888
+          ],
+          "phase": 0.07,
+          "second_sample": 10207
+        },
+        {
+          "cycle_index": 54,
+          "distance": 0.11827967101265681,
+          "first_sample": 10805,
+          "inside": false,
+          "mapped_midpoint": [
+            0.19563724100589752,
+            0.14814525842666626
+          ],
+          "phase": 0.06,
+          "second_sample": 10806
+        },
+        {
+          "cycle_index": 62,
+          "distance": 0.11947814854926868,
+          "first_sample": 12404,
+          "inside": false,
+          "mapped_midpoint": [
+            0.16409049928188324,
+            0.1466350108385086
+          ],
+          "phase": 0.05,
+          "second_sample": 12405
+        },
+        {
+          "cycle_index": 103,
+          "distance": 0.11315330337899716,
+          "first_sample": 20605,
+          "inside": false,
+          "mapped_midpoint": [
+            0.18673668801784515,
+            0.14310623705387115
+          ],
+          "phase": 0.06,
+          "second_sample": 20606
+        },
+        {
+          "cycle_index": 115,
+          "distance": 0.10518625871802842,
+          "first_sample": 23004,
+          "inside": false,
+          "mapped_midpoint": [
+            0.08496872335672379,
+            0.02429211512207985
+          ],
+          "phase": 0.05,
+          "second_sample": 23005
+        }
+      ],
+      "seed": 42,
+      "unique_intervals": 10,
+      "weight_sha256": "ee1848c8853eaf671d567c9c3b0d3a902bcff1f4642a3099000d275bf8d964c0"
+    },
+    {
+      "endpoint_max_error": 1.0058283805847168e-07,
+      "hits": 4,
+      "min_absolute_boundary_gap": 0.002864288036910856,
+      "rows": [
+        {
+          "cycle_index": 5,
+          "distance": 0.11758740457609022,
+          "first_sample": 1003,
+          "inside": false,
+          "mapped_midpoint": [
+            0.1298065483570099,
+            0.13101260364055634
+          ],
+          "phase": 0.04,
+          "second_sample": 1004
+        },
+        {
+          "cycle_index": 12,
+          "distance": 0.0916896663401607,
+          "first_sample": 2408,
+          "inside": true,
+          "mapped_midpoint": [
+            0.27892908453941345,
+            0.0076703596860170364
+          ],
+          "phase": 0.09,
+          "second_sample": 2409
+        },
+        {
+          "cycle_index": 17,
+          "distance": 0.10793340310140467,
+          "first_sample": 3409,
+          "inside": false,
+          "mapped_midpoint": [
+            0.2709667980670929,
+            -0.04137224331498146
+          ],
+          "phase": 0.1,
+          "second_sample": 3410
+        },
+        {
+          "cycle_index": 19,
+          "distance": 0.11490814504839607,
+          "first_sample": 3803,
+          "inside": false,
+          "mapped_midpoint": [
+            0.11673209071159363,
+            0.11851946264505386
+          ],
+          "phase": 0.04,
+          "second_sample": 3804
+        },
+        {
+          "cycle_index": 23,
+          "distance": 0.0965018538880759,
+          "first_sample": 4604,
+          "inside": true,
+          "mapped_midpoint": [
+            0.10905472934246063,
+            0.08254018425941467
+          ],
+          "phase": 0.05,
+          "second_sample": 4605
+        },
+        {
+          "cycle_index": 44,
+          "distance": 0.09387938797966067,
+          "first_sample": 8806,
+          "inside": true,
+          "mapped_midpoint": [
+            0.12806196510791779,
+            -0.040547993034124374
+          ],
+          "phase": 0.07,
+          "second_sample": 8807
+        },
+        {
+          "cycle_index": 54,
+          "distance": 0.10387083244664651,
+          "first_sample": 10804,
+          "inside": false,
+          "mapped_midpoint": [
+            0.1378283053636551,
+            0.11981794983148575
+          ],
+          "phase": 0.05,
+          "second_sample": 10805
+        },
+        {
+          "cycle_index": 62,
+          "distance": 0.12054332648377315,
+          "first_sample": 12403,
+          "inside": false,
+          "mapped_midpoint": [
+            0.1438177525997162,
+            0.1413458287715912
+          ],
+          "phase": 0.04,
+          "second_sample": 12404
+        },
+        {
+          "cycle_index": 78,
+          "distance": 0.112528588722519,
+          "first_sample": 15604,
+          "inside": false,
+          "mapped_midpoint": [
+            0.1629205346107483,
+            0.13922172784805298
+          ],
+          "phase": 0.05,
+          "second_sample": 15605
+        },
+        {
+          "cycle_index": 103,
+          "distance": 0.09713571196308915,
+          "first_sample": 20604,
+          "inside": true,
+          "mapped_midpoint": [
+            0.11377906054258347,
+            0.09021390974521637
+          ],
+          "phase": 0.05,
+          "second_sample": 20605
+        },
+        {
+          "cycle_index": 115,
+          "distance": 0.11528450635428633,
+          "first_sample": 23003,
+          "inside": false,
+          "mapped_midpoint": [
+            0.11866490542888641,
+            0.12056390941143036
+          ],
+          "phase": 0.04,
+          "second_sample": 23004
+        }
+      ],
+      "seed": 63,
+      "unique_intervals": 11,
+      "weight_sha256": "233e19f60a1e3f437ea86574bcf566b8ede0cf931422f2e67eb63fdff56c777c"
+    }
+  ]
+}

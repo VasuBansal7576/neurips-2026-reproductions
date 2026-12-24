@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Experiment with a pair of robot trajectories to see how Hide-and-Seek learns from whole-run failure labels.">
+<title>Which action went wrong? · Hide-and-Seek</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#f7f6f2,#17191b);
+  --ink: light-dark(#14262c,#f0f1ec);
+  --dim: light-dark(#52656b,#b2c2c6);
+  --rule: light-dark(#d5dad7,#3b494c);
+  --slip: light-dark(#b83e20,#ff9879);
+  --good: light-dark(#006d66,#63d6c3);
+  --note: light-dark(#664416,#eec985);
+  --sheet: light-dark(#eeeae0,#282a2a);
+  --onset: light-dark(#f4e8cc,#3f382b);
+  --accent: light-dark(#153c47,#badeec);
+  --contrast: light-dark(#fafbf8,#14262c);
+  --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+* {box-sizing: border-box}
+body {margin:0; color:var(--ink); background:var(--paper); font-family: system-ui, sans-serif; font-size:16px; line-height:1.42}
+main {max-width:990px; margin-inline:auto; padding:clamp(18px,3vw,34px) clamp(15px,3.25vw,35px)}
+h1,h2,p,figure {margin:0}
+h1 {font: 500 clamp(2rem,4.9vw,3.65rem)/1.02 Georgia,serif; letter-spacing:-.045em; margin-block:11px}
+header p {max-width:72ch; font-size:clamp(.98rem,1.75vw,1.12rem); color:var(--dim)}
+.top, .legend, .slider-header, footer, .change, .modes {display:flex; align-items:center; flex-wrap:wrap; gap:10px}
+.top,footer,.slider-header {justify-content:space-between}
+.top {font-family:var(--mono);font-size:.73rem; letter-spacing:.07em; text-transform:uppercase; color:var(--dim)}
+.top span:first-child {color:var(--good); font-weight:650}
+.change {align-items:flex-end; margin:23px 0 13px; gap:clamp(20px,5vw,60px)}
+fieldset {margin:0;padding:0;border:0; min-width:0}
+legend,label {font-size:.88rem; font-weight:620; padding:0}
+legend {margin-bottom:7px}
+button,input,a,summary {touch-action:manipulation}
+button,summary {cursor:pointer}
+.modes {gap:3px; padding:3px; border:1px solid var(--rule); border-radius:10px}
+button {font:inherit; font-size:.9rem; font-weight:550; color:var(--ink); background:transparent; padding:10px 15px; border:0; border-radius:7px}
+button[aria-pressed="true"] {background:var(--accent);color:var(--contrast)}
+button:hover:not([aria-pressed="true"]) {background:var(--sheet)}
+button:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible {outline:3px solid var(--slip); outline-offset:3px}
+.adjust {flex:1; min-width:min(230px,100%);display:flex;flex-direction:column;align-self:stretch;justify-content:space-between}
+output {font:600 .98rem var(--mono);font-variant-numeric:tabular-nums;color:var(--slip)}
+input[type="range"] {display:block; width:100%; margin:0; height:38px; padding:0; accent-color:var(--slip); cursor:ew-resize}
+figure {margin-top:6px}
+.legend {font-size:.84rem; color:var(--dim); gap:18px; border-top:1px solid var(--rule); padding-top:13px; margin:0 0 2px}
+.legend strong {color:var(--ink);font-weight:590}
+.legend strong::before {content:""; display:inline-block; width:10px; height:10px; vertical-align:baseline; margin-right:7px; background:var(--slip);border-radius:100%}
+.legend strong:last-of-type::before {border-radius:1px; background:var(--good)}
+.legend span {margin-left:auto}
+#graph {width:100%;display:block;overflow:visible; height:auto; font:500 12px var(--mono); font-variant-numeric:tabular-nums}
+#graph text {fill:var(--dim)}
+#graph .failed {fill:var(--slip)}
+#graph .success {fill:var(--good)}
+#graph .signal {font-weight:660}
+#graph .event {fill:var(--note);font-weight:660}
+figcaption {font-size:.82rem; color:var(--dim); margin-top:5px; line-height:1.5}
+.notice {display:grid; grid-template-columns: 1fr minmax(115px,auto);gap:24px;align-items:center; margin-top:14px;background:var(--sheet);padding:16px 20px; border-radius:12px}
+.notice h2 {font-size:1.08rem;font-weight:635;letter-spacing:-.02em; margin-bottom:4px}
+#status {font-size:.93rem;color:var(--dim); max-width:68ch}
+#value {font-size:clamp(1.35rem,3vw,1.9rem); color:var(--ink)}
+.math {font-size:.78rem;text-align:right}
+.math div {margin-top:1px}
+footer {margin-top:16px;gap:6px;color:var(--dim); font-size:.8rem}
+details {flex:1 1 auto; max-width:72ch}
+summary {color:var(--ink); font-weight:570;list-style-position:inside}
+details p{margin-top:9px}
+a {color:var(--good);text-underline-offset:3px}
+@media(max-width:730px){
+  .change {gap:12px;margin-top:17px}
+  fieldset,.adjust {width:100%;flex-basis:100%}
+  .modes {flex-wrap:nowrap}
+  button {flex:1; padding:9px 5px; min-height:44px; font-size:clamp(.78rem,3.4vw,.91rem)}
+  .top {font-size:.67rem; gap:6px}
+  .legend {gap:12px;font-size:.8rem}
+  .notice {padding:14px;gap:12px}
+  .notice h2 {font-size:.98rem}
+  #status{font-size:.89rem}
+}
+@media(max-width:525px){
+  .legend span {margin-left:0;font-size:.74rem}
+  .notice {grid-template-columns:1fr}
+  .math {text-align:left;display:flex;gap:8px;align-items:center}
+  #value {font-size:1rem}
+  footer {gap:12px}
+  details {flex-basis:100%}
+  .top span:last-child {letter-spacing:0}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="top"><span>Hide-and-Seek</span><span>Robot monitoring · Toy example</span></div>
+  <h1>Which action went wrong?</h1>
+  <p>A robot reaches for a cup twice. It drops the cup on one try. The label tells us how each run <em>ended</em>. Should every earlier action in the failed run look risky?</p>
+</header>
+
+<div class="change">
+  <fieldset>
+    <legend>Choose the training signal</legend>
+    <div class="modes">
+      <button type="button" data-mode="uniform" aria-pressed="false">Every step</button>
+      <button type="button" data-mode="peaks" aria-pressed="false">Peaks only</button>
+      <button type="button" data-mode="both" aria-pressed="true">Peaks + jump</button>
+    </div>
+  </fieldset>
+  <div class="adjust">
+    <div class="slider-header">
+      <label for="jump">Score increase at window 8</label>
+      <output id="amount" for="jump">+0.24</output>
+    </div>
+    <input id="jump" type="range" min="0" max="60" value="24" step="1" aria-describedby="tip">
+  </div>
+</div>
+
+<figure>
+  <div class="legend"><strong>Failed run</strong><strong>Successful run</strong><span>Failure score</span></div>
+  <svg id="graph" role="img" aria-labelledby="chart-title chart-desc" xmlns="http://www.w3.org/2000/svg"></svg>
+  <figcaption id="tip">Each window covers four actions. Arrows show which scores the loss pushes up or down. A dash means no direct push. Try a jump of 0.19 or less.</figcaption>
+</figure>
+<section class="notice" aria-live="polite" aria-atomic="true">
+  <div><h2 id="decision">Compare the peaks and the change</h2><p id="status"></p></div>
+  <div class="math"><div id="loss-label">Pair loss</div><output id="value"></output></div>
+</section>
+<footer>
+  <details>
+    <summary>How the training signal is calculated</summary>
+    <p>These are constructed scores for one pair of runs. Changing the loss changes its direct effect on each score. A trained network shares weights across time, so its actual update can affect many scores.</p>
+    <p><b>Every step</b> uses binary cross-entropy on the final label at all 12 windows, then averages both runs. This illustrates the uniform-label control. SAFE-MLP instead accumulates per-step scores and uses an asymmetric loss.</p>
+    <p><b>Peaks only</b> uses max(0, 1 − failed peak + successful peak). The first peak wins a tie. This is the only loss in the first 50 epochs of the reconstruction.</p>
+    <p><b>Peaks + jump</b> adds 0.1 × max(0, 0.2 − mean after + mean before) on the failed run. The largest rise starts the after period. Its index is held fixed during differentiation. The hinge turns off once the gap reaches 0.2.</p>
+    <p>The largest rise is a training proxy. At runtime, the first score meeting a calibrated threshold triggers an alarm. These toy losses use different scales and cannot rank trained models.</p>
+  </details>
+  <a href="https://arxiv.org/html/2605.30834v2#S4" target="_blank" rel="noreferrer">Read the paper · §4</a>
+</footer>
+<noscript>The controls require JavaScript. The calculation notes above remain available.</noscript>
+</main>
+<script>
+function calculate(k, mode) {
+  // Integer hundredths make the first-tie rule exact.
+  const f=[10,12,14,33,21,16,15,15+k,18+k,21+k,14+Math.round(k/2),12+Math.round(.4*k)]
+  const s=[9,12,11,18,25,16,10,11,15,16,12,10]
+  const peakF=f.indexOf(Math.max(...f))
+  const peakS=s.indexOf(Math.max(...s))
+  const rises=f.slice(1).map((value,i)=>value-f[i])
+  const onset=1+rises.indexOf(Math.max(...rises))
+  const sum=arr=>arr.reduce((a,b)=>a+b,0)
+  const post=f.length-onset
+  const inter=(100-f[peakF]+s[peakS])/100
+  const preMean=sum(f.slice(0,onset))/onset
+  const postMean=sum(f.slice(onset))/post
+  const intra=Math.max(0,(20-postMean+preMean)/100)
+  const failed=Array(f.length).fill(0)
+  const successful=Array(s.length).fill(0)
+  let loss=inter
+  if(mode==='uniform'){
+    loss=0
+    f.forEach((v,i)=>{
+      failed[i]=1/(v/100*2*f.length)
+      successful[i]=-1/((1-s[i]/100)*2*s.length)
+      loss+=(-Math.log(v/100)-Math.log(1-s[i]/100))/(2*f.length)
+    })
+  }else{
+    if(inter>0){
+      failed[peakF]=1
+      successful[peakS]=-1
+    }
+    if(mode==='both' && intra>0){
+      loss+=.1*intra
+      f.forEach((v,i)=>{failed[i]+=(i<onset?-.1/onset:.1/post)})
+    }
+  }
+  return {f,s,peakF,peakS,onset,failed,successful,inter,intra,loss,gap:(postMean-preMean)/100}
+}
+
+const get=id=>document.getElementById(id)
+const graph=get('graph')
+const slider=get('jump')
+const buttons=document.querySelectorAll('[data-mode]')
+let mode='both'
+
+function draw(r) {
+  const w=Math.max(270,Math.floor(graph.getBoundingClientRect().width))
+  const compact=w<520
+  const x0=compact?51:85, x1=w-(compact?10:21)
+  const top=30, base=compact?175:188, step=(x1-x0)/11
+  const y=v=>base-(base-top)*v/100
+  const x=i=>x0+step*i
+  const height=base+95
+  const active=mode==='both'
+  const clip=(v,a,b)=>Math.max(a,Math.min(b,v))
+  const note=active?'Largest rise at window '+(r.onset+1):'Peak scores at windows '+(r.peakF+1)+' and '+(r.peakS+1)
+  let svg='<title id="chart-title">Scores and training signals over twelve windows</title>'
+  svg+='<desc id="chart-desc">'+note+'. Failed run peak '+(r.f[r.peakF]/100).toFixed(2)+' and successful run peak '+(r.s[r.peakS]/100).toFixed(2)+'. Up and down arrows represent the direction of the training signal.</desc>'
+  function text(x,y,t,anchor='middle',cl=''){
+    return '<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" class="'+cl+'">'+t+'</text>'
+  }
+  function segment(a,b,c,d,color='var(--rule)',extra=''){
+    return '<line x1="'+a+'" y1="'+b+'" x2="'+c+'" y2="'+d+'" stroke="'+color+'" '+extra+'/>'
+  }
+  if(active){
+    const boundary=x(r.onset)-step/2
+    svg+='<rect x="'+boundary+'" y="'+(top-7)+'" width="'+(w-boundary)+'" height="'+(base-top+7)+'" rx="4" fill="var(--onset)"/>'
+    svg+=segment(boundary,top-7,boundary,base,'var(--note)','stroke-dasharray="4 4"')
+    svg+=text(clip(boundary+3,x0,w-(compact?74:155)),14,compact?'Rise · '+(r.onset+1):'Largest rise · '+(r.onset+1),'start','event')
+  }
+  for(const v of [0,25,50,75,100]){
+    svg+=segment(x0-7,y(v),x1+5,y(v))
+    svg+=text(x0-12,y(v)+4,(v/100).toFixed(2),'end')
+  }
+  for(const [seq,color,failed,peak] of [[r.s,'var(--good)',false,r.peakS],[r.f,'var(--slip)',true,r.peakF]]){
+    const points=seq.map((v,i)=>x(i)+','+y(v)).join(' ')
+    svg+='<polyline points="'+points+'" fill="none" stroke="'+color+'" stroke-width="2.7" stroke-linejoin="round" '+(failed?'':'stroke-dasharray="5 3"')+'/>'
+    seq.forEach((v,i)=>{
+      const px=x(i),py=y(v)
+      const highlighted=i===peak&&mode!=='uniform'
+      if(highlighted)svg+='<circle cx="'+px+'" cy="'+py+'" r="8" fill="var(--paper)" stroke="'+color+'" stroke-width="1.7"/>'
+      const shape=failed?'<circle cx="'+px+'" cy="'+py+'" r="3.6"':'<rect x="'+(px-3.6)+'" y="'+(py-3.6)+'" width="7.2" height="7.2"'
+      svg+=shape+' fill="'+color+'"><title>'+(failed?'Failed':'Successful')+' · window '+(i+1)+' · '+(v/100).toFixed(2)+'</title>'+(failed?'</circle>':'</rect>')
+    })
+    if(mode!=='uniform' && failed){
+      const offset=active && peak===r.onset ? Math.max(0,20-step/2) : 0
+      svg+=text(x(peak)+offset,y(seq[peak])-14,(seq[peak]/100).toFixed(2),'middle','failed signal')
+    }
+  }
+  svg+=text(x0-12,base+19,compact?'Win.':'Window','end')
+  svg+=segment(0,base+30,w,base+30)
+  for(let i=0;i<12;i++)svg+=text(x(i),base+19,i+1)
+  for(const [v,line,cl,label] of [[r.failed,base+52,'failed','Failed'],[r.successful,base+79,'success','Success']]){
+    svg+=text(x0-10,line+4,compact?(cl==='failed'?'Fail':'OK'):label,'end',cl+' signal')
+    v.forEach((p,i)=>{
+      if(!p){
+        svg+=segment(x(i)-3,line,x(i)+3,line,'var(--dim)')
+      }else{
+        const a=x(i), b=line+(p>0?-6:6), sign=p>0?1:-1
+        svg+='<path d="M'+a+' '+(b+sign*12)+'V'+b+'M'+(a-4)+' '+(b+sign*4)+'L'+a+' '+b+'L'+(a+4)+' '+(b+sign*4)+'" fill="none" stroke="var(--'+(cl==='failed'?'slip':'good')+')" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'
+      }
+    })
+  }
+  graph.setAttribute('viewBox','0 0 '+w+' '+height)
+  graph.innerHTML=svg
+}
+function render(){
+  const k=Number(slider.value), r=calculate(k,mode)
+  get('amount').textContent='+'+(k/100).toFixed(2)
+  slider.setAttribute('aria-valuetext','increase of '+(k/100).toFixed(2))
+  buttons.forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode))
+  const p=r.peakF+1, q=r.peakS+1, j=r.onset+1
+  let title,detail
+  if(mode==='uniform'){
+    title='The final label reaches every window'
+    detail='All 12 scores in the failed run are pushed up, even during the approach. All 12 in the successful run are pushed down.'
+  } else if(mode==='peaks'){
+    title='Two windows carry the direct signal'
+    detail='Raise the failed peak at '+p+' and lower the successful peak at '+q+'. A brief early disturbance can win if the late slip is too small.'
+  } else {
+    title='The largest rise is at window '+j
+    detail='The average after the rise is '+r.gap.toFixed(3)+' higher than before. '+(r.intra>0?
+      'Below the 0.20 margin, the extra loss lowers earlier scores and raises scores from '+j+' onward.':
+      'The 0.20 margin is already met, so only the two peaks receive a direct signal.')
+  }
+  get('decision').textContent=title
+  get('status').textContent=detail
+  get('loss-label').textContent=mode==='uniform'?'Mean BCE':mode==='peaks'?'Peak loss':'Combined loss'
+  get('value').textContent=r.loss.toFixed(3)
+  draw(r)
+}
+buttons.forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.mode;render()}))
+slider.addEventListener('input',render)
+render()
+new ResizeObserver(()=>draw(calculate(Number(slider.value),mode))).observe(graph)
+</script>
+</body>
+</html>

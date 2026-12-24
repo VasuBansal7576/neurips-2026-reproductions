@@ -1,0 +1,153 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How early is early? · Hide-and-Seek</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light dark;--ink:var(--foreground,#162b32);--sub:color-mix(in srgb,var(--ink) 76%,transparent);--edge:var(--border,#ccd8da);--surface:var(--card,#ffffff);--timer:var(--chart-2,#007359);--det:var(--chart-4,#8344a3);--r:var(--radius,9px);--tint:color-mix(in srgb,var(--timer) 10%,transparent);--track:color-mix(in srgb,var(--ink) 9%,transparent)}
+@media(prefers-color-scheme:dark){:root{--ink:var(--foreground,#ebf4f2);--edge:var(--border,#43545c);--surface:var(--card,#1c2c34);--timer:var(--chart-2,#6de0c1);--det:var(--chart-4,#c8a3ff)}}
+body{margin:0;color:var(--ink);font:14px/1.4 var(--font-sans,system-ui);font-variant-numeric:tabular-nums}
+main{max-width:820px;margin:auto}
+h1,h2,p{margin:0}
+h1{font-weight:655;font-size:clamp(22px,3.4vw,29px);line-height:1.12;letter-spacing:-.04em}
+h2{font-size:17px;font-weight:650;letter-spacing:-.025em}
+small,.hint,.dim,footer{font-size:12px;color:var(--sub)}
+label{font-weight:500}input,select,button{color:inherit;font:inherit;cursor:pointer}
+button,select{background:var(--surface);max-width:100%;font-size:12px;border:1px solid var(--edge);padding:5px 8px;border-radius:var(--r);min-height:30px}
+button:hover{border-color:var(--timer)}
+button[aria-pressed=true]{background:var(--tint);border-color:var(--timer);font-weight:650}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+input[type=range]{width:100%;margin:0;min-width:54px;min-height:24px;accent-color:var(--timer);cursor:ew-resize}
+.line,.wrap,.head{display:flex;align-items:center;gap:6px 11px;flex-wrap:wrap}
+.line,.head{justify-content:space-between}
+.head{margin-top:12px}
+.kicker{letter-spacing:.1em;text-transform:uppercase;font-weight:640;font-size:10px;color:var(--sub);margin-bottom:5px}
+header p,.under{margin:7px 0 0;max-width:89ch}
+section{padding-top:14px;margin-top:12px;border-top:1px solid var(--edge)}
+section p{margin-top:6px}
+#steps{display:flex;gap:4px;flex-wrap:wrap}
+#steps button{font-size:12px;min-width:42px}
+.clock{display:grid;align-items:center;gap:15px;grid-template-columns:minmax(60px,1fr) auto}
+#legend{margin:7px 0 4px;font-size:12px;display:grid;grid-template-columns:1fr 93px 93px;text-align:right;column-gap:10px;align-items:end}
+#legend .n{text-align:left;color:var(--sub);font-size:11px}
+.key{display:flex;align-items:center;gap:4px;justify-content:flex-end;line-height:1.18}
+.patch,.needle{display:inline-block;flex:none}
+.patch{width:13px;height:9px;background:var(--timer);border-radius:2px}
+.needle{height:14px;width:3px;background:var(--det)}
+.chart,.tick{display:grid;grid-template-columns:94px minmax(36px,1fr) 93px 93px;align-items:center;column-gap:10px}
+.chart{min-height:36px}
+.chart b,.chart output{text-align:right;font-size:16px;letter-spacing:-.02em;font-weight:620}
+.chart span{font-size:13px;font-weight:530}
+.plot{position:relative;height:15px;border-radius:4px;background:var(--track);isolation:isolate}
+.plot .measure{position:absolute;left:0;top:0;height:15px;background:var(--timer);border-radius:4px}
+.plot .grid{position:absolute;top:0;width:100%;height:15px;background:linear-gradient(90deg,color-mix(in srgb,var(--surface) 45%,transparent) 1px,transparent 1px);background-size:25%}
+.ref{position:absolute;width:3px;height:25px;top:-5px;transform:translateX(-50%);background:var(--det);box-shadow:0 0 0 1.5px var(--surface)}
+.tick{font-size:10px;color:var(--sub);margin-top:-2px}.tick>div{grid-column:2;display:flex;justify-content:space-between}
+#result{font-weight:615;line-height:1.35;margin:7px 0 2px}
+#conditions{max-width:96ch}
+.secondary{display:grid;grid-template-columns:minmax(170px,1fr) minmax(180px,1fr);gap:8px 28px;align-items:center;margin:7px 0}
+.bound{display:flex;align-items:center;gap:13px}
+#fraction{font-size:clamp(24px,4vw,34px);font-weight:660;line-height:1.1;white-space:nowrap;letter-spacing:-.045em}
+#fractionLabel{font-size:13px}
+#lead{accent-color:var(--det)}
+#leadTitle{font-size:13px}
+#leadText{font-weight:630}
+#legend b{font-weight:570}
+.explain{margin:8px 0;font-size:12px;color:var(--sub)}
+footer{margin-top:11px;padding-top:8px;border-top:1px solid var(--edge);font-size:11px}
+footer a{color:inherit;text-underline-offset:2px}
+@media(max-width:574px){.clock{grid-template-columns:1fr;gap:2px}
+.head{gap:4px}#steps{gap:6px}#steps button{flex:1;min-width:35px}
+.secondary{grid-template-columns:1fr;gap:3px}#legend{grid-template-columns:1fr 65px 65px}
+.chart,.tick{grid-template-columns:76px minmax(35px,1fr) 65px 65px;column-gap:6px}
+#legend{column-gap:6px;font-size:11px}.chart b,.chart output{font-size:14px}.chart span{font-size:12px}
+.chart{min-height:43px}.tick span:nth-child(even){visibility:hidden}
+#legend .n{font-size:10px}.key{text-align:right}.hint,small,.dim,.explain{font-size:11.7px}
+.wrap{gap:5px}button,select{padding:5px;font-size:12px}.head select{font-size:11.5px}
+.bound{gap:10px}.secondary p{font-size:12px}h2{font-size:16px}}
+@media(max-width:314px){
+#legend{grid-template-columns:1fr 53px 53px}
+.chart,.tick{grid-template-columns:65px minmax(21px,1fr) 53px 53px;column-gap:5px}
+.chart b,.chart output{font-size:12px}.chart span{font-size:11px}
+#legend{font-size:10px}.tick span:nth-child(3){display:none}.patch{width:6px;height:6px}.key{gap:3px}#steps{gap:3px}
+}
+body{padding:clamp(12px,3vw,30px)}main{padding-bottom:10px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="kicker">OpenVLA · LIBERO-10 · Table 1</div>
+<h1>How early is a robot’s failure warning?</h1>
+<p>Imagine a timer that rings once if the robot is still working. It sees no images and reads no model outputs. A failed attempt lasts 520 actions under the reported length assumptions.</p>
+</header>
+<div class="head">
+<div class="wrap"><label for="role" class="dim">Test</label><select id="role"><option value="unseen">New tasks · 150</option><option value="seen">Familiar · 105</option></select>
+<select id="spread" aria-label="Interpretation of reported duration spread">
+<option value="both">Use reported spread</option><option value="sample">Sample SD</option><option value="population">Population SD</option><option value="none">Mean only</option>
+</select></div>
+</div>
+<div class="head"><label for="cut">Ring at action <b id="time">520</b></label><span id="left" class="dim"></span></div>
+<div class="clock"><input id="cut" type="range" min="1" max="520" value="520" step="1">
+<div id="steps"><button>420</button><button>500</button><button>516</button><button>517</button><button>520</button></div></div>
+<div id="legend"><span class="n" id="series"></span><span class="key"><i class="patch"></i>Timer bound</span><span class="key"><i class="needle"></i>Paper mean</span></div>
+<div class="chart"><span>Weighted accuracy</span><div class="plot" aria-hidden="true"><i class="measure" id="acc"></i><i class="grid"></i><i class="ref" id="accRef"></i></div>
+<output id="wFloor"></output><b id="wPaper"></b></div>
+<div class="chart"><span>Time-weighted score</span><div class="plot" aria-hidden="true"><i class="measure" id="timer"></i><i class="grid"></i><i class="ref" id="timeRef"></i></div>
+<output id="tCeil"></output><b id="tPaper"></b></div>
+<div class="tick"><div><span>0</span><span>25</span><span>50</span><span>75</span><span>100%</span></div></div>
+<div aria-live="polite" aria-atomic="true"><p id="result"></p>
+<p id="conditions" class="hint"></p></div>
+<p class="explain">These bounds assume each test split uses distinct episodes from the authors’ 500 runs. Lengths must count actions and the alarm must be observable. The timer has no false-alarm calibration. Paper means vary across splits.</p>
+<section>
+<div class="line"><h2>What the real detectors tell us</h2><select id="detector" aria-label="Reported detector"><option value="hide_seek">Hide-and-Seek</option><option value="safe_mlp">SAFE-MLP</option><option value="safe_lstm">SAFE-LSTM</option></select></div>
+<p class="hint" id="report"></p>
+<div class="secondary">
+<div><div class="line"><label for="lead" id="leadTitle">Minimum time left</label><output id="leadText"></output></div><input id="lead" type="range" min="0" max="100" step="1" value="20"></div>
+<div class="bound" aria-live="polite"><output id="fraction"></output><span id="fractionLabel"></span></div>
+</div>
+<p class="hint" id="why"></p>
+</section>
+<footer>Derived from <a href="https://arxiv.org/pdf/2605.30834v2#page=6">Table 1</a>, <a href="https://arxiv.org/pdf/2605.30834v2#page=21">the score definitions</a>, <a href="https://arxiv.org/pdf/2605.30834v2#page=26">the split sizes</a> and <a href="https://openreview.net/forum?id=iM3BORT60x&amp;noteId=ZpBMcoJfFJ">the authors’ duration summary</a>. This test cannot identify how a trained detector works. The assigned reproduction remains inconclusive.</footer>
+</main>
+<script>
+'use strict';
+const raw={"grid":[[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[255,255,255,0],[254,254,255,0],[254,254,255,0],[253,253,255,0],[253,253,255,0],[252,252,255,0],[252,252,255,0],[252,252,255,0],[251,251,255,0],[251,251,255,0],[250,250,255,0],[250,250,255,0],[250,250,255,0],[249,249,255,0],[249,249,255,0],[248,248,255,0],[248,248,255,0],[247,248,255,0],[247,247,255,0],[247,247,255,0],[246,246,255,0],[246,246,255,0],[246,246,255,0],[245,245,255,0],[245,245,255,0],[244,244,255,0],[244,244,255,0],[244,244,254,0],[243,243,253,0],[243,243,252,0],[243,243,251,0],[242,242,250,0],[242,242,250,0],[242,242,249,0],[241,241,248,0],[241,241,247,0],[241,241,246,0],[240,240,245,0],[240,240,244,0],[239,240,244,0],[239,239,243,0],[239,239,242,0],[238,239,241,0],[238,238,240,0],[238,238,240,0],[238,238,239,0],[237,237,238,0],[237,237,237,0],[236,236,236,0],[235,235,236,0],[233,233,235,0],[231,231,234,0],[230,229,233,0],[228,228,233,0],[226,226,232,0],[224,224,231,0],[222,222,230,0],[220,220,230,0],[218,218,229,0],[216,216,228,0],[214,214,228,0],[212,212,227,0],[210,210,226,0],[208,208,225,0],[206,206,225,0],[204,204,224,0],[202,202,223,0],[200,200,223,0],[198,198,222,0],[196,196,221,0],[194,193,221,0],[192,191,220,0],[189,189,219,0],[187,187,219,0],[185,185,218,0],[183,183,217,0],[181,181,217,0],[179,179,216,0],[177,176,215,0],[175,174,215,0],[173,172,214,0],[170,170,213,0],[168,168,213,0],[166,166,212,0],[164,164,212,0],[162,162,211,0],[160,160,210,0],[158,158,210,0],[156,156,209,0],[154,154,208,0],[152,152,208,0],[151,150,207,0],[149,148,207,0],[147,147,206,0],[145,145,205,0],[143,143,205,0],[141,141,204,0],[139,139,204,0],[138,137,203,0],[136,136,203,0],[134,134,202,0],[133,132,201,0],[131,131,201,0],[129,129,200,0],[127,127,200,0],[126,126,199,0],[124,124,199,0],[123,122,198,0],[121,121,198,0],[120,119,197,0],[118,118,197,0],[117,116,196,0],[115,115,195,0],[114,113,195,0],[112,112,194,0],[111,110,194,0],[109,109,193,0],[108,108,193,0],[107,106,192,0],[105,105,192,0],[104,104,191,0],[103,102,191,0],[101,101,190,0],[100,100,190,0],[99,99,189,0],[98,97,189,0],[96,96,188,0],[95,95,188,0],[94,94,187,0],[93,93,187,0],[92,91,186,0],[90,90,186,0],[89,89,185,0],[88,88,185,0],[87,87,184,0],[86,86,184,0],[85,85,184,0],[84,84,183,0],[83,83,183,0],[82,82,182,0],[81,81,182,0],[80,80,181,0],[79,79,181,0],[78,78,180,0],[77,77,180,0],[76,76,179,0],[75,75,179,0],[75,74,179,0],[74,74,178,0],[73,73,178,0],[72,72,177,0],[71,71,177,0],[70,70,176,0],[70,69,176,0],[69,69,175,0],[68,68,175,0],[67,67,175,0],[66,66,174,0],[66,65,174,0],[65,65,173,0],[64,64,173,0],[64,63,173,0],[63,63,172,0],[62,62,172,0],[61,61,171,0],[61,61,171,0],[60,60,171,0],[59,59,170,0],[59,59,170,0],[58,58,169,0],[58,57,169,0],[57,57,169,0],[56,56,168,0],[56,56,168,0],[55,55,167,0],[54,54,167,0],[54,54,167,0],[53,53,166,0],[53,53,166,0],[52,52,165,0],[52,52,165,0],[51,51,165,0],[51,50,164,0],[50,50,164,0],[50,49,164,0],[49,49,163,0],[49,48,163,0],[48,48,162,0],[48,47,162,0],[47,47,162,0],[47,47,161,0],[46,46,161,0],[46,46,161,0],[45,45,160,0],[45,45,160,0],[44,44,160,0],[44,44,159,0],[44,43,159,0],[43,43,159,0],[43,43,158,0],[42,42,158,0],[42,42,157,0],[41,41,157,0],[41,41,157,0],[41,41,156,0],[40,40,156,0],[40,40,156,0],[40,39,155,0],[39,39,155,0],[39,39,155,0],[38,38,154,0],[38,38,154,0],[38,38,154,0],[37,37,153,0],[37,37,153,0],[37,37,153,0],[36,36,152,0],[36,36,152,0],[36,36,152,0],[35,35,152,0],[35,35,151,0],[35,35,151,0],[34,34,151,0],[34,34,150,0],[34,34,150,0],[34,33,150,0],[33,33,149,0],[33,33,149,0],[33,33,149,0],[32,32,148,0],[32,32,148,0],[32,32,148,0],[32,31,147,0],[31,31,147,0],[31,31,147,0],[31,31,147,0],[30,30,146,0],[30,30,146,0],[30,30,146,0],[30,30,145,0],[29,29,145,0],[29,29,145,0],[29,29,145,0],[29,29,144,0],[28,28,144,0],[28,28,144,0],[28,28,143,0],[28,28,143,0],[28,27,143,0],[27,27,143,0],[27,27,142,1],[27,27,142,1],[27,27,142,1],[26,26,141,1],[26,26,141,1],[26,26,141,1],[26,26,141,2],[26,26,140,2],[25,25,140,3],[25,25,140,4],[25,25,139,6],[25,25,139,12]],"methods":{"seen":{"hide_seek":{"bACC":{"mean":0.852,"sd":0.051},"wACC":{"mean":0.853,"sd":0.052},"TWA":{"mean":0.66,"sd":0.035}},"safe_mlp":{"bACC":{"mean":0.823,"sd":0.036},"wACC":{"mean":0.819,"sd":0.034},"TWA":{"mean":0.63,"sd":0.056}},"safe_lstm":{"bACC":{"mean":0.67,"sd":0.1},"wACC":{"mean":0.665,"sd":0.104},"TWA":{"mean":0.593,"sd":0.039}}},"unseen":{"hide_seek":{"bACC":{"mean":0.834,"sd":0.036},"wACC":{"mean":0.828,"sd":0.034},"TWA":{"mean":0.663,"sd":0.01}},"safe_mlp":{"bACC":{"mean":0.775,"sd":0.062},"wACC":{"mean":0.741,"sd":0.082},"TWA":{"mean":0.59,"sd":0.039}},"safe_lstm":{"bACC":{"mean":0.686,"sd":0.133},"wACC":{"mean":0.666,"sd":0.152},"TWA":{"mean":0.553,"sd":0.108}}}},"lead":{"seen":{"hide_seek":{"lower":0.45248227,"curve":[0.703,0.3151010101010101,0.31112244897959185,0.3070618556701031,0.30291666666666667,0.2986842105263158,0.29436170212765955,0.28994623655913976,0.28543478260869565,0.28082417582417585,0.2761111111111111,0.2712921348314607,0.26636363636363636,0.26132183908045975,0.2561627906976744,0.25088235294117645,0.2454761904761905,0.2399397590361446,0.23426829268292684,0.2284567901234568,0.2225,0.21639240506329113,0.21012820512820513,0.2037012987012987,0.19710526315789473,0.19033333333333333,0.18337837837837836,0.17623287671232876,0.1688888888888889,0.16133802816901407,0.15357142857142858,0.14557971014492754,0.1373529411764706,0.12888059701492538,0.12015151515151515,0.11115384615384616,0.101875,0.0923015873015873,0.08241935483870967,0.07221311475409836,0.06166666666666667,0.05076271186440678,0.03948275862068965,0.027807017543859648,0.015714285714285715,0.003181818181818182,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]},"safe_mlp":{"lower":0.400309119,"curve":[0.645,0.2550808080808081,0.2510816326530612,0.247,0.24283333333333335,0.23857894736842106,0.2342340425531915,0.22979569892473117,0.2252608695652174,0.22062637362637363,0.21588888888888888,0.2110449438202247,0.2060909090909091,0.20102298850574712,0.1958372093023256,0.1905294117647059,0.1850952380952381,0.1795301204819277,0.17382926829268291,0.16798765432098767,0.162,0.1558607594936709,0.14956410256410257,0.1431038961038961,0.1364736842105263,0.12966666666666668,0.12267567567567568,0.1154931506849315,0.10811111111111112,0.10052112676056338,0.09271428571428571,0.08468115942028985,0.07641176470588236,0.0678955223880597,0.05912121212121212,0.050076923076923074,0.04075,0.031126984126984128,0.021193548387096774,0.010934426229508196,0.0003333333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]},"safe_lstm":{"lower":0.542521994,"curve":[0.339,0.18342424242424243,0.18181632653061225,0.18017525773195878,0.1785,0.17678947368421052,0.17504255319148937,0.17325806451612905,0.17143478260869566,0.16957142857142857,0.16766666666666666,0.1657191011235955,0.16372727272727272,0.1616896551724138,0.15960465116279068,0.1574705882352941,0.15528571428571428,0.15304819277108433,0.1507560975609756,0.1484074074074074,0.146,0.14353164556962025,0.141,0.13840259740259742,0.13573684210526316,0.133,0.1301891891891892,0.12730136986301369,0.12433333333333334,0.12128169014084507,0.11814285714285715,0.11491304347826087,0.11158823529411764,0.1081641791044776,0.10463636363636364,0.101,0.09725,0.09338095238095238,0.08938709677419354,0.08526229508196721,0.081,0.07659322033898305,0.07203448275862069,0.0673157894736842,0.06242857142857143,0.05736363636363637,0.05211111111111111,0.046660377358490567,0.041,0.03511764705882353,0.029,0.02263265306122449,0.016,0.009085106382978724,0.0018695652173913043,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]}},"unseen":{"hide_seek":{"lower":0.485799701,"curve":[0.667,0.32152525252525255,0.3179795918367347,0.31436082474226806,0.31066666666666665,0.3068947368421053,0.30304255319148937,0.29910752688172043,0.2950869565217391,0.290978021978022,0.2867777777777778,0.28248314606741576,0.2780909090909091,0.2735977011494253,0.269,0.26429411764705885,0.25947619047619047,0.2545421686746988,0.24948780487804878,0.24430864197530863,0.239,0.23355696202531645,0.22797435897435897,0.22224675324675325,0.21636842105263157,0.21033333333333334,0.20413513513513515,0.19776712328767124,0.1912222222222222,0.18449295774647886,0.17757142857142857,0.17044927536231885,0.16311764705882353,0.1555671641791045,0.1477878787878788,0.13976923076923076,0.1315,0.12296825396825396,0.11416129032258064,0.1050655737704918,0.09566666666666666,0.08594915254237288,0.07589655172413794,0.06549122807017543,0.054714285714285715,0.04354545454545455,0.031962962962962964,0.019943396226415094,0.007461538461538461,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]},"safe_mlp":{"lower":0.324863884,"curve":[0.549,0.17524242424242426,0.1714081632653061,0.16749484536082473,0.1635,0.15942105263157894,0.15525531914893617,0.151,0.14665217391304347,0.1422087912087912,0.13766666666666666,0.13302247191011235,0.12827272727272726,0.12341379310344827,0.11844186046511627,0.11335294117647059,0.10814285714285714,0.10280722891566266,0.09734146341463415,0.09174074074074073,0.086,0.08011392405063292,0.07407692307692308,0.06788311688311688,0.061526315789473686,0.055,0.048297297297297294,0.04141095890410959,0.034333333333333334,0.027056338028169015,0.019571428571428573,0.011869565217391305,0.003941176470588235,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]},"safe_lstm":{"lower":0.28150134,"curve":[0.371,0.1022929292929293,0.09953061224489795,0.09671134020618556,0.09383333333333334,0.09089473684210526,0.0878936170212766,0.0848279569892473,0.08169565217391304,0.0784945054945055,0.07522222222222222,0.07187640449438203,0.06845454545454545,0.06495402298850575,0.061372093023255817,0.057705882352941176,0.05395238095238095,0.050108433734939756,0.04617073170731707,0.0421358024691358,0.038,0.03375949367088608,0.02941025641025641,0.02494805194805195,0.020368421052631577,0.015666666666666666,0.010837837837837839,0.005876712328767123,0.0007777777777777777,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]}}}}, get=k=>document.getElementById(k);
+const percent=(x,d=2)=>(100*x).toFixed(d)+'%', put=(k,v)=>get(k).textContent=v;
+const floorPct=(x,d)=>percent(Math.floor(x*100*10**d+1e-7)/(100*10**d),d);
+const ceilPct=(x,d)=>percent(Math.ceil(x*100*10**d-1e-7)/(100*10**d),d);
+function paint(){
+ const r=get('role').value, spread=get('spread').value, t=Number(get('cut').value);
+ const n=r==='unseen'?150:105,det=raw.methods[r].hide_seek,base=raw.grid[t-1];
+ const fp=spread==='none'?base[2]:spread==='both'?Math.max(base[0],base[1]):spread==='sample'?base[1]:base[0];
+ const miss=spread==='none'?base[3]:0;
+ const lo=Math.max(0,1-(fp+miss)/n),hi=1-t/1040;
+ const pw=det.wACC.mean,pt=det.TWA.mean;
+ const better=lo>pw+.0005;
+ put('time',t); put('left',(520-t)+' actions before timeout');
+ get('cut').setAttribute('aria-valuetext','action '+t);
+ for(const b of get('steps').children)b.setAttribute('aria-pressed',String(Number(b.textContent)===t));
+ put('series','Timer vs Hide-and-Seek');
+ for(const [k,v] of [['acc',lo],['timer',hi]])get(k).style.width=(v*100)+'%';
+ for(const [k,v] of [['accRef',pw],['timeRef',pt]])get(k).style.left=(v*100)+'%';
+ put('wFloor','≥'+floorPct(lo,2));put('tCeil','≤'+ceilPct(hi,2));
+ put('wPaper',percent(pw,1));put('tPaper',percent(pt,1));
+ let msg=better?'The timer clears the reported weighted-accuracy mean, even after rounding.':'The timer has no guaranteed advantage on weighted accuracy.';
+ if(hi<pt-.0005)msg+=' It cannot match the time-weighted score.';
+ put('result',msg);
+ put('conditions',spread==='none'?'Dropping the spread assumption allows up to '+fp+' false alarms and '+miss+' missed failures across all 500 runs.':
+   'If the reported spreads are episode standard deviations, all 245 failures reach the timer. At most '+fp+' of 255 successes do too. At least '+Math.max(0,n-fp)+' of '+n+' test cases score correctly.');
+ const h=Number(get('lead').value), k=get('detector').value, m=raw.methods[r][k], f=raw.lead[r][k];
+ const bound=f.curve[h],name=get('detector').selectedOptions[0].textContent;
+ put('report',name+' averaged '+percent(m.bACC.mean,1)+' balanced accuracy and '+percent(m.TWA.mean,1)+' time-weighted accuracy. These two numbers constrain how late alarms could be.');
+ put('leadText',h+'%');get('lead').setAttribute('aria-valuetext',h+' percent of the run remaining');
+ put('fraction',bound>0?'≥'+floorPct(bound,1):'0%');
+ put('fractionLabel',bound>0?'of failures must have an alarm with this much time left.':'is the lower bound. The two scores alone give no positive guarantee here.');
+ put('why','Among detected failures, the average fraction of the run remaining was at least '+floorPct(f.lower,1)+'. This calculation uses the paper’s split and threshold averages. It needs no assumptions about episode lengths. Time remaining is measured to the end of the run. The mistake may already have happened.');
+ return [lo,hi,bound];
+}
+for(const k of ['role','detector','spread'])get(k).addEventListener('change',paint);
+for(const k of ['cut','lead'])get(k).addEventListener('input',paint);
+for(const b of get('steps').children)b.onclick=()=>{get('cut').value=b.textContent;paint()};
+paint();
+</script>
+</body></html>

@@ -1,0 +1,13 @@
+test_all_blocked (test_leasebench.Checks) ... ok
+test_decomposition (test_leasebench.Checks) ... ok
+test_exhaustive_tree (test_leasebench.Checks) ... ok
+test_inputs (test_leasebench.Checks) ... ok
+test_repeat_after_expiry (test_leasebench.Checks) ... ok
+test_switch (test_leasebench.Checks) ... ok
+test_trace (test_leasebench.Checks) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.026s
+
+OK
+Wrote 864 conditions

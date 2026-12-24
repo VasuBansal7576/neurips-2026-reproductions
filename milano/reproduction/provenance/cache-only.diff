@@ -1,0 +1,56 @@
+--- pilot/learn.py
++++ src/learn.py
+@@ -83,12 +83,12 @@
+     def tensor(self, x):
+         return torch.as_tensor(x, device=self.device, dtype=torch.float32)
+ 
+-    def update(self):
++    def update(self, pair_fn=pair):
+         start = perf_counter()
+         e = self.steps
+         z = annulus(self.batch, 1000*e+self.seed)
+         x = sample_target(self.target, self.batch, 1000*e+self.seed+1)
+-        order, iters, err, hungarian_s = pair(z, x)
++        order, iters, err, hungarian_s = pair_fn(z, x)
+         data_seconds = perf_counter() - start
+         u, v = self.tensor(z), self.tensor(x[order])
+         t = torch.rand((self.batch,), device=self.device)[:, None]
+--- pilot/experiment.py
++++ src/experiment.py
+@@ -54,7 +54,7 @@
+                 torch_threads=torch.get_num_threads())
+ 
+ 
+-def run_stage(grid_bytes, stage, device, resume=None, deadline=None):
++def run_stage(grid_bytes, stage, device, resume=None, deadline=None, blocks=None):
+     wall = time.monotonic()
+     pilot = stage == "pilot"
+     seed = 21 if pilot else int(stage)
+@@ -90,16 +90,26 @@
+             raise ValueError("Wrong continuation point")
+         report["resumed_sha256"]=hashlib.sha256(resume).hexdigest()
+     report.update(parameters=sum(p.numel() for p in fit.net.parameters()),first_step=fit.steps+1)
++    matching=None
++    if blocks is not None:
++        from coupling_cache import CheckedPairs
++        matching=CheckedPairs(target,seed,fit.steps,limit,blocks,recheck=True)
++        report["assignment_block_sha256"]=[hashlib.sha256(b).hexdigest() for b in blocks]
+     rows=[]
+     t0=time.monotonic()
+     while fit.steps < limit:
+         budget_check()
+-        row=fit.update()
++        row=fit.update() if matching is None else fit.update(matching)
++        if matching is not None:
++            row["cpu_cached_assignment_s"]=row.pop("assignment_s")
++            row["gpu_draw_and_verify_s"]=row.pop("sampling_ot_s")
+         row["seed"]=seed
+         rows.append(row)
+         if pilot or fit.steps%50==0 or len(rows)==1:
+             print("STEP",json.dumps(row,sort_keys=True,allow_nan=False),flush=True)
+     report["training_s"]=time.monotonic()-t0
++    if matching is not None:
++        report["cached_assignment_check"]=matching.finish()
+     outputs[f"steps-{stage}.jsonl"]=("".join(json.dumps(r,sort_keys=True,allow_nan=False)+"\n"
+                                               for r in rows)).encode()
+     budget_check()

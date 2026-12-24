@@ -1,0 +1,826 @@
+{
+  "2_1_original": {
+    "stale": 6.245625,
+    "done": 1.754375,
+    "miss": 2.3821875,
+    "locked": 0.0,
+    "cancelled": 1.1121875
+  },
+  "2_1_silent": {
+    "stale": 0.0,
+    "done": 0.0,
+    "miss": 7.5665625,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "2_1_append": {
+    "stale": 6.399375,
+    "done": 1.850625,
+    "miss": 2.12125,
+    "locked": 0.0,
+    "cancelled": 1.123125
+  },
+  "2_1_fifo": {
+    "stale": 5.084375,
+    "done": 2.8046875,
+    "miss": 1.9659375,
+    "locked": 0.0,
+    "cancelled": 1.639375
+  },
+  "2_1_latest": {
+    "stale": 5.0396875,
+    "done": 2.84375,
+    "miss": 1.951875,
+    "locked": 0.0,
+    "cancelled": 1.6590625
+  },
+  "2_1_stops_first": {
+    "stale": 4.8565625,
+    "done": 2.0559375,
+    "miss": 2.2659375,
+    "locked": 0.0,
+    "cancelled": 2.3159375
+  },
+  "2_1_routes": {
+    "stale": 5.315625,
+    "done": 3.3853125,
+    "miss": 1.731875,
+    "locked": 0.0,
+    "cancelled": 1.0615625
+  },
+  "2_1_masks": {
+    "stale": 5.0396875,
+    "done": 1.7175,
+    "miss": 3.078125,
+    "locked": 0.0,
+    "cancelled": 1.6590625
+  },
+  "2_1_joint": {
+    "stale": 5.5275,
+    "done": 2.3284375,
+    "miss": 2.1434375,
+    "locked": 0.0,
+    "cancelled": 1.495
+  },
+  "2_1_protected": {
+    "stale": 4.456875,
+    "done": 2.75,
+    "miss": 2.3653125,
+    "locked": 0.0,
+    "cancelled": 1.9221875
+  },
+  "2_1_closed": {
+    "stale": 0.0,
+    "done": 1.8709375,
+    "miss": 5.695625,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "2_1_guard": {
+    "stale": 0.0,
+    "done": 1.2321875,
+    "miss": 6.334375,
+    "locked": 0.9590625,
+    "cancelled": 3.9278125
+  },
+  "2_1_free_guard": {
+    "stale": 0.0,
+    "done": 2.1215625,
+    "miss": 5.445,
+    "locked": 0.9590625,
+    "cancelled": 3.9278125
+  },
+  "2_1_ignore_lock": {
+    "stale": 5.6940625,
+    "done": 2.6078125,
+    "miss": 2.0571875,
+    "locked": 0.9590625,
+    "cancelled": 1.1353125
+  },
+  "2_2_original": {
+    "stale": 6.245625,
+    "done": 1.754375,
+    "miss": 2.3821875,
+    "locked": 0.0,
+    "cancelled": 1.1121875
+  },
+  "2_2_silent": {
+    "stale": 0.0,
+    "done": 0.0,
+    "miss": 7.5665625,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "2_2_append": {
+    "stale": 6.31,
+    "done": 1.7746875,
+    "miss": 2.2809375,
+    "locked": 0.0,
+    "cancelled": 1.12875
+  },
+  "2_2_fifo": {
+    "stale": 5.5428125,
+    "done": 2.3065625,
+    "miss": 2.1653125,
+    "locked": 0.0,
+    "cancelled": 1.4796875
+  },
+  "2_2_latest": {
+    "stale": 5.54125,
+    "done": 2.3065625,
+    "miss": 2.1653125,
+    "locked": 0.0,
+    "cancelled": 1.48125
+  },
+  "2_2_stops_first": {
+    "stale": 5.0178125,
+    "done": 1.7975,
+    "miss": 2.363125,
+    "locked": 0.0,
+    "cancelled": 2.3159375
+  },
+  "2_2_routes": {
+    "stale": 5.7503125,
+    "done": 2.599375,
+    "miss": 2.049375,
+    "locked": 0.0,
+    "cancelled": 1.0953125
+  },
+  "2_2_masks": {
+    "stale": 5.0734375,
+    "done": 1.6709375,
+    "miss": 3.105,
+    "locked": 0.0,
+    "cancelled": 1.645
+  },
+  "2_2_joint": {
+    "stale": 5.8765625,
+    "done": 1.801875,
+    "miss": 2.3346875,
+    "locked": 0.0,
+    "cancelled": 1.48125
+  },
+  "2_2_protected": {
+    "stale": 5.1975,
+    "done": 2.25125,
+    "miss": 2.3778125,
+    "locked": 0.0,
+    "cancelled": 1.6678125
+  },
+  "2_2_closed": {
+    "stale": 0.0,
+    "done": 0.9490625,
+    "miss": 6.6175,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "2_2_guard": {
+    "stale": 0.0,
+    "done": 0.175,
+    "miss": 7.3915625,
+    "locked": 0.9775,
+    "cancelled": 3.9278125
+  },
+  "2_2_free_guard": {
+    "stale": 0.0,
+    "done": 1.10375,
+    "miss": 6.4628125,
+    "locked": 0.9775,
+    "cancelled": 3.9278125
+  },
+  "2_2_ignore_lock": {
+    "stale": 6.229375,
+    "done": 1.765625,
+    "miss": 2.3778125,
+    "locked": 0.9775,
+    "cancelled": 1.1215625
+  },
+  "4_1_original": {
+    "stale": 6.245625,
+    "done": 1.754375,
+    "miss": 2.3821875,
+    "locked": 0.0,
+    "cancelled": 1.1121875
+  },
+  "4_1_silent": {
+    "stale": 0.0,
+    "done": 0.0,
+    "miss": 7.5665625,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "4_1_append": {
+    "stale": 6.4184375,
+    "done": 1.9684375,
+    "miss": 1.965625,
+    "locked": 0.0,
+    "cancelled": 1.141875
+  },
+  "4_1_fifo": {
+    "stale": 4.1371875,
+    "done": 3.683125,
+    "miss": 1.6103125,
+    "locked": 0.0,
+    "cancelled": 2.06375
+  },
+  "4_1_latest": {
+    "stale": 3.868125,
+    "stale_guard_minus": [
+      -3.868125,
+      -3.9428125,
+      -3.7903125
+    ],
+    "done": 3.9284375,
+    "done_guard_minus": [
+      -0.6159375,
+      -0.699375,
+      -0.5346875
+    ],
+    "miss": 1.514375,
+    "locked": 0.0,
+    "cancelled": 2.1834375
+  },
+  "4_1_stops_first": {
+    "stale": 3.6109375,
+    "done": 2.6309375,
+    "miss": 2.0265625,
+    "locked": 0.0,
+    "cancelled": 3.2259375
+  },
+  "4_1_routes": {
+    "stale": 4.6175,
+    "done": 4.776875,
+    "miss": 1.1709375,
+    "locked": 0.0,
+    "cancelled": 0.9290625
+  },
+  "4_1_masks": {
+    "stale": 3.868125,
+    "done": 1.703125,
+    "miss": 3.7396875,
+    "locked": 0.0,
+    "cancelled": 2.1834375
+  },
+  "4_1_joint": {
+    "stale": 4.796875,
+    "done": 2.965625,
+    "miss": 1.885,
+    "locked": 0.0,
+    "cancelled": 1.846875
+  },
+  "4_1_protected": {
+    "stale": 2.754375,
+    "stale_guard_minus": [
+      -2.754375,
+      -2.829375,
+      -2.67875
+    ],
+    "done": 3.7415625,
+    "done_guard_minus": [
+      -0.4290625,
+      -0.51625,
+      -0.3440625
+    ],
+    "miss": 2.3153125,
+    "locked": 0.0,
+    "cancelled": 2.683125
+  },
+  "4_1_closed": {
+    "stale": 0.0,
+    "stale_guard_minus": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "done": 3.588125,
+    "done_guard_minus": [
+      -0.275625,
+      -0.3271875,
+      -0.219375
+    ],
+    "miss": 3.9784375,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "4_1_guard": {
+    "stale": 0.0,
+    "done": 3.3125,
+    "miss": 4.2540625,
+    "locked": 0.889375,
+    "cancelled": 3.9278125
+  },
+  "4_1_free_guard": {
+    "stale": 0.0,
+    "done": 4.074375,
+    "miss": 3.4921875,
+    "locked": 0.889375,
+    "cancelled": 3.9278125
+  },
+  "4_1_ignore_lock": {
+    "stale": 4.58375,
+    "stale_guard_minus": [
+      -4.58375,
+      -4.6759375,
+      -4.4859375
+    ],
+    "done": 4.185625,
+    "done_guard_minus": [
+      -0.873125,
+      -0.941875,
+      -0.8071875
+    ],
+    "miss": 1.499375,
+    "locked": 0.889375,
+    "cancelled": 1.225625
+  },
+  "4_2_original": {
+    "stale": 6.245625,
+    "done": 1.754375,
+    "miss": 2.3821875,
+    "locked": 0.0,
+    "cancelled": 1.1121875
+  },
+  "4_2_silent": {
+    "stale": 0.0,
+    "done": 0.0,
+    "miss": 7.5665625,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "4_2_append": {
+    "stale": 6.1528125,
+    "done": 1.83125,
+    "miss": 2.28,
+    "locked": 0.0,
+    "cancelled": 1.2303125
+  },
+  "4_2_fifo": {
+    "stale": 4.901875,
+    "done": 2.873125,
+    "miss": 1.936875,
+    "locked": 0.0,
+    "cancelled": 1.7825
+  },
+  "4_2_latest": {
+    "stale": 4.834375,
+    "done": 2.9178125,
+    "miss": 1.920625,
+    "locked": 0.0,
+    "cancelled": 1.8215625
+  },
+  "4_2_stops_first": {
+    "stale": 3.965625,
+    "done": 2.033125,
+    "miss": 2.2696875,
+    "locked": 0.0,
+    "cancelled": 3.2259375
+  },
+  "4_2_routes": {
+    "stale": 5.315625,
+    "done": 3.3853125,
+    "miss": 1.731875,
+    "locked": 0.0,
+    "cancelled": 1.0615625
+  },
+  "4_2_masks": {
+    "stale": 3.94625,
+    "done": 1.6378125,
+    "miss": 3.7621875,
+    "locked": 0.0,
+    "cancelled": 2.148125
+  },
+  "4_2_joint": {
+    "stale": 5.1971875,
+    "done": 2.5109375,
+    "miss": 2.0784375,
+    "locked": 0.0,
+    "cancelled": 1.7078125
+  },
+  "4_2_protected": {
+    "stale": 4.14375,
+    "done": 2.82375,
+    "miss": 2.359375,
+    "locked": 0.0,
+    "cancelled": 2.1675
+  },
+  "4_2_closed": {
+    "stale": 0.0,
+    "done": 1.8709375,
+    "miss": 5.695625,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "4_2_guard": {
+    "stale": 0.0,
+    "done": 1.2646875,
+    "miss": 6.301875,
+    "locked": 0.9525,
+    "cancelled": 3.9278125
+  },
+  "4_2_free_guard": {
+    "stale": 0.0,
+    "done": 2.151875,
+    "miss": 5.4146875,
+    "locked": 0.9525,
+    "cancelled": 3.9278125
+  },
+  "4_2_ignore_lock": {
+    "stale": 5.67875,
+    "done": 2.606875,
+    "miss": 2.05875,
+    "locked": 0.9525,
+    "cancelled": 1.15
+  },
+  "8_1_original": {
+    "stale": 6.245625,
+    "done": 1.754375,
+    "miss": 2.3821875,
+    "locked": 0.0,
+    "cancelled": 1.1121875
+  },
+  "8_1_silent": {
+    "stale": 0.0,
+    "done": 0.0,
+    "miss": 7.5665625,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "8_1_append": {
+    "stale": 5.9190625,
+    "done": 2.2459375,
+    "miss": 1.923125,
+    "locked": 0.0,
+    "cancelled": 1.40625
+  },
+  "8_1_fifo": {
+    "stale": 2.72,
+    "done": 4.9771875,
+    "miss": 1.0965625,
+    "locked": 0.0,
+    "cancelled": 2.700625
+  },
+  "8_1_latest": {
+    "stale": 1.65375,
+    "done": 5.9415625,
+    "miss": 0.7190625,
+    "locked": 0.0,
+    "cancelled": 3.18
+  },
+  "8_1_stops_first": {
+    "stale": 1.4771875,
+    "done": 5.02625,
+    "miss": 1.068125,
+    "locked": 0.0,
+    "cancelled": 3.9228125
+  },
+  "8_1_routes": {
+    "stale": 3.8509375,
+    "done": 6.778125,
+    "miss": 0.3534375,
+    "locked": 0.0,
+    "cancelled": 0.511875
+  },
+  "8_1_masks": {
+    "stale": 1.65375,
+    "done": 1.6796875,
+    "miss": 4.9809375,
+    "locked": 0.0,
+    "cancelled": 3.18
+  },
+  "8_1_joint": {
+    "stale": 3.354375,
+    "done": 4.2971875,
+    "miss": 1.3465625,
+    "locked": 0.0,
+    "cancelled": 2.49625
+  },
+  "8_1_protected": {
+    "stale": 0.0,
+    "done": 5.6853125,
+    "miss": 1.88125,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "8_1_closed": {
+    "stale": 0.0,
+    "done": 6.0646875,
+    "miss": 1.501875,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "8_1_guard": {
+    "stale": 0.0,
+    "done": 5.6853125,
+    "miss": 1.88125,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "8_1_free_guard": {
+    "stale": 0.0,
+    "done": 5.6853125,
+    "miss": 1.88125,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "8_1_ignore_lock": {
+    "stale": 0.0,
+    "done": 5.6853125,
+    "miss": 1.88125,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "8_2_original": {
+    "stale": 6.245625,
+    "done": 1.754375,
+    "miss": 2.3821875,
+    "locked": 0.0,
+    "cancelled": 1.1121875
+  },
+  "8_2_silent": {
+    "stale": 0.0,
+    "done": 0.0,
+    "miss": 7.5665625,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "8_2_append": {
+    "stale": 6.0584375,
+    "done": 1.9471875,
+    "miss": 2.15125,
+    "locked": 0.0,
+    "cancelled": 1.3375
+  },
+  "8_2_fifo": {
+    "stale": 3.7984375,
+    "done": 3.8996875,
+    "miss": 1.5225,
+    "locked": 0.0,
+    "cancelled": 2.27375
+  },
+  "8_2_latest": {
+    "stale": 3.43625,
+    "done": 4.2034375,
+    "miss": 1.4003125,
+    "locked": 0.0,
+    "cancelled": 2.454375
+  },
+  "8_2_stops_first": {
+    "stale": 2.5421875,
+    "done": 3.2559375,
+    "miss": 1.7734375,
+    "locked": 0.0,
+    "cancelled": 3.9228125
+  },
+  "8_2_routes": {
+    "stale": 4.6175,
+    "done": 4.776875,
+    "miss": 1.1709375,
+    "locked": 0.0,
+    "cancelled": 0.9290625
+  },
+  "8_2_masks": {
+    "stale": 1.8190625,
+    "done": 1.6140625,
+    "miss": 4.9565625,
+    "locked": 0.0,
+    "cancelled": 3.1046875
+  },
+  "8_2_joint": {
+    "stale": 4.2,
+    "done": 3.4071875,
+    "miss": 1.7153125,
+    "locked": 0.0,
+    "cancelled": 2.171875
+  },
+  "8_2_protected": {
+    "stale": 2.1328125,
+    "done": 4.0215625,
+    "miss": 2.2684375,
+    "locked": 0.0,
+    "cancelled": 3.0715625
+  },
+  "8_2_closed": {
+    "stale": 0.0,
+    "done": 3.588125,
+    "miss": 3.9784375,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "8_2_guard": {
+    "stale": 0.0,
+    "done": 3.4434375,
+    "miss": 4.123125,
+    "locked": 0.8471875,
+    "cancelled": 3.9278125
+  },
+  "8_2_free_guard": {
+    "stale": 0.0,
+    "done": 4.184375,
+    "miss": 3.3821875,
+    "locked": 0.8471875,
+    "cancelled": 3.9278125
+  },
+  "8_2_ignore_lock": {
+    "stale": 4.4325,
+    "done": 4.1946875,
+    "miss": 1.5184375,
+    "locked": 0.8471875,
+    "cancelled": 1.34875
+  },
+  "16_1_original": {
+    "stale": 6.245625,
+    "done": 1.754375,
+    "miss": 2.3821875,
+    "locked": 0.0,
+    "cancelled": 1.1121875
+  },
+  "16_1_silent": {
+    "stale": 0.0,
+    "done": 0.0,
+    "miss": 7.5665625,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "16_1_append": {
+    "stale": 5.005,
+    "done": 2.8159375,
+    "miss": 1.8071875,
+    "locked": 0.0,
+    "cancelled": 1.86625
+  },
+  "16_1_fifo": {
+    "stale": 1.173125,
+    "done": 6.4096875,
+    "miss": 0.5003125,
+    "locked": 0.0,
+    "cancelled": 3.41125
+  },
+  "16_1_latest": {
+    "stale": 0.0,
+    "done": 7.5665625,
+    "miss": 0.0,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "16_1_stops_first": {
+    "stale": 0.0,
+    "done": 7.5665625,
+    "miss": 0.0,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "16_1_routes": {
+    "stale": 3.9278125,
+    "done": 7.5665625,
+    "miss": 0.0,
+    "locked": 0.0,
+    "cancelled": 0.0
+  },
+  "16_1_masks": {
+    "stale": 0.0,
+    "done": 1.7028125,
+    "miss": 5.86375,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "16_1_joint": {
+    "stale": 0.8571875,
+    "done": 6.638125,
+    "miss": 0.405,
+    "locked": 0.0,
+    "cancelled": 3.5940625
+  },
+  "16_1_protected": {
+    "stale": 0.0,
+    "done": 7.5665625,
+    "miss": 0.0,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "16_1_closed": {
+    "stale": 0.0,
+    "done": 6.480625,
+    "miss": 1.0859375,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "16_1_guard": {
+    "stale": 0.0,
+    "done": 7.5665625,
+    "miss": 0.0,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "16_1_free_guard": {
+    "stale": 0.0,
+    "done": 7.5665625,
+    "miss": 0.0,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "16_1_ignore_lock": {
+    "stale": 0.0,
+    "done": 7.5665625,
+    "miss": 0.0,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "16_2_original": {
+    "stale": 6.245625,
+    "done": 1.754375,
+    "miss": 2.3821875,
+    "locked": 0.0,
+    "cancelled": 1.1121875
+  },
+  "16_2_silent": {
+    "stale": 0.0,
+    "done": 0.0,
+    "miss": 7.5665625,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "16_2_append": {
+    "stale": 5.4871875,
+    "done": 2.288125,
+    "miss": 2.114375,
+    "locked": 0.0,
+    "cancelled": 1.6046875
+  },
+  "16_2_fifo": {
+    "stale": 2.263125,
+    "done": 5.343125,
+    "miss": 0.9465625,
+    "locked": 0.0,
+    "cancelled": 2.9415625
+  },
+  "16_2_latest": {
+    "stale": 0.93375,
+    "done": 6.5334375,
+    "miss": 0.4653125,
+    "locked": 0.0,
+    "cancelled": 3.561875
+  },
+  "16_2_stops_first": {
+    "stale": 0.7240625,
+    "done": 6.283125,
+    "miss": 0.559375,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "16_2_routes": {
+    "stale": 3.8509375,
+    "done": 6.778125,
+    "miss": 0.3534375,
+    "locked": 0.0,
+    "cancelled": 0.511875
+  },
+  "16_2_masks": {
+    "stale": 0.0,
+    "done": 1.7028125,
+    "miss": 5.86375,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "16_2_joint": {
+    "stale": 2.2353125,
+    "done": 5.259375,
+    "miss": 0.97,
+    "locked": 0.0,
+    "cancelled": 3.0296875
+  },
+  "16_2_protected": {
+    "stale": 0.0,
+    "done": 6.3859375,
+    "miss": 1.180625,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "16_2_closed": {
+    "stale": 0.0,
+    "done": 6.0646875,
+    "miss": 1.501875,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "16_2_guard": {
+    "stale": 0.0,
+    "done": 6.3859375,
+    "miss": 1.180625,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "16_2_free_guard": {
+    "stale": 0.0,
+    "done": 6.3859375,
+    "miss": 1.180625,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  },
+  "16_2_ignore_lock": {
+    "stale": 0.0,
+    "done": 6.3859375,
+    "miss": 1.180625,
+    "locked": 0.0,
+    "cancelled": 3.9278125
+  }
+}

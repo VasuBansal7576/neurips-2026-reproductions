@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Can a blank spot keep a path out? · Milano</title>
+<link rel="stylesheet" href="site/lesson.css">
+<script defer src="site/score.js"></script>
+<script defer src="site/draw.js"></script>
+<script defer src="site/data.js"></script>
+<script defer src="site/lesson.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow"><span class="sigil" aria-hidden="true"></span> Milano <span class="separator">/</span> A coverage experiment</div>
+    <button id="reset" class="plain" type="button">Reset</button>
+  </header>
+  <h1>Can a blank spot keep a path out?</h1>
+  <p class="lead">The map says where to spend time. Does requesting zero time in a disc prevent visits?</p>
+  <noscript>This lesson needs JavaScript to replay the measured positions and calculate both scores.</noscript>
+  <section id="lab" aria-label="Change which maps contain the exclusion disc">
+    <article>
+      <div class="strip">
+        <h2><span>1</span> Plan</h2>
+        <button class="switch" id="plan" role="switch" aria-label="Mask the planning map" aria-checked="true"><span>Mask</span><i></i></button>
+      </div>
+      <figure>
+        <canvas id="plan-map" width="600" height="600" role="img" aria-label="Target activity given to the planner"></canvas>
+        <figcaption><span class="key heat"></span> Darker means more time</figcaption>
+      </figure>
+      <p class="value"><strong id="mass">—</strong> <span>time requested in disc</span></p>
+    </article>
+    <article>
+      <div class="strip">
+        <h2><span>2</span> Sample</h2>
+        <button id="zoom" class="plain" aria-pressed="false">Zoom in</button>
+      </div>
+      <figure>
+        <canvas id="path-map" width="600" height="600" role="img" aria-label="Samples from the analytical time-warp baseline"></canvas>
+        <figcaption><span class="dot"></span> Points inside the disc</figcaption>
+      </figure>
+      <p class="value"><strong id="count">—</strong><span id="frac"> of 25,600 inside</span></p>
+    </article>
+    <article>
+      <div class="strip">
+        <h2><span>3</span> Score</h2>
+        <button class="switch" id="judge" role="switch" aria-label="Mask the scoring map" aria-checked="true"><span>Mask</span><i></i></button>
+      </div>
+      <figure>
+        <canvas id="error-map" width="600" height="600" role="img" aria-label="Smoothed occupancy minus the scoring target"></canvas>
+        <figcaption>Too little <span class="key residual"></span> Too much time</figcaption>
+      </figure>
+      <p class="value"><strong id="rho">—</strong> <span>coverage ρ</span></p>
+    </article>
+  </section>
+  <aside aria-live="polite" aria-atomic="true" id="story"><h2 id="lesson-title">Replaying the measurement…</h2><p id="lesson"></p><p id="spoken" class="sr"></p></aside>
+  <p id="bridge">Coverage ρ compares the spatial patterns of requested and observed time. Higher is closer, up to 1. Time-warp interpolates speeds along curves. OT-CFM adds a training penalty near the disc. Both can leave points inside.</p>
+  <footer>
+    <span>Time-warp · seed 21 · 64 excursions · one simulation</span>
+    <a href="https://arxiv.org/pdf/2605.13063v1#page=7" target="_blank" rel="noopener noreferrer">Table 1 ↗</a>
+    <a href="README.md">Methods &amp; data</a>
+  </footer>
+</main>
+</body>
+</html>

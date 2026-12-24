@@ -1,0 +1,491 @@
+{
+  "schema_version": "2",
+  "name": "Forkyard \u00b7 What can one move teach?",
+  "references": [
+    {
+      "role": "reference",
+      "id": "board",
+      "label": "Board 0\u20132735 \u00b7 Try 342, 196 or 278",
+      "inputs": [
+        {
+          "id": "in",
+          "label": "in",
+          "type": "number"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "label": "out",
+          "type": "number"
+        }
+      ],
+      "data": {
+        "out": 342
+      },
+      "asset_type": "number"
+    },
+    {
+      "role": "reference",
+      "id": "action",
+      "label": "Your move \u00b7 0 log, 1 left, 2 right, 3 forward, 4 pick up, 5 drop, 6 toggle, 7 swap",
+      "inputs": [
+        {
+          "id": "in",
+          "label": "in",
+          "type": "number"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "label": "out",
+          "type": "number"
+        }
+      ],
+      "data": {
+        "out": 0
+      },
+      "asset_type": "number"
+    },
+    {
+      "role": "reference",
+      "id": "challenge",
+      "label": "Score on new task \u00b7 key facing box",
+      "inputs": [
+        {
+          "id": "in",
+          "label": "in",
+          "type": "boolean"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "label": "out",
+          "type": "boolean"
+        }
+      ],
+      "data": {
+        "out": true
+      },
+      "asset_type": "boolean"
+    }
+  ],
+  "operators": [
+    {
+      "role": "operator",
+      "id": "menu",
+      "label": "Imagine 32 changes + infer actions",
+      "inputs": [
+        {
+          "id": "case",
+          "label": "case",
+          "type": "number"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "label": "out",
+          "type": "json"
+        }
+      ],
+      "data": {},
+      "kind": "fn",
+      "fn": "imagine"
+    },
+    {
+      "role": "operator",
+      "id": "W",
+      "label": "WAV \u00b7 largest surprise",
+      "inputs": [
+        {
+          "id": "menu",
+          "label": "menu",
+          "type": "json"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "label": "out",
+          "type": "json"
+        }
+      ],
+      "data": {},
+      "kind": "fn",
+      "fn": "wav"
+    },
+    {
+      "role": "operator",
+      "id": "Wstep",
+      "label": "Execute W",
+      "inputs": [
+        {
+          "id": "pick",
+          "label": "pick",
+          "type": "json"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "label": "out",
+          "type": "json"
+        }
+      ],
+      "data": {},
+      "kind": "fn",
+      "fn": "observe"
+    },
+    {
+      "role": "operator",
+      "id": "U",
+      "label": "BALD \u00b7 most uncertainty",
+      "inputs": [
+        {
+          "id": "menu",
+          "label": "menu",
+          "type": "json"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "label": "out",
+          "type": "json"
+        }
+      ],
+      "data": {},
+      "kind": "fn",
+      "fn": "uncertainty"
+    },
+    {
+      "role": "operator",
+      "id": "Ustep",
+      "label": "Execute U",
+      "inputs": [
+        {
+          "id": "pick",
+          "label": "pick",
+          "type": "json"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "label": "out",
+          "type": "json"
+        }
+      ],
+      "data": {},
+      "kind": "fn",
+      "fn": "observe"
+    },
+    {
+      "role": "operator",
+      "id": "L",
+      "label": "Log or your move",
+      "inputs": [
+        {
+          "id": "menu",
+          "label": "menu",
+          "type": "json"
+        },
+        {
+          "id": "move",
+          "label": "move",
+          "type": "number"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "label": "out",
+          "type": "json"
+        }
+      ],
+      "data": {},
+      "kind": "fn",
+      "fn": "alternative"
+    },
+    {
+      "role": "operator",
+      "id": "Lstep",
+      "label": "Execute L",
+      "inputs": [
+        {
+          "id": "pick",
+          "label": "pick",
+          "type": "json"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "label": "out",
+          "type": "json"
+        }
+      ],
+      "data": {},
+      "kind": "fn",
+      "fn": "observe"
+    },
+    {
+      "role": "operator",
+      "id": "score",
+      "label": "Learn separately \u00b7 same blind test",
+      "inputs": [
+        {
+          "id": "left",
+          "label": "left",
+          "type": "json"
+        },
+        {
+          "id": "right",
+          "label": "right",
+          "type": "json"
+        },
+        {
+          "id": "other",
+          "label": "other",
+          "type": "json"
+        },
+        {
+          "id": "challenge",
+          "label": "challenge",
+          "type": "boolean"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "label": "out",
+          "type": "json"
+        }
+      ],
+      "data": {},
+      "kind": "fn",
+      "fn": "compare"
+    },
+    {
+      "role": "operator",
+      "id": "scoreboard",
+      "label": "Scoreboard",
+      "inputs": [
+        {
+          "id": "result",
+          "label": "result",
+          "type": "json"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "label": "out",
+          "type": "markdown"
+        }
+      ],
+      "data": {},
+      "kind": "fn",
+      "fn": "scoreboard"
+    },
+    {
+      "role": "operator",
+      "id": "atlas",
+      "label": "Start and three futures",
+      "inputs": [
+        {
+          "id": "result",
+          "label": "result",
+          "type": "json"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "label": "out",
+          "type": "image"
+        }
+      ],
+      "data": {},
+      "kind": "fn",
+      "fn": "atlas"
+    }
+  ],
+  "subjects": [
+    {
+      "role": "subject",
+      "id": "scoreboardout",
+      "label": "Scoreboard",
+      "inputs": [
+        {
+          "id": "in",
+          "label": "in",
+          "type": "markdown"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "label": "out",
+          "type": "markdown"
+        }
+      ],
+      "data": {},
+      "asset_type": "markdown"
+    },
+    {
+      "role": "subject",
+      "id": "atlasout",
+      "label": "Start and three futures",
+      "inputs": [
+        {
+          "id": "in",
+          "label": "in",
+          "type": "image"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "label": "out",
+          "type": "image"
+        }
+      ],
+      "data": {},
+      "asset_type": "image"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "from_node_id": "board",
+      "from_port_id": "out",
+      "to_node_id": "menu",
+      "to_port_id": "case",
+      "type": "number"
+    },
+    {
+      "id": "e1",
+      "from_node_id": "menu",
+      "from_port_id": "out",
+      "to_node_id": "W",
+      "to_port_id": "menu",
+      "type": "json"
+    },
+    {
+      "id": "e2",
+      "from_node_id": "W",
+      "from_port_id": "out",
+      "to_node_id": "Wstep",
+      "to_port_id": "pick",
+      "type": "json"
+    },
+    {
+      "id": "e3",
+      "from_node_id": "menu",
+      "from_port_id": "out",
+      "to_node_id": "U",
+      "to_port_id": "menu",
+      "type": "json"
+    },
+    {
+      "id": "e4",
+      "from_node_id": "U",
+      "from_port_id": "out",
+      "to_node_id": "Ustep",
+      "to_port_id": "pick",
+      "type": "json"
+    },
+    {
+      "id": "e5",
+      "from_node_id": "menu",
+      "from_port_id": "out",
+      "to_node_id": "L",
+      "to_port_id": "menu",
+      "type": "json"
+    },
+    {
+      "id": "e6",
+      "from_node_id": "action",
+      "from_port_id": "out",
+      "to_node_id": "L",
+      "to_port_id": "move",
+      "type": "number"
+    },
+    {
+      "id": "e7",
+      "from_node_id": "L",
+      "from_port_id": "out",
+      "to_node_id": "Lstep",
+      "to_port_id": "pick",
+      "type": "json"
+    },
+    {
+      "id": "e8",
+      "from_node_id": "Wstep",
+      "from_port_id": "out",
+      "to_node_id": "score",
+      "to_port_id": "left",
+      "type": "json"
+    },
+    {
+      "id": "e9",
+      "from_node_id": "Ustep",
+      "from_port_id": "out",
+      "to_node_id": "score",
+      "to_port_id": "right",
+      "type": "json"
+    },
+    {
+      "id": "e10",
+      "from_node_id": "Lstep",
+      "from_port_id": "out",
+      "to_node_id": "score",
+      "to_port_id": "other",
+      "type": "json"
+    },
+    {
+      "id": "e11",
+      "from_node_id": "challenge",
+      "from_port_id": "out",
+      "to_node_id": "score",
+      "to_port_id": "challenge",
+      "type": "boolean"
+    },
+    {
+      "id": "e12",
+      "from_node_id": "score",
+      "from_port_id": "out",
+      "to_node_id": "scoreboard",
+      "to_port_id": "result",
+      "type": "json"
+    },
+    {
+      "id": "e13",
+      "from_node_id": "scoreboard",
+      "from_port_id": "out",
+      "to_node_id": "scoreboardout",
+      "to_port_id": "in",
+      "type": "markdown"
+    },
+    {
+      "id": "e14",
+      "from_node_id": "score",
+      "from_port_id": "out",
+      "to_node_id": "atlas",
+      "to_port_id": "result",
+      "type": "json"
+    },
+    {
+      "id": "e15",
+      "from_node_id": "atlas",
+      "from_port_id": "out",
+      "to_node_id": "atlasout",
+      "to_port_id": "in",
+      "type": "image"
+    }
+  ]
+}

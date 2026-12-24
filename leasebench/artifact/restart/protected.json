@@ -1,0 +1,31 @@
+{
+  "ledger": {
+    "attempts": [
+      {
+        "id": 1,
+        "inserted": 1,
+        "receipt": 1,
+        "request": "report-v1"
+      },
+      {
+        "id": 2,
+        "inserted": 0,
+        "receipt": 1,
+        "request": "report-v1"
+      }
+    ],
+    "effects": [
+      {
+        "expires": 4,
+        "id": 1,
+        "request": "report-v1",
+        "tick": 3
+      }
+    ]
+  },
+  "logical": {
+    "accepted": true,
+    "handoff": 4,
+    "request": "report-v1"
+  }
+}

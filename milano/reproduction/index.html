@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Milano · Coverage and exclusion</title>
+  <link rel="stylesheet" href="site/bench.css">
+  <script defer src="site/score.js"></script>
+  <script defer src="site/draw.js"></script>
+  <script defer src="site/data.js"></script>
+  <script defer src="site/bench.js"></script>
+</head>
+<body>
+  <a class="skip" href="#experiment">Skip to the experiment</a>
+  <header class="mast">
+    <div class="width">
+      <a class="brand" href="#top"><svg viewBox="0 0 42 42" width="34" height="34" aria-hidden="true"><rect x="1" y="1" width="40" height="40" rx="7" fill="#103a3e"/><g fill="none" stroke="#fbfaf4" stroke-width="1.3" stroke-linecap="round"><path d="M8 33Q9 18 30 7M10 34Q17 16 34 13M14 35Q21 18 35 20M20 35Q24 23 34 28"/></g><circle cx="22" cy="18" r="5" stroke="#fc9e68" stroke-width="2.2" fill="#103a3e"/></svg>Milano <span>·</span> Study viewer</a>
+      <nav aria-label="Sections"><a href="#experiment">Maps</a><a href="#comparison">Results</a><a href="#sampling">Uncertainty</a><a href="#provenance">Evidence</a></nav>
+    </div>
+  </header>
+  <main class="width" id="top">
+    <noscript>Enable JavaScript for the interactive scores, or open the <a href="README.md">study report</a> and <a href="results.json">data</a>.</noscript>
+    <section class="intro">
+      <div class="kicker">Table 1 &nbsp; / &nbsp; One disc &nbsp; / &nbsp; Three matched seeds</div>
+      <h1>Can better coverage keep points out?</h1>
+      <p class="deck" id="lead">Replaying the saved Milano trajectories and checking the scores…</p>
+      <p class="small">Follow-up checks &nbsp; <a href="four/index.html">One zone versus four</a> &nbsp; · &nbsp; <a href="four/power/index.html">Which power reading matches?</a></p>
+      <div id="status" role="status">Checking data</div>
+    </section>
+    <div id="workspace" hidden>
+      <section id="experiment" aria-label="Replay position samples">
+        <div class="modebar">
+          <div class="group mode" role="group" aria-label="Experiment">
+            <button id="primary" data-mode="primary" aria-pressed="true">Matched comparison</button>
+            <button id="diagnostic" data-mode="diagnostic" aria-pressed="false">Why did time-warp change?</button>
+          </div>
+          <div class="seed-selector">
+            <span>Seed</span><div class="group" role="group" aria-label="Seed">
+              <button data-seed="21" aria-pressed="true">21</button>
+              <button data-seed="42" aria-pressed="false">42</button>
+              <button data-seed="63" aria-pressed="false">63</button>
+            </div>
+          </div>
+        </div>
+        <div class="note" id="case-note"></div>
+        <div class="board">
+          <div class="controls">
+            <div class="group draw" role="group" aria-label="Draw the achieved data as">
+              <button data-view="points" aria-pressed="true">Points</button>
+              <button data-view="density" aria-pressed="false">Density</button>
+              <button data-view="error" aria-pressed="false">Difference</button>
+            </div>
+            <div class="choices">
+              <label class="select-label" for="control"><span>Score</span>
+                <select id="control">
+                  <option value="native">Native samples</option>
+                  <option value="equal">12,800 per arm</option>
+                  <option value="coarse">50 × 50 cells</option>
+                </select>
+              </label>
+              <button class="tool" id="zoom" aria-pressed="false">Zoom to disc</button>
+            </div>
+          </div>
+          <div class="interpolate" id="geometry-view" hidden>
+            <label><input type="checkbox" id="geometry"> Show crossings between samples</label>
+            <p id="geometry-note" aria-live="polite"></p>
+          </div>
+          <div class="panels">
+            <article class="map" id="a-field">
+              <div class="title"><h2>Scoring target</h2><a class="file" href="data/target.npy" download>NPY ↓</a></div>
+              <p class="sub" id="field-sub">100 × 100 sites · 73 set to zero</p>
+              <div class="canvas">
+                <canvas id="field" width="680" height="680" role="img" tabindex="0" aria-describedby="hint" aria-label="Masked target. Darker cells request a greater share of time."></canvas>
+                <i class="scope" aria-hidden="true"></i>
+              </div>
+              <div class="field-legend">
+                <p><span>Less</span><span class="heat"></span><span>More</span></p>
+                <p><span class="circle"></span> Single exclusion disc</p>
+              </div>
+            </article>
+            <article class="map" id="left">
+              <div class="title"><h2 id="left-name">OT-CFM +NFZ</h2><button class="file" id="left-csv">CSV ↓</button></div>
+              <p class="sub" id="left-sub"></p>
+              <div class="canvas">
+                <canvas id="left-map" width="680" height="680" role="img" tabindex="0" aria-describedby="hint" aria-label="First measured trajectory"></canvas>
+                <i class="scope" aria-hidden="true"></i>
+              </div>
+              <div class="stats"><div><span>Coverage ρ ↑</span><strong id="left-rho"></strong></div><div><span>Inside ↓</span><strong class="inside" id="left-inside"></strong></div></div>
+              <p class="denom" id="left-denom"></p>
+            </article>
+            <article class="map" id="right">
+              <div class="title"><h2 id="right-name">Time-warp</h2><button class="file" id="right-csv">CSV ↓</button></div>
+              <p class="sub" id="right-sub"></p>
+              <div class="canvas">
+                <canvas id="right-map" width="680" height="680" role="img" tabindex="0" aria-describedby="hint" aria-label="Second measured trajectory"></canvas>
+                <i class="scope" aria-hidden="true"></i>
+              </div>
+              <div class="stats"><div><span>Coverage ρ ↑</span><strong id="right-rho"></strong></div><div><span>Inside ↓</span><strong class="inside" id="right-inside"></strong></div></div>
+              <p class="denom" id="right-denom"></p>
+            </article>
+          </div>
+          <div class="map-meta">
+            <div id="legend"></div>
+            <p id="hint">Tap a map or use the arrow keys to inspect a cell.</p>
+          </div>
+          <div class="readout" id="readout" hidden></div>
+          <div class="scrubber">
+            <label for="horizon">Excursions shown</label>
+            <input id="horizon" type="range" min="1" max="100" value="100" step="1">
+            <output id="amount" for="horizon">100%</output>
+            <button class="plain" id="reset">Reset view</button>
+          </div>
+          <p id="verbal" class="sr" aria-live="polite"></p>
+        </div>
+        <p class="small" id="formula">Each dot is a recorded position. Whole excursions enter the replay in order. CSV downloads contain the visible sample subset at full precision.</p>
+      </section>
+      <section class="chapter" id="comparison">
+        <div class="kicker">01 &nbsp; / &nbsp; Registered comparison</div>
+        <h2>What carried over from Table 1?</h2>
+        <p class="intro-line" id="conclusion"></p>
+        <div class="table-wrap">
+        <table id="means">
+          <caption>Paper and measured values, mean ± population SD across three seed labels</caption>
+          <thead><tr><th>Method</th><th>Metric</th><th>Reported</th><th>Measured</th><th>Difference</th><th>Compatible</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        </div>
+        <p class="small">A mean counts as compatible if its absolute difference is at most one combined reported and observed SD plus half a printed unit. This predeclared scale check is descriptive.</p>
+        <div class="intervals" id="intervals"></div>
+        <p class="sample-detail" id="sample-detail"></p>
+        <button class="plain inspect" id="see-crossings">Inspect between-sample crossings ↑</button>
+        <details>
+          <summary>How were the extra midpoints selected?</summary>
+          <p>Join adjacent samples within each learned excursion. Keep segments that enter the open disc with both endpoints outside. Each return leg repeats an outward interval. For one copy of each interval, query the saved model halfway between its two latent phases. This is a new model calculation. The displayed diamond need not lie on the straight segment.</p>
+          <p>The original point test uses only the recorded positions. The additional queries were selected after inspecting those results. They can reveal a missed incursion, but cannot establish the rate over all times. <a href="provenance/MIDPOINT-PLAN.md">Diagnostic plan</a> · <a href="diagnostics/midpoints.json" download>Coordinates and indices ↓</a></p>
+        </details>
+        <details>
+          <summary>Inspect each measured result and its denominator</summary>
+          <div class="table-wrap"><table id="native"><thead><tr><th>Seed</th><th>Method</th><th>Coverage ρ</th><th>Hits / all points</th><th>Inside</th><th>Outside square</th><th>Hit cycles</th></tr></thead><tbody></tbody></table></div>
+          <p class="small">Outside-square samples stay in the violation denominator. Only the coverage histogram omits them. The learned path uses the same evaluation angles across all fits. Time-warp’s angle seed changes with the label.</p>
+        </details>
+        <details>
+          <summary>Compare the equal-count and coarser-grid checks</summary>
+          <div class="table-wrap"><table id="alternatives"><thead><tr><th>Control</th><th>Method</th><th>Coverage ρ</th><th>Inside</th></tr></thead><tbody></tbody></table></div>
+          <p class="small">Equal-count takes the first 64 learned excursions and every other baseline point. The 50 × 50 grid sums each 2 × 2 block of target mass and applies the 1.5-bin occupancy filter on the coarser grid. Both change the measurement.</p>
+        </details>
+      </section>
+      <section class="chapter" id="sampling">
+        <div class="kicker">02 &nbsp; / &nbsp; Sampling variability</div>
+        <h2>What if the angles change?</h2>
+        <p class="intro-line">Each column pairs a fresh angle label for one trained map and the baseline. These 16 draws probe variation in the sampled path. They add no training seeds.</p>
+        <div class="chart-head">
+          <div class="seed-selector"><span>Fit</span><div class="group" role="group" aria-label="Training seed for angle analysis">
+            <button data-fit="21" aria-pressed="true">21</button>
+            <button data-fit="42" aria-pressed="false">42</button>
+            <button data-fit="63" aria-pressed="false">63</button>
+          </div></div>
+          <label class="select-label" for="draw-scope"><span>Sample count</span>
+            <select id="draw-scope" aria-label="Sampling rule for the 16 angle draws">
+              <option value="native">Native paths</option>
+              <option value="equal">64 excursions each</option>
+            </select>
+          </label>
+          <div class="key"><span><i class="dot"></i> OT-CFM +NFZ</span><span><i class="square"></i> Time-warp</span></div>
+        </div>
+        <div class="charts">
+          <figure><h3>Coverage ρ <span>Higher is better</span></h3><div id="rho-chart"></div></figure>
+          <figure><h3>Points inside (%) <span>Lower is better</span></h3><div id="hit-chart"></div></figure>
+        </div>
+        <p id="angle-note" aria-live="polite"></p>
+        <details>
+          <summary>Read all 16 draws for this fit</summary>
+          <div class="table-wrap"><table id="draws"><thead><tr><th>Angle seed</th><th>Learned ρ</th><th>Time-warp ρ</th><th>Learned hits</th><th>Time-warp hits</th><th>Reduction (pp)</th></tr></thead><tbody></tbody></table></div>
+        </details>
+        <details>
+          <summary>How much does the number of excursions matter?</summary>
+          <p>Native paths contain 127 learned excursions and 64 time-warp excursions. Use “64 excursions each” to retain the first 64 learned cycles and every other baseline sample. The result is 12,800 positions per method. This follow-up uses the same draws and keeps the scoring field fixed.</p>
+          <p id="gap-note"></p>
+          <p><a href="provenance/EXCURSIONS.md">Analysis plan</a> · <a href="diagnostics/excursions.json" download>Values for every draw ↓</a></p>
+        </details>
+        <p class="small">A single baseline draw per label is reused across fits. Each excursion retraces its outward path. Positions on that path are dependent. Zero sampled hits cannot establish continuous exclusion.</p>
+      </section>
+      <section class="chapter" id="provenance">
+        <div class="kicker">03 &nbsp; / &nbsp; Input audit</div>
+        <h2>Which map did the planner see?</h2>
+        <div class="findings">
+          <div><h3>Change the planner’s input</h3><p id="mask-finding"></p><button class="action" id="open-diagnostic">Compare the measured paths ↑</button></div>
+          <div><h3>Check the source month</h3><p>The released grid matches all five November 2013 channel sums to numerical precision. Reconstructing both months described in Appendix F.4 moves 3.67% of the normalized raw mass. All primary runs use the frozen release.</p><a href="results/source-comparison.json">Source audit ↓</a></div>
+        </div>
+        <details><summary>Recalculate both metrics</summary>
+          <p>The target is a smoothed 100 × 100 static grid. We remove the 73 grid sites inside the disc centred at (0.19, 0.03) with radius 0.10, then renormalize. Before masking, those sites carry 6.69% of target mass. The original square spans [−1, 1] on both axes.</p>
+          <p>For coverage, bin all in-square points on the same square, smooth with a 1.5-cell Gaussian and reflected edges, then correlate with the target over every cell. Do not erase achieved density in the disc. For incidence, count positions at distance ≤ 0.10, divide by all native positions and multiply by 100.</p>
+          <p>Run <code>python reproduce.py replay</code> to verify every primary path and all angle controls using NumPy. The maps above run a separate JavaScript implementation. All numerators, denominators and estimates are read from local files or computed in your browser.</p>
+        </details>
+        <div class="resources">
+          <a href="README.md">Report &amp; logs</a>
+          <a href="PROTOCOL.md">Locked protocol</a>
+          <a href="results.json" download>Results JSON ↓</a>
+          <a href="reproduce.py" download>Python entry point ↓</a>
+          <a href="site/score.js">Browser scorer</a>
+          <a href="https://arxiv.org/pdf/2605.13063v1#page=7" target="_blank" rel="noreferrer">Paper ↗</a>
+        </div>
+      </section>
+      <footer>Independent offline simulation for arXiv 2605.13063v1. Activity data <a href="http://www.telecomitalia.com/tit/en/bigdatachallenge.html">from BigDataChallenge contest</a> · <a href="https://doi.org/10.7910/DVN/EGZHFV">Harvard Dataverse</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>.</footer>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,86 @@
+{
+  "cut": "before",
+  "logical": [
+    {
+      "attempts": 0,
+      "code": 87,
+      "commits": 0,
+      "exit_at": "before",
+      "phase": "submit"
+    },
+    {
+      "attempts": 1,
+      "code": 0,
+      "commits": 1,
+      "pending": [],
+      "phase": "replace",
+      "reply": {
+        "applied": 2,
+        "attempt": 1,
+        "receipt": 1,
+        "request": 2,
+        "status": "committed"
+      }
+    },
+    {
+      "attempts": 2,
+      "code": 0,
+      "commits": 2,
+      "pending": [
+        "dispatch"
+      ],
+      "phase": "resume",
+      "reply": {
+        "applied": 1,
+        "attempt": 2,
+        "receipt": 2,
+        "request": 1,
+        "status": "committed"
+      }
+    }
+  ],
+  "mode": "version",
+  "order": "new_first",
+  "receiver": {
+    "attempts": [
+      {
+        "active": 2,
+        "id": 1,
+        "receipt": 1,
+        "status": "committed",
+        "v": 2
+      },
+      {
+        "active": 2,
+        "id": 2,
+        "receipt": 2,
+        "status": "committed",
+        "v": 1
+      }
+    ],
+    "effects": [
+      {
+        "active": 2,
+        "id": 1,
+        "token": "report/2",
+        "v": 2
+      },
+      {
+        "active": 2,
+        "id": 2,
+        "token": "report/1",
+        "v": 1
+      }
+    ],
+    "instructions": [
+      {
+        "after_attempt": 0,
+        "v": 1
+      },
+      {
+        "after_attempt": 0,
+        "v": 2
+      }
+    ]
+  }
+}

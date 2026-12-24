@@ -1,0 +1,15 @@
+{
+  "assets": {
+    "cfm-21-fresh.npz": "9390dea4458da9d390a3b7394072b63020ec01586e16666b1f1151c706f5e546",
+    "cfm-42-fresh.npz": "c1ad37728fc0271763a674b67cc5f0e17f7be7c995773118a971820cdda3e3a7",
+    "cfm-63-fresh.npz": "c90aeb9da6101a3c311e6aeb45ddae8e09bc975b8472216fad9ae7b6ff4d71d3",
+    "matched.npz": "6db9a39a34291be134ed3ec365f894b1f8bfbf4178867010c0937cae801375f0",
+    "no_mask.npz": "2da04e3b6171a1cc0eff70049d5b58ddd77df9dd04d061f93f3f98475856abc6",
+    "target.npy": "de749a14fa07cca9d381c6d0db25bfb2ddfbc5415780e89cbb301a90006c33e7",
+    "warp-fresh.npz": "4b71efd2d1f9fcc22658a1ec59a5f8aa191c61584bef7aff29000893823574ee",
+    "weights-21.npz": "4ef33a0ceb532b7edbac4cf4d5842ed71e0aa13394c89dea4343d52759913bb0",
+    "weights-42.npz": "ee1848c8853eaf671d567c9c3b0d3a902bcff1f4642a3099000d275bf8d964c0",
+    "weights-63.npz": "233e19f60a1e3f437ea86574bcf566b8ede0cf931422f2e67eb63fdff56c777c"
+  },
+  "source_results_sha256": "5b466513efc433bd6c34cd0d19a1f7494573c233733cbaa385e952c8781f250c"
+}

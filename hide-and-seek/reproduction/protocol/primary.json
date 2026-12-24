@@ -1,0 +1,72 @@
+{
+  "study": "hns-independent-v1",
+  "paper": "2605.30834v2 Table 1 OpenVLA LIBERO-10",
+  "cohort": {
+    "kind": "independent-third-party",
+    "repository": "youhan-lee/vla-fd-libero-openvla",
+    "revision": "5820a42d59d105b237b85937310f0ff0ad3dd882",
+    "path": "dtw-features-1step/s7.npz",
+    "bytes": 3267130906,
+    "sha256": "2af7c762de10adcaed8684836e521f3ab4801a68e8afc77494c88e0545b0b6c1",
+    "keys": [10, 50],
+    "raw_shape": [199409, 4096],
+    "source_dtype": "<f2",
+    "policy_revision": "unverified",
+    "token_semantics": "unverified; use named channels, no substitution"
+  },
+  "split_sha256": "69c58c463233a6fe3a78f6db9dedfa384b32cc8c28295b4715f2643e2e5dfd41",
+  "partitions": [0, 1, 2],
+  "holdouts": [[0,3,5],[5,7,8],[6,8,9]],
+  "roles": {"train": 210, "cal": 35, "seen": 105, "unseen": 150},
+  "training": {
+    "init": "torch default CPU init seeded by partition for each fit",
+    "shuffle": "domain-separated SHA256 by partition, epoch, stratum, cycle, task, episode",
+    "hidden": 256, "batch": 64, "betas": [0.9, 0.999], "eps": 1e-8,
+    "math": "fp32_no_tf32", "pool": "nonoverlap_mean_valid_tail", "dropout": 0,
+    "schedule": "constant", "clip": false, "normalize": false,
+    "select": "final_epoch", "positive": "failure",
+    "hide_seek": {
+      "stream": "hns", "width": 4, "context": 16, "objective": "contrastive",
+      "architecture": "one_layer_lstm_linear_sigmoid",
+      "epochs": 300, "warmup": 50, "margin_inter": 1.0, "margin_intra": 0.2, "lambda_intra": 0.1,
+      "optimizer": "AdamW", "lr": 0.0005, "weight_decay": 0.1, "l2": 0,
+      "sampling": "ceil(N/64) full batches, shuffled cycles, 32 failures then 32 successes",
+      "ties": "first valid index", "onset": "largest signed adjacent increase detached, post includes onset"
+    },
+    "safe_mlp": {
+      "stream": "safe", "width": 1, "context": 1, "objective": "cumulative_l1",
+      "architecture": "linear_relu_linear_sigmoid_cumsum",
+      "epochs": 1000, "optimizer": "Adam", "lr": 0.0001, "weight_decay": 0, "l2": 0.01
+    },
+    "safe_lstm": {
+      "stream": "safe", "width": 1, "context": null, "objective": "bce_logits",
+      "architecture": "one_layer_lstm_linear_sigmoid",
+      "epochs": 1000, "optimizer": "Adam", "lr": 0.0001, "weight_decay": 0, "l2": 1.0
+    },
+    "safe_sampling": "single shuffled pass, keep last partial batch",
+    "safe_reduction": "valid temporal mean per episode, N_train/(n_class+1), batch mean, add l2 * sum(nonbias squared)"
+  },
+  "calibration": {
+    "seen": "cal", "unseen": "seen", "eligible": "success",
+    "order": ["cal_order", "task", "episode"], "n_A": "floor(3*C/10)",
+    "quantile": "safe", "epsilon": 1e-8, "pad": "repeat last, calibration only",
+    "alphas": ["0.15", "0.20", "0.25"], "rule": ">="
+  },
+  "evaluation": {
+    "origin": 1, "unit": "step", "alarm": "first crossing at min(window_index*width,T), no padding",
+    "metrics": ["bACC", "wACC", "TWA"], "beta": "observed successes within partition and evaluation role / role size",
+    "aggregate": "mean alphas within role and partition, then mean and both sample and population SD across partitions",
+    "contrasts": "hide_seek minus each SAFE on same role and partition",
+    "decision": "report all paired directions and effect sizes, no historical parity or automated verdict"
+  },
+  "optional_refits": {
+    "safe-last": "both SAFE on explicitly hashed aligned last-token alternative, raw clock",
+    "shared4": "both SAFE on hns channel at width 4 paired with primary hide_seek",
+    "swap": "hide_seek on safe at width 4 and both SAFE on hns at width 1",
+    "full-context": "hide_seek without context truncation",
+    "safe512": "both SAFE with cap 512 and one update per epoch by accumulating microbatches",
+    "uniform": "objective-only control replacing hide_seek loss with mean temporal failure BCE, same initialization, balanced draws, LSTM, optimizer and clock"
+  },
+  "optional_replays": ["strict_crossing", "zero_origin", "window_clock", "linear_A", "finite_rank_AB"],
+  "budget_authorization": "none"
+}

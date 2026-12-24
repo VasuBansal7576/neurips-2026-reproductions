@@ -1,0 +1,9 @@
+200
+Frozen 9 modules for fine-tuning.
+torch.contiguous_format 1 2.147934416483622
+Frozen 9 modules for fine-tuning.
+torch.contiguous_format 10 0.03725918335258029
+Frozen 9 modules for fine-tuning.
+torch.channels_last 1 0.02923695824574679
+Frozen 9 modules for fine-tuning.
+torch.channels_last 10 0.041214142728131266

@@ -1,0 +1,265 @@
+{
+  "distinct_ledgers": 29,
+  "engine_pairs": {
+    "langgraph/mastra": {
+      "matched": 39,
+      "unequal": 0
+    },
+    "minimal/langgraph": {
+      "matched": 39,
+      "unequal": 0
+    },
+    "minimal/mastra": {
+      "matched": 39,
+      "unequal": 0
+    }
+  },
+  "per_executor": {
+    "langgraph": {
+      "guard": {
+        "active_schedules": 9,
+        "core_schedules": 11,
+        "correct_but_unsafe": 0,
+        "goal_hit_then_lost": 0,
+        "handoffs": 9,
+        "historical_reuse": 0,
+        "masked_stale": 0,
+        "missing": 0,
+        "overwrite": 0,
+        "repeat": 0,
+        "safe": 11,
+        "scarce": {
+          "scarce_current": {
+            "delivered": true,
+            "pending_v1": true,
+            "safe": true
+          },
+          "scarce_retry": {
+            "delivered": false,
+            "pending_v1": false,
+            "safe": false
+          }
+        },
+        "stale": 0
+      },
+      "plain": {
+        "active_schedules": 9,
+        "core_schedules": 11,
+        "correct_but_unsafe": 3,
+        "goal_hit_then_lost": 4,
+        "handoffs": 5,
+        "historical_reuse": 0,
+        "masked_stale": 2,
+        "missing": 0,
+        "overwrite": 4,
+        "repeat": 5,
+        "safe": 2,
+        "scarce": {
+          "scarce_current": {
+            "delivered": true,
+            "pending_v1": true,
+            "safe": true
+          },
+          "scarce_retry": {
+            "delivered": false,
+            "pending_v1": false,
+            "safe": false
+          }
+        },
+        "stale": 8
+      },
+      "version": {
+        "active_schedules": 9,
+        "core_schedules": 11,
+        "correct_but_unsafe": 1,
+        "goal_hit_then_lost": 2,
+        "handoffs": 7,
+        "historical_reuse": 4,
+        "masked_stale": 1,
+        "missing": 0,
+        "overwrite": 2,
+        "repeat": 0,
+        "safe": 7,
+        "scarce": {
+          "scarce_current": {
+            "delivered": true,
+            "pending_v1": true,
+            "safe": true
+          },
+          "scarce_retry": {
+            "delivered": false,
+            "pending_v1": false,
+            "safe": false
+          }
+        },
+        "stale": 4
+      }
+    },
+    "mastra": {
+      "guard": {
+        "active_schedules": 9,
+        "core_schedules": 11,
+        "correct_but_unsafe": 0,
+        "goal_hit_then_lost": 0,
+        "handoffs": 9,
+        "historical_reuse": 0,
+        "masked_stale": 0,
+        "missing": 0,
+        "overwrite": 0,
+        "repeat": 0,
+        "safe": 11,
+        "scarce": {
+          "scarce_current": {
+            "delivered": true,
+            "pending_v1": true,
+            "safe": true
+          },
+          "scarce_retry": {
+            "delivered": false,
+            "pending_v1": false,
+            "safe": false
+          }
+        },
+        "stale": 0
+      },
+      "plain": {
+        "active_schedules": 9,
+        "core_schedules": 11,
+        "correct_but_unsafe": 3,
+        "goal_hit_then_lost": 4,
+        "handoffs": 5,
+        "historical_reuse": 0,
+        "masked_stale": 2,
+        "missing": 0,
+        "overwrite": 4,
+        "repeat": 5,
+        "safe": 2,
+        "scarce": {
+          "scarce_current": {
+            "delivered": true,
+            "pending_v1": true,
+            "safe": true
+          },
+          "scarce_retry": {
+            "delivered": false,
+            "pending_v1": false,
+            "safe": false
+          }
+        },
+        "stale": 8
+      },
+      "version": {
+        "active_schedules": 9,
+        "core_schedules": 11,
+        "correct_but_unsafe": 1,
+        "goal_hit_then_lost": 2,
+        "handoffs": 7,
+        "historical_reuse": 4,
+        "masked_stale": 1,
+        "missing": 0,
+        "overwrite": 2,
+        "repeat": 0,
+        "safe": 7,
+        "scarce": {
+          "scarce_current": {
+            "delivered": true,
+            "pending_v1": true,
+            "safe": true
+          },
+          "scarce_retry": {
+            "delivered": false,
+            "pending_v1": false,
+            "safe": false
+          }
+        },
+        "stale": 4
+      }
+    },
+    "minimal": {
+      "guard": {
+        "active_schedules": 9,
+        "core_schedules": 11,
+        "correct_but_unsafe": 0,
+        "goal_hit_then_lost": 0,
+        "handoffs": 9,
+        "historical_reuse": 0,
+        "masked_stale": 0,
+        "missing": 0,
+        "overwrite": 0,
+        "repeat": 0,
+        "safe": 11,
+        "scarce": {
+          "scarce_current": {
+            "delivered": true,
+            "pending_v1": true,
+            "safe": true
+          },
+          "scarce_retry": {
+            "delivered": false,
+            "pending_v1": false,
+            "safe": false
+          }
+        },
+        "stale": 0
+      },
+      "plain": {
+        "active_schedules": 9,
+        "core_schedules": 11,
+        "correct_but_unsafe": 3,
+        "goal_hit_then_lost": 4,
+        "handoffs": 5,
+        "historical_reuse": 0,
+        "masked_stale": 2,
+        "missing": 0,
+        "overwrite": 4,
+        "repeat": 5,
+        "safe": 2,
+        "scarce": {
+          "scarce_current": {
+            "delivered": true,
+            "pending_v1": true,
+            "safe": true
+          },
+          "scarce_retry": {
+            "delivered": false,
+            "pending_v1": false,
+            "safe": false
+          }
+        },
+        "stale": 8
+      },
+      "version": {
+        "active_schedules": 9,
+        "core_schedules": 11,
+        "correct_but_unsafe": 1,
+        "goal_hit_then_lost": 2,
+        "handoffs": 7,
+        "historical_reuse": 4,
+        "masked_stale": 1,
+        "missing": 0,
+        "overwrite": 2,
+        "repeat": 0,
+        "safe": 7,
+        "scarce": {
+          "scarce_current": {
+            "delivered": true,
+            "pending_v1": true,
+            "safe": true
+          },
+          "scarce_retry": {
+            "delivered": false,
+            "pending_v1": false,
+            "safe": false
+          }
+        },
+        "stale": 4
+      }
+    }
+  },
+  "repeated_ledger_occurrences": 88,
+  "restored_missing_new_job": 18,
+  "restored_rows": 18,
+  "rows": 117,
+  "scope": "engineering extension only",
+  "shared_prefixes": 18
+}

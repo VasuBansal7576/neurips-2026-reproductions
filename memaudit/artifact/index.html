@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Afterwrite • Persistent memory regression lab</title><link rel="stylesheet" href="style.css"><style>label{font-size:14px;font-weight:600}select{display:block;margin:5px 0}td{width:26%}td:first-child{width:22%}.meter{background:#e9e9dd;height:7px;border-radius:3px;overflow:hidden;margin-top:4px}.meter div{height:100%;background:#167066}td:nth-child(3) .meter div{background:#b94924}#readout{margin:16px 0 0}pre{white-space:pre-wrap;overflow-wrap:anywhere}.pill{color:#ffcb9b}</style>
+<main><header><span>Afterwrite / Open benchmark</span><a href="https://arxiv.org/abs/2605.02199v1" target="_blank" rel="noopener">Inspired by MemAudit ↗</a></header>
+<h1>Can a forgotten stop come back?</h1>
+<section class="panel dark" style="margin:18px 0">
+<span class="eyebrow">New · Correction deadline</span>
+<h2>A quiet inbox can mean two things.</h2>
+<p>Should a recurring job still run? Predict the dispatch, inspect the bytes, then compare a late revocation with unchanged permission.</p>
+<a href="corrections/index.html"><b>Try the two inboxes →</b></a> &nbsp; · &nbsp; <a href="corrections/hidden-stop.json" download>One-job failure ↓</a>
+</section>
+<p><a href="inspector.html"><b>Inspect a stream →</b></a> &nbsp; Stop v2 arrived before route v1. Which one survives a restart? &nbsp; <a href="revisions/rollback.json" download>Download the failure</a></p>
+<p class="lead">An automation reads its old profile whenever a saved correction goes missing. Adjust the pressure on its memory and see how often stale actions return.</p>
+<section class="panel"><div class="row">
+<label>Changed defaults<select id="n"><option>2</option><option selected>5</option><option>8</option></select></label>
+<label>Extra goals each wave<select id="order"><option value="mix">4 · interleaved</option><option value="first">4 · first</option><option value="last">4 · last</option><option value="none">None</option></select></label>
+<label>Slots<select id="slots"><option>2</option><option selected>4</option><option>8</option><option>16</option></select></label>
+<label>Cost per route<select id="price"><option>1</option><option>2</option></select></label></div>
+<div class="wrap"><table><thead><tr><th>Policy</th><th>Correct sends ↑</th><th>Stale sends ↓</th><th>Lock rate</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p id="readout" role="status"></p></section>
+<div class="grid"><section class="panel dark"><span class="eyebrow">Try the regression locally</span><h2>Replay your own policy</h2><p>Download the files. Each tick wakes a simulated dispatcher. Feed it annotated route changes or score a local export. No live services or inference.</p>
+<pre><code>python3.12 replay.py example.json --slots 2 --policy latest
+python3.12 replay.py example.json --slots 2 --policy guard</code></pre>
+<a href="example.json" download>Example stream</a> · <a href="failure.json" download>Reduced failure</a> · <a href="example_policy.py" download>Plugin</a></section>
+<section class="panel"><span class="eyebrow">How the policies differ</span>
+<p><b>Latest</b> evicts the oldest distinct key. <b>Protected</b> keeps overrides ahead of extra goals. <b>Guard</b> also disables every default before losing an override. Its lock costs one slot. <b>Free lock</b> waives that charge. <b>Closed</b> ignores defaults from the start.</p>
+<a href="results/test_means.csv" download>All 13 policies</a> · <a href="results.json" download>Primary contrasts</a> · <a href="results/long_summary.json" download>32-tick transfer</a></section></div>
+<section class="panel"><span class="eyebrow">Separate restart experiment · 128 paired seeds</span><h2>Even a version can be forgotten.</h2><p>At budget eight, replaying obsolete messages caused 2.031 stale sends when versions lived only on retained records. Reserving six units for versions prevented every stale send, leaving two slots for three active jobs. The stream inspector shows the delivery order without a storage limit.</p><a href="revisions/results/recovery_means.csv" download>All restart conditions</a> · <a href="revisions/results/recovery_summary.json" download>Paired intervals</a><p>The original two-wave grid above uses all historical seeds. Across the grid, 24 of 2,400 input rows repeated development streams. None affected the primary five-change condition. See the card for the grouped sensitivity analysis.</p></section><footer><span>200 historical test seeds · means at the second tick</span><span>Scripted policies · synthetic traces</span></footer></main>
+<script src="results/view.js"></script><script>
+const el=id=>document.getElementById(id)
+function change(){
+ const a=data.sensitivity.find(x=>x.changed===+el('n').value&&x.order===el('order').value&&x.slots===+el('slots').value&&x.price===+el('price').value)
+ const count=8+a.noise
+ const cell=v=>'<td>'+v.toFixed(3)+'<div class="meter"><div style="width:'+100*v/count+'%"></div></div></td>'
+ el('scores').innerHTML=Object.entries({latest:'Latest',protected:'Protected',guard:'Guard',free_guard:'Free lock',closed:'Closed'}).map(([p,t])=>'<tr><td>'+t+'</td>'+cell(a[p+'_done'])+cell(a[p+'_stale'])+'<td>'+(p.includes('guard')?(100*a[p+'_locked']).toFixed(1)+'%':'—')+'</td></tr>').join('')
+ const d=a.guard_done-a.closed_done
+ el('readout').textContent='Across '+count+' keys including cancellations, Guard completes '+Math.abs(d).toFixed(3)+(d<0?' fewer':d>0?' more':' additional')+' sends per tick compared with Closed. Bars use all '+count+' keys as the scale. Silence earns no send credit.'
+}
+document.querySelectorAll('select').forEach(s=>s.onchange=change)
+change()
+</script></html>

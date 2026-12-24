@@ -1,0 +1,18 @@
+{
+  "sha256": {
+    "QUESTION.md": "b69dc9cb809031740eb1dc515347907d121d1f85d2865345d822f6b9d6013976",
+    "appendix_check.py": "317e22e1e464bd943b697424da2598d81c86c56bc01dac76f694860fb96f113b",
+    "er-conference.pdf": "e384b2eae5b696ef9d934a2e06aba2002cb4983e81ebccce5d7b0abbcd095639",
+    "milano_baselines.py": "d079cef575d900fa6ec1d967c11f0a40b8a74247eb5a4880334f1a6194d55c04",
+    "milano_grid_corrected.npy": "e64a0de34ab0a1bb872564dbd3487904e65701464a5dcf2dfe204e1547fa1a71",
+    "monthly-sums.npz": "fa78ffb49ecc062008eff9df6a8a78297ed5bb6721d725734ba9932b13e05155",
+    "panel.py": "7b7aa667bb9daef9432b3cfd0231a761c598622e50babe0ca4576cc03831c15b",
+    "paper.pdf": "858b3b40574e1f10ed83399e574eb63e236a6a94b7075f13bc9937eb3946168c",
+    "run_baselines_nfz_masked.sh": "1f237416515ba4998634cc9a17b65d38e516471b47236a8a69b8ac4ce9fa572f",
+    "score.py": "48fbe21e4c2edc4396bde8c40cb7d55dcd4a7a5558f1848d0ca6ea5f826cb0e8",
+    "table1_eval.sh": "89094db4ce7ce065b26b30e280ebf0f80b1239bca46a3c0c20c15db98c757513",
+    "target_density.py": "26fd7bf50a824409f808e7d49e0381d953ccbef19dcbdfb06ac12992a47f9517",
+    "warp.py": "67e1f37547bedf078052dd2a14cd471f8ac015789c9243917e663bf748b4acd2"
+  },
+  "utc": "2026-12-12T09:07:26.722480+00:00"
+}

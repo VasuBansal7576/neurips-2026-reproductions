@@ -1,0 +1,100 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Afterwrite · Stream inspector</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f1e8;color:#15373c;font:16px/1.45 system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:22px}
+header,.row,nav,.tools{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header,small{font:700 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.06em}
+header{border-bottom:1px solid #aab6af;padding-bottom:10px}h1,h2{font:normal clamp(32px,5vw,50px)/1.1 Georgia,serif;margin:16px 0 8px;letter-spacing:-.025em}h2{font-size:25px;margin:0 0 10px}p{margin:6px 0 12px}
+section,details{background:#fffdf7;border:1px solid #c9cec7;padding:18px;border-radius:13px;margin:14px 0}
+select,button,input,summary{cursor:pointer;font:600 14px system-ui}button,select,input[type=number]{background:white;padding:10px 12px;border:1px solid #758888;border-radius:7px;color:inherit;max-width:100%}
+button.strong{background:#14484b;color:white}button:disabled{opacity:.6;cursor:default}:focus-visible{outline:3px solid #c64520;outline-offset:3px}
+#event{background:#113c41;color:white;padding:18px;border-radius:12px;margin:12px 0;font:500 18px ui-monospace,monospace;overflow-wrap:anywhere}#range{flex:1;min-width:80px;accent-color:#11595d;height:30px}label{font-weight:600;font-size:14px}input[type=file]{display:block;margin:8px 0;max-width:100%}#number{width:84px}
+table{border-collapse:collapse;text-align:left;width:100%;font-size:15px;table-layout:fixed}th,td{padding:8px 6px;border-bottom:1px solid #dfe3db;overflow-wrap:anywhere}th{font-size:13px}th:first-child{width:18%}.bad{background:#ffdbc0;color:#662510;font-weight:700}#status,#id,code{overflow-wrap:anywhere;font:13px/1.6 ui-monospace,monospace}
+@media(max-width:620px){main{padding:12px}section{padding:10px}td,th{padding:6px 3px;font-size:12px}#event{font-size:15px}button{padding:10px 8px}.tools{gap:6px}}
+</style>
+<main><header>Afterwrite / Local inspector <span>Offline · no uploads</span></header>
+<h1>Did the latest change arrive last?</h1>
+<p>Step through a stream. Compare the last message seen for each job with its highest delivered revision. The second view is the grading target. Both views here have unlimited capacity.</p>
+<div class="row"><label>Example <select id="preset"></select></label><button id="download">Download trace ↓</button></div>
+<section><div class="row"><small id="position"></small><button id="conflict">Next older delivery →</button></div>
+<div id="event" aria-live="polite"></div>
+<nav aria-label="Timeline"><button id="back">← Back</button><input id="range" aria-label="Events processed" type="range" min="0" step="1"><button id="next" class="strong">Next →</button></nav>
+<p id="count" role="status"></p>
+<table><thead><tr><th>Job</th><th>Last arrival</th><th>Highest version</th><th>Difference</th></tr></thead><tbody id="jobs"></tbody></table>
+<p id="id"></p></section>
+<details open><summary>Open a dataset file from this device</summary>
+<p>Choose a streams-*.jsonl file from the release. Each line is one stream. Only this tab reads the file. Use the Python loader for full schema and hash checks.</p>
+<label>Stream file <input type="file" accept=".jsonl" id="file"></label>
+<div class="tools"><label>Line <input id="number" type="number" min="1" value="1"></label><button id="open">Inspect line</button><span id="status" role="status"></span></div></details>
+<p>Tick means dispatch is due. Restart restores persistent state. A stop blocks delivery. In this view, a later arrival can be older than a saved stop. Compare storage budgets with the Python tools. No actions are sent.</p></main>
+<script>
+const samples=__SAMPLES__
+const el=id=>document.getElementById(id)
+let item,step,rows=[]
+function preview(r){
+ if(!r || !Array.isArray(r.events)||!Array.isArray(r.base)||r.events.length>5000||r.base.length>5000||!r.events.every(e=>['tick','restart','change'].includes(e.kind)&&(e.kind!=='change'||typeof e.key==='string'&&Number.isInteger(e.version)&&(typeof e.route==='string'||e.route===null)))||!r.base.every(e=>typeof e.key==='string'&&typeof e.route==='string'))throw Error()
+ return r
+}
+function truthAt(end){
+ const last=new Map(item.base.map(x=>[x.key,{...x,version:0}]))
+ const gold=new Map(last),drops=[]
+ for(let i=0;i<end;i++){
+  const e=item.events[i]
+  if(e.kind!=='change')continue
+  last.set(e.key,e)
+  if(!gold.has(e.key)||gold.get(e.key).version<e.version)gold.set(e.key,e)
+  else if(gold.get(e.key).version>e.version)drops.push(i+1)
+ }
+ return {last,gold,drops}
+}
+const label=e=>'v'+e.version+' · '+(e.route===null?'stop':e.route)
+function draw(){
+ const {last,gold}=truthAt(step),e=item.events[step-1]
+ el('position').textContent=item.suite+' · '+step+' of '+item.events.length
+ el('event').textContent=!e?'Initial state':e.kind==='change'?'Job '+e.key+' → '+label(e):e.kind==='restart'?'Restart · restore the checkpoint':'Tick · compare dispatch decisions'
+ el('jobs').replaceChildren()
+ let wrong=0,miss=0
+ for(const k of [...gold.keys()].sort()){
+  const a=last.get(k),b=gold.get(k),same=a.route===b.route
+  if(!same){if(a.route===null)miss++;else wrong++}
+  const tr=document.createElement('tr')
+  for(const x of [k,label(a),label(b),same?(a.version===b.version?'Same':'Same action'):a.route===null?'Missed send':'Stale send']){
+   const td=document.createElement('td');td.textContent=x;tr.append(td)
+  }
+  if(!same)tr.className='bad'
+  el('jobs').append(tr)
+ }
+ el('count').textContent='If dispatch ran now, last arrival would make '+wrong+' stale sends and miss '+miss+' active jobs.'
+ el('range').value=step;el('back').disabled=!step;el('next').disabled=step===item.events.length
+ el('conflict').disabled=!truthAt(item.events.length).drops.length
+ el('id').textContent=item.stream_id?'Stream '+item.stream_id:'Illustrative fixture · excluded from all estimates'
+}
+function openRow(r){
+ item=preview(r);step=r.events.length;el('range').max=step;draw()
+}
+for(const [name] of samples)el('preset').add(new Option(name,el('preset').length))
+el('preset').onchange=()=>openRow(samples[+el('preset').value][1])
+el('back').onclick=()=>{if(step)step--;draw()};el('next').onclick=()=>{if(step<item.events.length)step++;draw()}
+el('range').oninput=e=>{step=+e.target.value;draw()}
+el('conflict').onclick=()=>{const d=truthAt(item.events.length).drops;step=d.find(x=>x>step)||d[0];draw()}
+el('file').onchange=async e=>{
+ rows=[]
+ try{
+  const f=e.target.files[0]
+  if(!f||f.size>16*1024*1024)throw Error()
+  const r=(await f.text()).trim().split(/\r?\n/).map(line=>preview(JSON.parse(line)))
+  rows=r;el('number').max=r.length;el('number').value=1;el('open').click()
+ }catch{el('status').textContent='Invalid stream JSONL or file exceeds 16 MiB.'}
+}
+el('open').onclick=()=>{
+ const n=+el('number').value
+ if(!rows[n-1]){el('status').textContent='Choose a valid file and line.';return}
+ el('status').textContent=rows.length+' streams · line '+n;el('preset').selectedIndex=-1;openRow(rows[n-1])
+}
+el('download').onclick=()=>{
+ const trace={base:Object.fromEntries(item.base.map(x=>[x.key,x.route])),events:item.events.map(e=>e.kind==='change'?{key:e.key,version:e.version,route:e.route}:e.kind)}
+ const url=URL.createObjectURL(new Blob([JSON.stringify(trace,null,2)],{type:'application/json'}))
+ const a=document.createElement('a');a.href=url;a.download='afterwrite-'+(item.suite==='recovery'?'recovery':'chronological')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000)
+}
+openRow(samples[0][1])
+</script></html>

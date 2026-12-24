@@ -1,0 +1,6 @@
+# Independent product research pilots
+
+Exploratory local design recorded before scoring the new comparisons. The earlier ARC audit, author results, framework sizes, coordinate schemas and step frequencies were already known. No preregistration or estimates of commercial product performance.
+
+1. In the released Who&When Pro text split, use the two frameworks with integer single-step annotations. For a four-step debug view, compare retaining the most recent four steps with the first two plus last two and evenly spaced steps including both ends. Report exact expected coverage for uniform sampling without replacement. Check 2, 8 and 16 slots, every eligible record and the subset longer than the window. Show each framework independently. Keep selection independent of the label and report paired gains and losses, including contradictory cases. No simultaneous model scoring, uploaded user traces or claims of diagnostic accuracy. A retained step can be uninformative. A dropped step can leave evidence elsewhere.
+2. On the same 33 ARC tasks, compare released epoch 1 and 10 two-stage results, counting tasks that lose or regain all coverage and tasks with changed numbers of passes. Check the one-stage arm separately. Treat each task as one unit. Use no new generations. This measures archived checkpoint differences, not the causal effect of any particular edit.

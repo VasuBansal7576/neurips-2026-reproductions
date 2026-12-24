@@ -1,0 +1,12 @@
+--- failed-pilots/on_modal.py
++++ corrected/on_modal.py
+@@ -136,8 +136,7 @@
+ 
+     @app.function(image=image,gpu='L4',cpu=(1,2),memory=(4096,8192),serialized=True,
+                   max_containers=1,min_containers=0,retries=0,timeout=seconds,
+-                  startup_timeout=START,single_use_containers=True,scaledown_window=2,
+-                  block_network=True,restrict_modal_access=True)
++                  startup_timeout=START,single_use_containers=True,scaledown_window=2)
+     def train(data,label,ckpt,wall_limit):
+         import sys,time
+         if time.time()>wall_limit:

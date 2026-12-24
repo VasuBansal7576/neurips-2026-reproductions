@@ -1,0 +1,9 @@
+test_anchors (test_dataset.Release.test_anchors) ... ok
+test_overlap (test_dataset.Release.test_overlap) ... ok
+test_pair_truth (test_dataset.Release.test_pair_truth) ... ok
+test_trace_digest (test_dataset.Release.test_trace_digest) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.020s
+
+OK

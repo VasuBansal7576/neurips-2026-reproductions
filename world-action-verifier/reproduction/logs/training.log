@@ -1,0 +1,2165 @@
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: WAV ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_video_model.pth
+  [Warning] Unexpected keys: 8
+Round 0 Eval: MSE=4.53510
+time 0.368 s WAV-52 0
+Round 1: Collected 100 new real interactions.
+Round 1: Total collected data: 100 samples.
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.313490
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.58515
+time 112.974 s WAV-52 1
+Round 2: Collected 100 new real interactions.
+Round 2: Total collected data: 200 samples.
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.266074
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.07877
+time 224.152 s WAV-52 2
+Round 3: Collected 100 new real interactions.
+Round 3: Total collected data: 300 samples.
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.264694
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.71214
+time 320.376 s WAV-52 3
+Round 4: Collected 100 new real interactions.
+Round 4: Total collected data: 400 samples.
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.253972
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.63857
+time 410.296 s WAV-52 4
+Round 5: Collected 100 new real interactions.
+Round 5: Total collected data: 500 samples.
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.236969
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.57200
+time 518.915 s WAV-52 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: WAV
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.58515
+  Round  2 | Labeled   200 | MSE 1.07877
+  Round  3 | Labeled   300 | MSE 0.71214
+  Round  4 | Labeled   400 | MSE 0.63857
+  Round  5 | Labeled   500 | MSE 0.57200
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: WAV ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_video_model.pth
+  [Warning] Unexpected keys: 8
+Round 0 Eval: MSE=4.53510
+time 0.16 s Fixed-52 0
+Round 1: Collected 100 new real interactions.
+Round 1: Total collected data: 100 samples.
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.380599
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=8.70980
+time 66.06 s Fixed-52 1
+Round 2: Collected 100 new real interactions.
+Round 2: Total collected data: 200 samples.
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.344376
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=16.07909
+time 138.879 s Fixed-52 2
+Round 3: Collected 100 new real interactions.
+Round 3: Total collected data: 300 samples.
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.294928
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=16.54607
+time 192.764 s Fixed-52 3
+Round 4: Collected 100 new real interactions.
+Round 4: Total collected data: 400 samples.
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.218249
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=16.08709
+time 256.343 s Fixed-52 4
+Round 5: Collected 100 new real interactions.
+Round 5: Total collected data: 500 samples.
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.154213
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=16.23839
+time 330.523 s Fixed-52 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: WAV
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 8.70980
+  Round  2 | Labeled   200 | MSE 16.07909
+  Round  3 | Labeled   300 | MSE 16.54607
+  Round  4 | Labeled   400 | MSE 16.08709
+  Round  5 | Labeled   500 | MSE 16.23839
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: WAV ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_video_model.pth
+  [Warning] Unexpected keys: 8
+Round 0 Eval: MSE=4.53510
+time 0.122 s Inferred-52 0
+Round 1: Collected 100 new real interactions.
+Round 1: Total collected data: 100 samples.
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.380599
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=8.70980
+time 43.609 s Inferred-52 1
+Round 2: Collected 100 new real interactions.
+Round 2: Total collected data: 200 samples.
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.272458
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=6.77653
+time 93.392 s Inferred-52 2
+Round 3: Collected 100 new real interactions.
+Round 3: Total collected data: 300 samples.
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.211908
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=6.12048
+time 151.442 s Inferred-52 3
+Round 4: Collected 100 new real interactions.
+Round 4: Total collected data: 400 samples.
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.188721
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=5.00016
+time 221.888 s Inferred-52 4
+Round 5: Collected 100 new real interactions.
+Round 5: Total collected data: 500 samples.
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.167936
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=4.60218
+time 299.251 s Inferred-52 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: WAV
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 8.70980
+  Round  2 | Labeled   200 | MSE 6.77653
+  Round  3 | Labeled   300 | MSE 6.12048
+  Round  4 | Labeled   400 | MSE 5.00016
+  Round  5 | Labeled   500 | MSE 4.60218
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Random ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.098 s Random-52 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=2.44534
+time 24.615 s Random-52 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.87994
+time 59.042 s Random-52 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=1.03918
+time 101.112 s Random-52 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.96032
+time 154.379 s Random-52 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.81542
+time 216.675 s Random-52 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Random
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 2.44534
+  Round  2 | Labeled   200 | MSE 1.87994
+  Round  3 | Labeled   300 | MSE 1.03918
+  Round  4 | Labeled   400 | MSE 0.96032
+  Round  5 | Labeled   500 | MSE 0.81542
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Uncertainty ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.108 s Uncertainty-52 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=2.12665
+time 46.357 s Uncertainty-52 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.05070
+time 105.751 s Uncertainty-52 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.71084
+time 170.134 s Uncertainty-52 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.55982
+time 255.239 s Uncertainty-52 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.50534
+time 346.734 s Uncertainty-52 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Uncertainty
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 2.12665
+  Round  2 | Labeled   200 | MSE 1.05070
+  Round  3 | Labeled   300 | MSE 0.71084
+  Round  4 | Labeled   400 | MSE 0.55982
+  Round  5 | Labeled   500 | MSE 0.50534
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Progress ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.108 s Progress-52 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.68358
+time 31.929 s Progress-52 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.05266
+time 78.735 s Progress-52 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.73668
+time 137.488 s Progress-52 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.59309
+time 217.367 s Progress-52 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.52231
+time 302.748 s Progress-52 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Progress
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.68358
+  Round  2 | Labeled   200 | MSE 1.05266
+  Round  3 | Labeled   300 | MSE 0.73668
+  Round  4 | Labeled   400 | MSE 0.59309
+  Round  5 | Labeled   500 | MSE 0.52231
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Hard-Oracle ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.121 s Hard-Oracle-52 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.55098
+time 38.396 s Hard-Oracle-52 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=0.88128
+time 93.029 s Hard-Oracle-52 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.60713
+time 155.857 s Hard-Oracle-52 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.51951
+time 230.394 s Hard-Oracle-52 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.41060
+time 310.217 s Hard-Oracle-52 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Hard-Oracle
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.55098
+  Round  2 | Labeled   200 | MSE 0.88128
+  Round  3 | Labeled   300 | MSE 0.60713
+  Round  4 | Labeled   400 | MSE 0.51951
+  Round  5 | Labeled   500 | MSE 0.41060
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: RLIR ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.128 s RLIR-52 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.282630
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=2.26209
+time 41.274 s RLIR-52 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.236264
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.37625
+time 95.734 s RLIR-52 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.205315
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=1.03497
+time 161.538 s RLIR-52 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.184832
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.71863
+time 244.432 s RLIR-52 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.177073
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.63022
+time 326.241 s RLIR-52 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: RLIR
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 2.26209
+  Round  2 | Labeled   200 | MSE 1.37625
+  Round  3 | Labeled   300 | MSE 1.03497
+  Round  4 | Labeled   400 | MSE 0.71863
+  Round  5 | Labeled   500 | MSE 0.63022
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: WAV ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_video_model.pth
+  [Warning] Unexpected keys: 8
+Round 0 Eval: MSE=4.53510
+time 0.119 s WAV-53 0
+Round 1: Collected 100 new real interactions.
+Round 1: Total collected data: 100 samples.
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.328408
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.56950
+time 44.894 s WAV-53 1
+Round 2: Collected 100 new real interactions.
+Round 2: Total collected data: 200 samples.
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.277356
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=0.93687
+time 99.561 s WAV-53 2
+Round 3: Collected 100 new real interactions.
+Round 3: Total collected data: 300 samples.
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.291654
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.90644
+time 162.362 s WAV-53 3
+Round 4: Collected 100 new real interactions.
+Round 4: Total collected data: 400 samples.
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.254303
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.55842
+time 234.774 s WAV-53 4
+Round 5: Collected 100 new real interactions.
+Round 5: Total collected data: 500 samples.
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.195997
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.45479
+time 324.069 s WAV-53 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: WAV
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.56950
+  Round  2 | Labeled   200 | MSE 0.93687
+  Round  3 | Labeled   300 | MSE 0.90644
+  Round  4 | Labeled   400 | MSE 0.55842
+  Round  5 | Labeled   500 | MSE 0.45479
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: WAV ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_video_model.pth
+  [Warning] Unexpected keys: 8
+Round 0 Eval: MSE=4.53510
+time 0.132 s Fixed-53 0
+Round 1: Collected 100 new real interactions.
+Round 1: Total collected data: 100 samples.
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.418137
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=8.17749
+time 44.082 s Fixed-53 1
+Round 2: Collected 100 new real interactions.
+Round 2: Total collected data: 200 samples.
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.364372
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=13.09312
+time 101.092 s Fixed-53 2
+Round 3: Collected 100 new real interactions.
+Round 3: Total collected data: 300 samples.
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.294954
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=11.96079
+time 174.289 s Fixed-53 3
+Round 4: Collected 100 new real interactions.
+Round 4: Total collected data: 400 samples.
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.211039
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=14.05178
+time 246.138 s Fixed-53 4
+Round 5: Collected 100 new real interactions.
+Round 5: Total collected data: 500 samples.
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.168683
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=14.33939
+time 326.516 s Fixed-53 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: WAV
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 8.17749
+  Round  2 | Labeled   200 | MSE 13.09312
+  Round  3 | Labeled   300 | MSE 11.96079
+  Round  4 | Labeled   400 | MSE 14.05178
+  Round  5 | Labeled   500 | MSE 14.33939
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: WAV ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_video_model.pth
+  [Warning] Unexpected keys: 8
+Round 0 Eval: MSE=4.53510
+time 0.124 s Inferred-53 0
+Round 1: Collected 100 new real interactions.
+Round 1: Total collected data: 100 samples.
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.418137
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=8.17749
+time 47.645 s Inferred-53 1
+Round 2: Collected 100 new real interactions.
+Round 2: Total collected data: 200 samples.
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.302429
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=6.88443
+time 113.887 s Inferred-53 2
+Round 3: Collected 100 new real interactions.
+Round 3: Total collected data: 300 samples.
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.218350
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=5.52724
+time 177.044 s Inferred-53 3
+Round 4: Collected 100 new real interactions.
+Round 4: Total collected data: 400 samples.
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.171042
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=5.20167
+time 263.579 s Inferred-53 4
+Round 5: Collected 100 new real interactions.
+Round 5: Total collected data: 500 samples.
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.160250
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=4.88542
+time 372.042 s Inferred-53 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: WAV
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 8.17749
+  Round  2 | Labeled   200 | MSE 6.88443
+  Round  3 | Labeled   300 | MSE 5.52724
+  Round  4 | Labeled   400 | MSE 5.20167
+  Round  5 | Labeled   500 | MSE 4.88542
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Random ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.128 s Random-53 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.91357
+time 31.866 s Random-53 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.10937
+time 70.941 s Random-53 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=1.01127
+time 116.352 s Random-53 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.85670
+time 183.496 s Random-53 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.73227
+time 254.081 s Random-53 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Random
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.91357
+  Round  2 | Labeled   200 | MSE 1.10937
+  Round  3 | Labeled   300 | MSE 1.01127
+  Round  4 | Labeled   400 | MSE 0.85670
+  Round  5 | Labeled   500 | MSE 0.73227
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Uncertainty ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.126 s Uncertainty-53 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.93004
+time 56.565 s Uncertainty-53 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.11139
+time 152.348 s Uncertainty-53 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.79207
+time 286.565 s Uncertainty-53 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.62423
+time 507.061 s Uncertainty-53 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.53823
+time 730.345 s Uncertainty-53 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Uncertainty
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.93004
+  Round  2 | Labeled   200 | MSE 1.11139
+  Round  3 | Labeled   300 | MSE 0.79207
+  Round  4 | Labeled   400 | MSE 0.62423
+  Round  5 | Labeled   500 | MSE 0.53823
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Progress ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.315 s Progress-53 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.63811
+time 130.657 s Progress-53 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.20982
+time 255.926 s Progress-53 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.81409
+time 380.502 s Progress-53 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.68854
+time 525.338 s Progress-53 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.56418
+time 715.17 s Progress-53 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Progress
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.63811
+  Round  2 | Labeled   200 | MSE 1.20982
+  Round  3 | Labeled   300 | MSE 0.81409
+  Round  4 | Labeled   400 | MSE 0.68854
+  Round  5 | Labeled   500 | MSE 0.56418
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Hard-Oracle ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.247 s Hard-Oracle-53 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.71004
+time 136.465 s Hard-Oracle-53 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.01422
+time 277.412 s Hard-Oracle-53 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.61979
+time 450.084 s Hard-Oracle-53 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.49025
+time 639.291 s Hard-Oracle-53 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.43784
+time 908.585 s Hard-Oracle-53 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Hard-Oracle
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.71004
+  Round  2 | Labeled   200 | MSE 1.01422
+  Round  3 | Labeled   300 | MSE 0.61979
+  Round  4 | Labeled   400 | MSE 0.49025
+  Round  5 | Labeled   500 | MSE 0.43784
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: RLIR ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.982 s RLIR-53 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.289700
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.65062
+time 125.221 s RLIR-53 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.239983
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.36231
+time 253.463 s RLIR-53 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.212120
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.76907
+time 407.942 s RLIR-53 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.185371
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.63293
+time 627.892 s RLIR-53 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.183961
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.56300
+time 858.701 s RLIR-53 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: RLIR
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.65062
+  Round  2 | Labeled   200 | MSE 1.36231
+  Round  3 | Labeled   300 | MSE 0.76907
+  Round  4 | Labeled   400 | MSE 0.63293
+  Round  5 | Labeled   500 | MSE 0.56300
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: WAV ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_video_model.pth
+  [Warning] Unexpected keys: 8
+Round 0 Eval: MSE=4.53510
+time 0.314 s WAV-54 0
+Round 1: Collected 100 new real interactions.
+Round 1: Total collected data: 100 samples.
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.323521
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.62977
+time 106.531 s WAV-54 1
+Round 2: Collected 100 new real interactions.
+Round 2: Total collected data: 200 samples.
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.325073
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.08621
+time 255.551 s WAV-54 2
+Round 3: Collected 100 new real interactions.
+Round 3: Total collected data: 300 samples.
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.316547
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.73524
+time 430.901 s WAV-54 3
+Round 4: Collected 100 new real interactions.
+Round 4: Total collected data: 400 samples.
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.285848
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.67360
+time 653.501 s WAV-54 4
+Round 5: Collected 100 new real interactions.
+Round 5: Total collected data: 500 samples.
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.243300
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.44772
+time 896.662 s WAV-54 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: WAV
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.62977
+  Round  2 | Labeled   200 | MSE 1.08621
+  Round  3 | Labeled   300 | MSE 0.73524
+  Round  4 | Labeled   400 | MSE 0.67360
+  Round  5 | Labeled   500 | MSE 0.44772
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: WAV ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_video_model.pth
+  [Warning] Unexpected keys: 8
+Round 0 Eval: MSE=4.53510
+time 0.285 s Fixed-54 0
+Round 1: Collected 100 new real interactions.
+Round 1: Total collected data: 100 samples.
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.411913
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=8.24928
+time 117.941 s Fixed-54 1
+Round 2: Collected 100 new real interactions.
+Round 2: Total collected data: 200 samples.
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.375786
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=13.40022
+time 271.468 s Fixed-54 2
+Round 3: Collected 100 new real interactions.
+Round 3: Total collected data: 300 samples.
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.296050
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=13.53066
+time 458.296 s Fixed-54 3
+Round 4: Collected 100 new real interactions.
+Round 4: Total collected data: 400 samples.
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.227706
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=13.46579
+time 681.138 s Fixed-54 4
+Round 5: Collected 100 new real interactions.
+Round 5: Total collected data: 500 samples.
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.169279
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=11.57991
+time 929.711 s Fixed-54 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: WAV
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 8.24928
+  Round  2 | Labeled   200 | MSE 13.40022
+  Round  3 | Labeled   300 | MSE 13.53066
+  Round  4 | Labeled   400 | MSE 13.46579
+  Round  5 | Labeled   500 | MSE 11.57991
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: WAV ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_video_model.pth
+  [Warning] Unexpected keys: 8
+Round 0 Eval: MSE=4.53510
+time 0.36 s Inferred-54 0
+Round 1: Collected 100 new real interactions.
+Round 1: Total collected data: 100 samples.
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.411913
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=8.24928
+time 123.664 s Inferred-54 1
+Round 2: Collected 100 new real interactions.
+Round 2: Total collected data: 200 samples.
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.303506
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=6.53165
+time 264.802 s Inferred-54 2
+Round 3: Collected 100 new real interactions.
+Round 3: Total collected data: 300 samples.
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.227646
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=6.09533
+time 455.394 s Inferred-54 3
+Round 4: Collected 100 new real interactions.
+Round 4: Total collected data: 400 samples.
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.188928
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=6.02885
+time 685.519 s Inferred-54 4
+Round 5: Collected 100 new real interactions.
+Round 5: Total collected data: 500 samples.
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.162396
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=5.71408
+time 909.08 s Inferred-54 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: WAV
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 8.24928
+  Round  2 | Labeled   200 | MSE 6.53165
+  Round  3 | Labeled   300 | MSE 6.09533
+  Round  4 | Labeled   400 | MSE 6.02885
+  Round  5 | Labeled   500 | MSE 5.71408
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Random ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.379 s Random-54 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.72197
+time 84.718 s Random-54 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.10299
+time 196.573 s Random-54 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.90433
+time 337.081 s Random-54 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.78628
+time 502.908 s Random-54 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.70056
+time 696.299 s Random-54 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Random
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.72197
+  Round  2 | Labeled   200 | MSE 1.10299
+  Round  3 | Labeled   300 | MSE 0.90433
+  Round  4 | Labeled   400 | MSE 0.78628
+  Round  5 | Labeled   500 | MSE 0.70056
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Uncertainty ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.23 s Uncertainty-54 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.92238
+time 144.631 s Uncertainty-54 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.04389
+time 338.509 s Uncertainty-54 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.81443
+time 559.575 s Uncertainty-54 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.66937
+time 808.422 s Uncertainty-54 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.59104
+time 1099.113 s Uncertainty-54 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Uncertainty
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.92238
+  Round  2 | Labeled   200 | MSE 1.04389
+  Round  3 | Labeled   300 | MSE 0.81443
+  Round  4 | Labeled   400 | MSE 0.66937
+  Round  5 | Labeled   500 | MSE 0.59104
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Progress ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.307 s Progress-54 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.68167
+time 115.094 s Progress-54 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.26865
+time 270.069 s Progress-54 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.75465
+time 460.874 s Progress-54 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.65623
+time 686.094 s Progress-54 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.48801
+time 938.676 s Progress-54 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Progress
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.68167
+  Round  2 | Labeled   200 | MSE 1.26865
+  Round  3 | Labeled   300 | MSE 0.75465
+  Round  4 | Labeled   400 | MSE 0.65623
+  Round  5 | Labeled   500 | MSE 0.48801
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Hard-Oracle ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.179 s Hard-Oracle-54 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.62412
+time 113.496 s Hard-Oracle-54 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=0.94283
+time 255.638 s Hard-Oracle-54 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.68905
+time 432.444 s Hard-Oracle-54 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.56918
+time 680.542 s Hard-Oracle-54 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.45271
+time 954.55 s Hard-Oracle-54 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Hard-Oracle
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.62412
+  Round  2 | Labeled   200 | MSE 0.94283
+  Round  3 | Labeled   300 | MSE 0.68905
+  Round  4 | Labeled   400 | MSE 0.56918
+  Round  5 | Labeled   500 | MSE 0.45271
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: RLIR ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.407 s RLIR-54 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.281967
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=2.41134
+time 145.87 s RLIR-54 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.229899
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.37525
+time 336.785 s RLIR-54 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.206810
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.72709
+time 565.372 s RLIR-54 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.185008
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.60260
+time 836.254 s RLIR-54 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.180785
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.49819
+time 1148.75 s RLIR-54 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: RLIR
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 2.41134
+  Round  2 | Labeled   200 | MSE 1.37525
+  Round  3 | Labeled   300 | MSE 0.72709
+  Round  4 | Labeled   400 | MSE 0.60260
+  Round  5 | Labeled   500 | MSE 0.49819
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: WAV ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_video_model.pth
+  [Warning] Unexpected keys: 8
+Round 0 Eval: MSE=4.53510
+time 0.404 s WAV-55 0
+Round 1: Collected 100 new real interactions.
+Round 1: Total collected data: 100 samples.
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.327675
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.51123
+time 164.955 s WAV-55 1
+Round 2: Collected 100 new real interactions.
+Round 2: Total collected data: 200 samples.
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.286343
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.20452
+time 373.591 s WAV-55 2
+Round 3: Collected 100 new real interactions.
+Round 3: Total collected data: 300 samples.
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.270125
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.80136
+time 617.882 s WAV-55 3
+Round 4: Collected 100 new real interactions.
+Round 4: Total collected data: 400 samples.
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.249598
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.65198
+time 906.207 s WAV-55 4
+Round 5: Collected 100 new real interactions.
+Round 5: Total collected data: 500 samples.
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.222071
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.54668
+time 1233.66 s WAV-55 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: WAV
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.51123
+  Round  2 | Labeled   200 | MSE 1.20452
+  Round  3 | Labeled   300 | MSE 0.80136
+  Round  4 | Labeled   400 | MSE 0.65198
+  Round  5 | Labeled   500 | MSE 0.54668
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: WAV ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_video_model.pth
+  [Warning] Unexpected keys: 8
+Round 0 Eval: MSE=4.53510
+time 0.387 s Fixed-55 0
+Round 1: Collected 100 new real interactions.
+Round 1: Total collected data: 100 samples.
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.396475
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=8.60225
+time 165.162 s Fixed-55 1
+Round 2: Collected 100 new real interactions.
+Round 2: Total collected data: 200 samples.
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.326270
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=13.92745
+time 374.13 s Fixed-55 2
+Round 3: Collected 100 new real interactions.
+Round 3: Total collected data: 300 samples.
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.272733
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=13.12881
+time 621.716 s Fixed-55 3
+Round 4: Collected 100 new real interactions.
+Round 4: Total collected data: 400 samples.
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.220521
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=12.19414
+time 911.606 s Fixed-55 4
+Round 5: Collected 100 new real interactions.
+Round 5: Total collected data: 500 samples.
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.176421
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=8.20292
+time 1239.791 s Fixed-55 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: WAV
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 8.60225
+  Round  2 | Labeled   200 | MSE 13.92745
+  Round  3 | Labeled   300 | MSE 13.12881
+  Round  4 | Labeled   400 | MSE 12.19414
+  Round  5 | Labeled   500 | MSE 8.20292
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: WAV ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_video_model.pth
+  [Warning] Unexpected keys: 8
+Round 0 Eval: MSE=4.53510
+time 0.408 s Inferred-55 0
+Round 1: Collected 100 new real interactions.
+Round 1: Total collected data: 100 samples.
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.396475
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=8.60225
+time 164.965 s Inferred-55 1
+Round 2: Collected 100 new real interactions.
+Round 2: Total collected data: 200 samples.
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.286652
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=6.92476
+time 372.847 s Inferred-55 2
+Round 3: Collected 100 new real interactions.
+Round 3: Total collected data: 300 samples.
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.222979
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=6.13707
+time 618.285 s Inferred-55 3
+Round 4: Collected 100 new real interactions.
+Round 4: Total collected data: 400 samples.
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.185112
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=5.47873
+time 907.288 s Inferred-55 4
+Round 5: Collected 100 new real interactions.
+Round 5: Total collected data: 500 samples.
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.166342
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=4.61327
+time 1210.835 s Inferred-55 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: WAV
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 8.60225
+  Round  2 | Labeled   200 | MSE 6.92476
+  Round  3 | Labeled   300 | MSE 6.13707
+  Round  4 | Labeled   400 | MSE 5.47873
+  Round  5 | Labeled   500 | MSE 4.61327
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Random ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.336 s Random-55 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=2.01983
+time 102.648 s Random-55 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.19478
+time 246.658 s Random-55 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=1.04398
+time 414.516 s Random-55 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.80700
+time 611.725 s Random-55 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.66269
+time 845.814 s Random-55 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Random
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 2.01983
+  Round  2 | Labeled   200 | MSE 1.19478
+  Round  3 | Labeled   300 | MSE 1.04398
+  Round  4 | Labeled   400 | MSE 0.80700
+  Round  5 | Labeled   500 | MSE 0.66269
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Uncertainty ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.34 s Uncertainty-55 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.99396
+time 165.16 s Uncertainty-55 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.10420
+time 349.401 s Uncertainty-55 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.83913
+time 584.779 s Uncertainty-55 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.66481
+time 839.35 s Uncertainty-55 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.57966
+time 1135.455 s Uncertainty-55 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Uncertainty
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.99396
+  Round  2 | Labeled   200 | MSE 1.10420
+  Round  3 | Labeled   300 | MSE 0.83913
+  Round  4 | Labeled   400 | MSE 0.66481
+  Round  5 | Labeled   500 | MSE 0.57966
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Progress ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.298 s Progress-55 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.86873
+time 104.896 s Progress-55 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.35825
+time 264.185 s Progress-55 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.76887
+time 469.672 s Progress-55 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.69578
+time 691.274 s Progress-55 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.54205
+time 951.402 s Progress-55 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Progress
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.86873
+  Round  2 | Labeled   200 | MSE 1.35825
+  Round  3 | Labeled   300 | MSE 0.76887
+  Round  4 | Labeled   400 | MSE 0.69578
+  Round  5 | Labeled   500 | MSE 0.54205
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Hard-Oracle ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.392 s Hard-Oracle-55 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.87573
+time 121.722 s Hard-Oracle-55 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.02671
+time 270.158 s Hard-Oracle-55 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.71066
+time 433.064 s Hard-Oracle-55 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.53305
+time 657.138 s Hard-Oracle-55 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.44907
+time 903.657 s Hard-Oracle-55 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Hard-Oracle
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.87573
+  Round  2 | Labeled   200 | MSE 1.02671
+  Round  3 | Labeled   300 | MSE 0.71066
+  Round  4 | Labeled   400 | MSE 0.53305
+  Round  5 | Labeled   500 | MSE 0.44907
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: RLIR ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.31 s RLIR-55 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.270974
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=2.07566
+time 129.926 s RLIR-55 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.222841
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.35647
+time 272.353 s RLIR-55 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.209394
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=1.15071
+time 463.733 s RLIR-55 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.205027
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.63615
+time 677.944 s RLIR-55 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.193404
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.49331
+time 928.805 s RLIR-55 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: RLIR
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 2.07566
+  Round  2 | Labeled   200 | MSE 1.35647
+  Round  3 | Labeled   300 | MSE 1.15071
+  Round  4 | Labeled   400 | MSE 0.63615
+  Round  5 | Labeled   500 | MSE 0.49331
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: WAV ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_video_model.pth
+  [Warning] Unexpected keys: 8
+Round 0 Eval: MSE=4.53510
+time 0.359 s WAV-56 0
+Round 1: Collected 100 new real interactions.
+Round 1: Total collected data: 100 samples.
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.327919
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.65034
+time 132.329 s WAV-56 1
+Round 2: Collected 100 new real interactions.
+Round 2: Total collected data: 200 samples.
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.308182
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.11590
+time 305.978 s WAV-56 2
+Round 3: Collected 100 new real interactions.
+Round 3: Total collected data: 300 samples.
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.277971
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.90851
+time 513.288 s WAV-56 3
+Round 4: Collected 100 new real interactions.
+Round 4: Total collected data: 400 samples.
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.249213
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.63303
+time 756.745 s WAV-56 4
+Round 5: Collected 100 new real interactions.
+Round 5: Total collected data: 500 samples.
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.232413
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.48334
+time 1031.33 s WAV-56 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: WAV
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.65034
+  Round  2 | Labeled   200 | MSE 1.11590
+  Round  3 | Labeled   300 | MSE 0.90851
+  Round  4 | Labeled   400 | MSE 0.63303
+  Round  5 | Labeled   500 | MSE 0.48334
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: WAV ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_video_model.pth
+  [Warning] Unexpected keys: 8
+Round 0 Eval: MSE=4.53510
+time 0.329 s Fixed-56 0
+Round 1: Collected 100 new real interactions.
+Round 1: Total collected data: 100 samples.
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.421517
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=8.43403
+time 140.426 s Fixed-56 1
+Round 2: Collected 100 new real interactions.
+Round 2: Total collected data: 200 samples.
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.380095
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=14.82306
+time 310.466 s Fixed-56 2
+Round 3: Collected 100 new real interactions.
+Round 3: Total collected data: 300 samples.
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.313007
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=14.65075
+time 523.184 s Fixed-56 3
+Round 4: Collected 100 new real interactions.
+Round 4: Total collected data: 400 samples.
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.220576
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=12.53765
+time 761.938 s Fixed-56 4
+Round 5: Collected 100 new real interactions.
+Round 5: Total collected data: 500 samples.
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.177785
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=15.11311
+time 1020.769 s Fixed-56 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: WAV
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 8.43403
+  Round  2 | Labeled   200 | MSE 14.82306
+  Round  3 | Labeled   300 | MSE 14.65075
+  Round  4 | Labeled   400 | MSE 12.53765
+  Round  5 | Labeled   500 | MSE 15.11311
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: WAV ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_video_model.pth
+  [Warning] Unexpected keys: 8
+Round 0 Eval: MSE=4.53510
+time 0.282 s Inferred-56 0
+Round 1: Collected 100 new real interactions.
+Round 1: Total collected data: 100 samples.
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.421517
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=8.43403
+time 133.44 s Inferred-56 1
+Round 2: Collected 100 new real interactions.
+Round 2: Total collected data: 200 samples.
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.302017
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=6.88090
+time 308.89 s Inferred-56 2
+Round 3: Collected 100 new real interactions.
+Round 3: Total collected data: 300 samples.
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.217592
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=6.59406
+time 510.137 s Inferred-56 3
+Round 4: Collected 100 new real interactions.
+Round 4: Total collected data: 400 samples.
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.174727
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=5.79493
+time 743.111 s Inferred-56 4
+Round 5: Collected 100 new real interactions.
+Round 5: Total collected data: 500 samples.
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.165775
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=5.85764
+time 967.793 s Inferred-56 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: WAV
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 8.43403
+  Round  2 | Labeled   200 | MSE 6.88090
+  Round  3 | Labeled   300 | MSE 6.59406
+  Round  4 | Labeled   400 | MSE 5.79493
+  Round  5 | Labeled   500 | MSE 5.85764
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Random ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.314 s Random-56 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=2.60065
+time 85.782 s Random-56 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.47860
+time 193.771 s Random-56 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=1.09869
+time 323.883 s Random-56 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.91986
+time 510.079 s Random-56 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.69343
+time 728.238 s Random-56 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Random
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 2.60065
+  Round  2 | Labeled   200 | MSE 1.47860
+  Round  3 | Labeled   300 | MSE 1.09869
+  Round  4 | Labeled   400 | MSE 0.91986
+  Round  5 | Labeled   500 | MSE 0.69343
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Uncertainty ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.32 s Uncertainty-56 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=2.31535
+time 151.217 s Uncertainty-56 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.20086
+time 338.568 s Uncertainty-56 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.78859
+time 538.624 s Uncertainty-56 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.65364
+time 761.73 s Uncertainty-56 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.54507
+time 1015.577 s Uncertainty-56 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Uncertainty
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 2.31535
+  Round  2 | Labeled   200 | MSE 1.20086
+  Round  3 | Labeled   300 | MSE 0.78859
+  Round  4 | Labeled   400 | MSE 0.65364
+  Round  5 | Labeled   500 | MSE 0.54507
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Progress ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.274 s Progress-56 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.73126
+time 98.284 s Progress-56 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.04863
+time 243.276 s Progress-56 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.80574
+time 415.105 s Progress-56 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.71650
+time 629.611 s Progress-56 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.56520
+time 862.831 s Progress-56 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Progress
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.73126
+  Round  2 | Labeled   200 | MSE 1.04863
+  Round  3 | Labeled   300 | MSE 0.80574
+  Round  4 | Labeled   400 | MSE 0.71650
+  Round  5 | Labeled   500 | MSE 0.56520
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: Hard-Oracle ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.325 s Hard-Oracle-56 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.71543
+time 108.534 s Hard-Oracle-56 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=1.04681
+time 244.079 s Hard-Oracle-56 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.66961
+time 412.87 s Hard-Oracle-56 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.55794
+time 609.59 s Hard-Oracle-56 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.42974
+time 832.229 s Hard-Oracle-56 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: Hard-Oracle
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.71543
+  Round  2 | Labeled   200 | MSE 1.04681
+  Round  3 | Labeled   300 | MSE 0.66961
+  Round  4 | Labeled   400 | MSE 0.55794
+  Round  5 | Labeled   500 | MSE 0.42974
+Pool Size: 28035
+Loading test set from: SOURCE/data/MiniGrid-Empty-Interact-6x6-o3-v0_MultiTaskPolicy_policy_test_set_for_active_learning.npz
+Test Size: 434
+AL Pool Size: 28035
+
+=================== Strategy: RLIR ===================
+Loading Stage 1 Model from: SOURCE/checkpoints/pretrained_base_world_model.pth
+Round 0 Eval: MSE=4.53510
+time 0.422 s RLIR-56 0
+Round 1: Selected 100. Labeled Total: 100
+Round 1: Training dataset size: 300
+Round 1: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.295055
+Frozen 9 modules for fine-tuning.
+Round 1 Eval: MSE=1.81476
+time 110.516 s RLIR-56 1
+Round 2: Selected 100. Labeled Total: 200
+Round 2: Training dataset size: 400
+Round 2: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.250033
+Frozen 9 modules for fine-tuning.
+Round 2 Eval: MSE=0.99699
+time 256.571 s RLIR-56 2
+Round 3: Selected 100. Labeled Total: 300
+Round 3: Training dataset size: 500
+Round 3: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.223300
+Frozen 9 modules for fine-tuning.
+Round 3 Eval: MSE=0.71827
+time 387.927 s RLIR-56 3
+Round 4: Selected 100. Labeled Total: 400
+Round 4: Training dataset size: 600
+Round 4: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.217133
+Frozen 9 modules for fine-tuning.
+Round 4 Eval: MSE=0.57734
+time 568.758 s RLIR-56 4
+Round 5: Selected 100. Labeled Total: 500
+Round 5: Training dataset size: 700
+Round 5: Fine-tuning RLIR inverse model for 50 epochs
+Start training Inverse Model for 50 epochs
+Inverse Model training finished. Best loss: 0.203608
+Frozen 9 modules for fine-tuning.
+Round 5 Eval: MSE=0.51166
+time 755.315 s RLIR-56 5
+
+============= All Strategies Summary =============
+
+>>> Strategy: RLIR
+  Round  0 | Labeled     0 | MSE 4.53510
+  Round  1 | Labeled   100 | MSE 1.81476
+  Round  2 | Labeled   200 | MSE 0.99699
+  Round  3 | Labeled   300 | MSE 0.71827
+  Round  4 | Labeled   400 | MSE 0.57734
+  Round  5 | Labeled   500 | MSE 0.51166

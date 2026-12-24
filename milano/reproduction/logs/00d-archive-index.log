@@ -1,0 +1,23 @@
+Index read 0 65536
+catalog count 4
+grid <class 'h5py._hl.dataset.Dataset'> (10000,) [('cell_shape', 'S7'), ('corner_0_lat', '<f8'), ('corner_0_lon', '<f8'), ('corner_1_lat', '<f8'), ('corner_1_l ['CLASS', 'FIELD_0_FILL', 'FIELD_0_NAME', 'FIELD_1_FILL', 'FIELD_1_NAME', 'FIELD_2_FILL', 'FIELD_2_NAME', 'FIELD_3_FILL', 'FIELD_3_NAME', 'F
+Index read 4980736 65536
+service_provider <class 'h5py._hl.group.Group'> None None ['CLASS', 'FILTERS', 'TITLE', 'VERSION']
+members 3 ['agg_1_day', 'id_ranges_agg_1_day', 'identifiers']
+times <class 'h5py._hl.group.Group'> None None ['CLASS', 'FILTERS', 'TITLE', 'VERSION']
+members 1 ['times_1_day']
+ts_ids_info <class 'h5py._hl.dataset.Dataset'> (1354919,) [('ts_id', '<u4'), ('country_code', '<u4'), ('occurences', '<u4'), ('square_id', '<u4')] ['CLASS', 'FIELD_0_FILL', 'FIELD_0_NAME', 'FIELD_1_FILL', 'FIELD_1_NAME', 'FIELD_2_FILL', 'FIELD_2_NAME', 'FIELD_3_FILL', 'FIELD_3_NAME', 'N
+catalog count 4
+grid <class 'h5py._hl.dataset.Dataset'> (10000,) [('cell_shape', 'S7'), ('corner_0_lat', '<f8'), ('corner_0_lon', '<f8'), ('corner_1_lat', '<f8'), ('corner_1_l ['CLASS', 'FIELD_0_FILL', 'FIELD_0_NAME', 'FIELD_1_FILL', 'FIELD_1_NAME', 'FIELD_2_FILL', 'FIELD_2_NAME', 'FIELD_3_FILL', 'FIELD_3_NAME', 'F
+service_provider <class 'h5py._hl.group.Group'> None None ['CLASS', 'FILTERS', 'TITLE', 'VERSION']
+members 3 ['agg_1_day', 'id_ranges_agg_1_day', 'identifiers']
+times <class 'h5py._hl.group.Group'> None None ['CLASS', 'FILTERS', 'TITLE', 'VERSION']
+members 1 ['times_1_day']
+ts_ids_info <class 'h5py._hl.dataset.Dataset'> (1354919,) [('ts_id', '<u4'), ('country_code', '<u4'), ('occurences', '<u4'), ('square_id', '<u4')] ['CLASS', 'FIELD_0_FILL', 'FIELD_0_NAME', 'FIELD_1_FILL', 'FIELD_1_NAME', 'FIELD_2_FILL', 'FIELD_2_NAME', 'FIELD_3_FILL', 'FIELD_3_NAME', 'N
+service_provider/agg_1_day (1839500,) [('ts_id', '<u4'), ('id_time', '<u4'), ('sum_call_in', '<f8'), ('avg_call_in', '<f8'), ('std_call_in', '<f8'), ('sum_call_out', '<f8'), ('avg_call_out', '<f8'), ('std_call_out', '<f8'), ('sum_internet_traffic', '<f8'), ('avg_internet_traffic', '<f8'), ('std_internet_traffic', '<f8'), ('sum_sms_in', '<f8'), ('avg_sms_in', '<f8'), ('std_sms_in', '<f8'), ('sum_sms_out', '<f8'), ('avg_sms_out', '<f8'), ('std_sms_out', '<f8')] (2048,) {'fletcher32': None}
+metadata [('CLASS', "b'TABLE'"), ('NROWS', '1839500'), ('TITLE', "b'agg_1_day'"), ('VERSION', "b'2.7'")]
+Index read 258473984 65536
+service_provider/id_ranges_agg_1_day (29677,) [('ts_id', '<u4'), ('end', '<u4'), ('start', '<u4')] (5461,) {'fletcher32': None}
+metadata [('CLASS', "b'TABLE'"), ('NROWS', '29677'), ('TITLE', "b'id_ranges_agg_1_day'"), ('VERSION', "b'2.7'")]
+service_provider/identifiers (29677,) [('ts_id', '<u4')] (16384,) {'fletcher32': None}
+metadata [('CLASS', "b'TABLE'"), ('NROWS', '29677'), ('TITLE', "b'identifiers'"), ('VERSION', "b'2.7'")]

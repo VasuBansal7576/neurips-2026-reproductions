@@ -1,0 +1,12 @@
+Start planning+scoring masked ['0%', '236', '0.7972']
+Viewport 1320 800 content and map dimensions [1320, 800, 302, 630.71875]
+Viewport 1080 720 content and map dimensions [1080, 720, 283, 611.71875]
+Viewport 768 1024 content and map dimensions [768, 1024, 229, 614.109375]
+Viewport 390 844 content and map dimensions [390, 1092, 167, 914.59375]
+Viewport 320 680 content and map dimensions [320, 1074, 135, 858.453125]
+Scoring off ['0%', '236', '0.7227']
+Both off ['6.687%', '2,602', '0.8731']
+Only scoring masked ['6.687%', '2,602', '0.6759']
+PASS zoom, four combinations, reset and space-key activation
+PASS corrupted export hidden, browser feedback Couldn’t verify the samples
+PASS file-only browser requests 12 errors 0

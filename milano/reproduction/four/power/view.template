@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>One path, different power readings</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none';base-uri 'none'">
+<style>
+*{box-sizing:border-box}html{color-scheme:light;--paper:#fcfaf6;--card:#fff;--text:#1c302e;--quiet:#536461;--line:#d6dcd6;--green:#0c6359;--greenbg:#e0f0e8;--amber:#ab480b;--amberbg:#ffeddb;--track:#e8eae4;--violet:#69518f}
+body{margin:0;background:var(--paper);color:var(--text);font:14px/1.42 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:785px;margin:0 auto;padding:clamp(12px,3.3vw,30px)}
+h1{margin:7px 0 9px;font:normal clamp(26px,5vw,41px)/1.08 Georgia,serif;letter-spacing:-.028em}
+p,h2{margin:0}h2{font-size:14px}.tag{font-size:11px;letter-spacing:.12em;color:var(--green);font-weight:750}
+.switch{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:14px 0 12px}
+select,button{cursor:pointer;font:inherit;color:var(--text);font-weight:600;font-size:13px;padding:8px 11px;border-radius:7px;background:var(--card);border:1px solid var(--line);max-width:100%}button[aria-pressed=true]{background:var(--text);color:var(--card);border-color:var(--text)}
+.chart{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:14px 17px 11px;margin-bottom:9px}
+.eyebrow{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+#paper{font-weight:700}.group{display:grid;grid-template-columns:minmax(116px,28%) minmax(60px,1fr) 96px;gap:9px;align-items:center;font-size:13px;margin:10px 0}
+.track{width:100%;height:11px;background:var(--track);position:relative;border-radius:3px}
+.bar{height:100%;border-radius:3px;background:var(--green)}
+#bars .group:nth-child(2) .bar{background:var(--violet)}
+#bars .group:nth-child(3) .bar{background:var(--amber)}
+.mark{height:21px;position:absolute;width:2px;background:var(--text);top:-5px}
+.val{text-align:right;font-size:16px;font-weight:680}
+small,.note{font-size:12px;color:var(--quiet)}
+.val small{display:block;font-weight:400}
+#bars strong{font-size:13px;display:block}#legend{border-top:1px solid var(--line);padding-top:9px;font-size:12px}
+#verdict{padding:11px 14px;margin:11px 0;border-left:3px solid var(--amber);background:var(--amberbg);font-size:13px}
+.blocks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:11px}
+.block{border-top:1px solid var(--line);padding-top:9px}
+.block b{display:block;font:600 20px/1.3 Georgia,serif;margin-bottom:4px}.block small{display:block}
+footer{display:flex;gap:11px;flex-wrap:wrap;justify-content:space-between;color:var(--quiet);font-size:11px;margin-top:11px;border-top:1px solid var(--line);padding-top:8px}
+a{color:var(--green);font-weight:630}
+@media(max-width:465px){.chart{padding:11px}.group{grid-template-columns:1fr auto;gap:3px 8px}.track{grid-row:2;grid-column:1/-1;margin:3px 0 6px}.val{font-size:15px}.switch{gap:5px}select,button{font-size:12px;padding:7px}.block b{font-size:17px}.eyebrow h2{font-size:13px}}
+@media(prefers-color-scheme:dark){html{color-scheme:dark;--paper:#12211f;--card:#192d2c;--text:#eff8f3;--quiet:#adc4bc;--line:#39514b;--green:#78d6b8;--greenbg:#204137;--amber:#ffaa78;--amberbg:#402d1d;--track:#324441;--violet:#c6afff}}
+</style>
+<main>
+<div class="tag">MILANO &nbsp; / &nbsp; TABLE 1 &nbsp; / &nbsp; POWER AUDIT</div>
+<h1>One path, different power readings</h1>
+<p>The paper says the simulated aircraft gets more time when a segment would exceed 30 m/s. Compare three ways to score the same saved paths.</p>
+<div class="switch">
+<select id="sample" aria-label="Which paths"><option value="nov_four">Time-warp · four zones</option><option value="nov_plain">Time-warp · one zone, unaware</option><option value="nov_one">Time-warp · one zone, aware</option><option value="learned_one">OT-CFM +NFZ · one zone</option></select>
+<div role="group" aria-label="Power formula">
+<button id="release" aria-pressed="true">Released code</button> <button id="equation6" aria-pressed="false">Cited Eq. 6</button>
+</div>
+</div>
+<div class="chart">
+<div class="eyebrow"><h2>Mean power in watts</h2><span id="paper"></span></div>
+<div id="bars" aria-live="polite"></div>
+<div id="legend"></div>
+</div>
+<p class="note" id="which"></p>
+<div id="verdict" aria-live="polite"></div>
+<div class="blocks">
+<div class="block" id="b1"></div>
+<div class="block" id="b2"></div>
+</div>
+<p class="note">These are conservative mathematical bounds for the two speed equations at 30 m/s with the release constants. Extra time cannot raise a weighted mean past its maximum. The check concerns reported power. Coverage and exclusion scores are unchanged.</p>
+<footer><span>Independent reconstruction · three labels · simulated paths</span><span id="refs"><a href="README.md">Proof and sources</a> &nbsp; <a href="comparison.csv">All 210 comparisons</a> &nbsp; <a href="../index.html">Map test</a></span></footer>
+</main>
+<script id="dataset" type="application/json">@@DATA@@</script>
+<script>
+const el=id=>document.getElementById(id), db=JSON.parse(el('dataset').textContent);
+let equation='release';
+function cell(tag,txt,cls){const d=document.createElement(tag);d.textContent=txt;if(cls)d.className=cls;return d;}
+const value=(v)=>v.toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1});
+function refresh(){
+const sample=el('sample').value, rows=db.values[sample], target=db.table.controls[sample==='nov_one'?'nov_plain':sample].power;
+const list=[['guard100','Software headline','100 m/s cutoff'],['clip30','Speed clipped','30 m/s · same time'],['retime30','Extra time','30 m/s · longer trip']];
+const max=1.09*Math.max(target[0],...list.map(([k])=>rows[equation+'_'+k][0]));
+el('paper').textContent='Paper  '+target[0].toLocaleString('en-US')+' ± '+target[1]+' W';
+for(let a of ['release','equation6'])el(a).setAttribute('aria-pressed',String(a===equation));
+const bars=el('bars');bars.replaceChildren();
+for(const [k,title,txt] of list){
+ const [v,s]=rows[equation+'_'+k];
+ const div=cell('div','','group'),lab=cell('div',''),n=cell('div',value(v)+' W','val'), track=cell('div','','track'),bar=cell('div','','bar'),mark=cell('div','','mark');
+ lab.append(cell('strong',k==='guard100'&&equation==='equation6'?'Same cutoff':title),cell('small',txt));
+ bar.style.width=100*v/max+'%';mark.style.left=100*target[0]/max+'%';
+ n.append(cell('small','± '+value(s)));track.append(bar,mark);div.append(lab,track,n);bars.append(div);
+}
+const elapsed=100*(rows[equation+'_retime30'][2]-1);
+el('legend').textContent='Vertical ticks show the paper mean. All bars start at zero. Extra time extends the trip by '+elapsed.toFixed(2)+'% on average.';
+el('which').textContent=(sample==='nov_plain'?'The planner had no zone information, the closest match to the published one-zone path.':sample==='learned_one'?'These paths come from three independent fits of the learned planner.':'The planner received the exclusion map.')+' Our ± values show population SD across the three labels.';
+el('verdict').textContent=equation==='release'?'The software uses a single square root in one power term. The paper describes the third timing rule. Here the first rule comes closest to the published mean.':'The cited equation uses a second square root inside the first. Only that term changed. Even the highest reading here stays below the published mean.';
+}
+for(const [id,k] of [['b1','release'],['b2','equation6']]){
+ const b=db.bounds[k];
+ el(id).append(cell('b',b.above.length+' of '+b.total+' exceed '+b.upper_whole_watts.toLocaleString('en-US')+' W'),cell('small',k==='release'?'Upper bound with the released formula.':'Upper bound with the cited formula.'));
+ el(k).onclick=()=>{equation=k;refresh();};
+}
+el('sample').onchange=refresh;
+refresh();
+</script>
+</html>

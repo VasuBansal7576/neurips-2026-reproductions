@@ -1,0 +1,14 @@
+{"validated": 21, "unsafe": 6}
+test_all (__main__.Checks) ... ok
+test_exit_codes (__main__.Checks) ... ok
+test_final_masks_stale (__main__.Checks) ... ok
+test_suppression_and_overwrite (__main__.Checks) ... ok
+test_tampering (__main__.Checks) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.225s
+
+OK
+slot 4 {'stale_writes': 1, 'wrong_receipts': 4, 'repeats': 0, 'missing_current': 3, 'final_current': 1, 'safe': 0, 'commits': 4}
+version 4 {'stale_writes': 2, 'wrong_receipts': 0, 'repeats': 0, 'missing_current': 0, 'final_current': 3, 'safe': 2, 'commits': 8}
+guarded 4 {'stale_writes': 0, 'wrong_receipts': 0, 'repeats': 0, 'missing_current': 0, 'final_current': 4, 'safe': 4, 'commits': 6}

@@ -1,0 +1,16 @@
+{
+  "name": "features",
+  "pool_audit": false,
+  "runtime": 6300,
+  "slots": [
+    {
+      "arm": "shared4",
+      "partition": "all"
+    },
+    {
+      "arm": "safe-last",
+      "partition": "all"
+    }
+  ],
+  "source_sha256": "9fca94c36e5d8e02d0512c36707d54c8354149a616855789c90e242445329034"
+}

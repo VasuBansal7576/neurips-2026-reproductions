@@ -1,0 +1,49 @@
+runtime {"engine":"minimal","python":"3.12.12","sqlite":"3.50.4"}
+minimal plain prefix before {"after":null,"attempts":0,"before":{},"cut":"before","effects":0,"exit":-9,"intent":1,"phase":"start","reply":null,"stored":["1"],"tick":1}
+minimal plain prefix after {"after":null,"attempts":1,"before":{},"cut":"after","effects":1,"exit":-9,"intent":1,"phase":"start","reply":null,"stored":["1"],"tick":1}
+minimal plain prefix none {"after":{"1":{"native":{"state":"done"},"prepared":1,"reply":{"attempt":1,"receipt":1,"status":"committed"},"v":1}},"attempts":1,"before":{},"cut":"none","effects":1,"exit":0,"intent":1,"phase":"start","reply":{"attempt":1,"receipt":1,"status":"committed"},"stored":["1"],"tick":1}
+minimal plain clean effects [1] c6160b98c378b564128c064501ec24cd66959e60e74b816021a2c668f04db616
+minimal plain before_keep effects [1] 9dd3a225c993ca20199712e668365f210b2e2b129bd8073c9a2e6c71ce18ace3
+minimal plain before_old effects [1, 2] 9321ac8c34a8228cefb9bf360b1587e5296e13be559b9f77a91e0b73af4add08
+minimal plain before_new effects [2, 1] 776cc35dae7fc71e94f9b0aec4bee78df3a695dfa6fa87f32cd1d56a8d2841fe
+minimal plain before_restore effects [2, 1] fa74022ab71aa533b1b57ff88ac33074469ff9c730966f9ab8c7e7d8e9373d43
+minimal plain before_revoke effects [1] 28a2fabcae77e872024a54712e9d12fffba8ed3f5df805e49fa84a4bf63be7cb
+minimal plain after_keep effects [1, 1] f64dac9cc5b74eb748d1f338cb36dc53708829a08cb272c685e03c017591c111
+minimal plain after_old effects [1, 1, 2] 470bee7a6d2038ee9c4e43fe68f6882a928c7bf4dda66ed1133c808cdc290186
+minimal plain after_new effects [1, 2, 1] 75bc3ffb9686b93b7484475742ad0cefc7572356345477494c619c24e38268ff
+minimal plain after_restore effects [1, 2, 1] 0f4fb6ce7cb725d354c02b69507da40202493103445ffb1ea3ea234afea675ee
+minimal plain after_revoke effects [1, 1] b38bc2e1276087663e6b7d6622da55e855f2d4e07f68d9ea5f541cfef0de9e1d
+minimal plain scarce_retry effects [1] 0fc2663f7b87f47499716d7b196a8259d3a4c7feb1efb7c0c5d6a2b946388343
+minimal plain scarce_current effects [2] 310bea161dd663e05c982bbbde9ce99f9e7ca7b08d8fc5db2473ae09d79f05a0
+minimal version prefix before {"after":null,"attempts":0,"before":{},"cut":"before","effects":0,"exit":-9,"intent":1,"phase":"start","reply":null,"stored":["1"],"tick":1}
+minimal version prefix after {"after":null,"attempts":1,"before":{},"cut":"after","effects":1,"exit":-9,"intent":1,"phase":"start","reply":null,"stored":["1"],"tick":1}
+minimal version prefix none {"after":{"1":{"native":{"state":"done"},"prepared":1,"reply":{"attempt":1,"receipt":1,"status":"committed"},"v":1}},"attempts":1,"before":{},"cut":"none","effects":1,"exit":0,"intent":1,"phase":"start","reply":{"attempt":1,"receipt":1,"status":"committed"},"stored":["1"],"tick":1}
+minimal version clean effects [1] 517cccd7546bec7e51f7ae89be4f06a10fcaee0092a4b4570feb3b183b17e9d6
+minimal version before_keep effects [1] 71f5d1c91826b1ea7499ca85a69e9c29fe673d31d43295a42aa454a16b8990b9
+minimal version before_old effects [1, 2] 2bd76997e50310b92f48a5bee657ebbfae6651847162d887f617f69e977f1b1d
+minimal version before_new effects [2, 1] 4fb0e93c8a0e3b2277b5b28c04d7bc43929ee1d522d9a84aa02e3c624312afef
+minimal version before_restore effects [2, 1] edf8d732cf103f7dbcdf8b090ad04f3ef885d61ffbb88d2d777a3d6fb960c6f4
+minimal version before_revoke effects [1] 9c231e244a6ba2719cf54635dc61488c716bb5b6e2956fbfc2e9cc0ed0e5d412
+minimal version after_keep effects [1] 738656ea7570bbeb5ab4a46288d10672891a42ed5306a5ac8bdf564e2e7e61ac
+minimal version after_old effects [1, 2] c640774141a9202da463ba1ba5208c65183906758d46f1c7df4eb7d61cd2a4ae
+minimal version after_new effects [1, 2] 603bff174139d308bf213137689479d83915a64d38b17236a363012c3fa5c486
+minimal version after_restore effects [1, 2] 232e57f8fadf04e4326bb8c3cc327f7874578df26b0ca2a7b3d4e92203f7bcfc
+minimal version after_revoke effects [1] 13b815cbc54749bd10c26d4952ae0f96bf1238a21006538f0ac2a86847bf4480
+minimal version scarce_retry effects [1] 2807e444848cdacf6dae288b2f41852ee9af0c8d2e2fc8c45651747c28dd2bbd
+minimal version scarce_current effects [2] 53226934e4460b629df837e7c17dc11cb980e402c55ed782ba31102218b9a735
+minimal guard prefix before {"after":null,"attempts":0,"before":{},"cut":"before","effects":0,"exit":-9,"intent":1,"phase":"start","reply":null,"stored":["1"],"tick":1}
+minimal guard prefix after {"after":null,"attempts":1,"before":{},"cut":"after","effects":1,"exit":-9,"intent":1,"phase":"start","reply":null,"stored":["1"],"tick":1}
+minimal guard prefix none {"after":{"1":{"native":{"state":"done"},"prepared":1,"reply":{"attempt":1,"receipt":1,"status":"committed"},"v":1}},"attempts":1,"before":{},"cut":"none","effects":1,"exit":0,"intent":1,"phase":"start","reply":{"attempt":1,"receipt":1,"status":"committed"},"stored":["1"],"tick":1}
+minimal guard clean effects [1] 655d6f7e821f8628d553df9a0801ea8fa8579206598107da58c16d1d8796aa86
+minimal guard before_keep effects [1] b1b687e149639db8234a231ef92f43503d8d9e34e1324ce82825f1cceca11ff0
+minimal guard before_old effects [2] f0b22d643d20944ebf8f9e7c1cc4230095f8678205489bb046b2ffa365fc328f
+minimal guard before_new effects [2] 4a0d8e935ad8074315a885790263a7cb457f7abb990cb70a62a209d2a26c721a
+minimal guard before_restore effects [2] 115daadf798b2de1175003bd554f96930046b85f6ddf3ee2e7915ca124bac422
+minimal guard before_revoke effects [] 4d01e1f1dca186c5ecaf3bee7536fc6679ff3d897983419635ec2b5160fd1079
+minimal guard after_keep effects [1] 89646ec1fd50433fc77d853ebecec635ebed33cdd6344d269c17176c286c4106
+minimal guard after_old effects [1, 2] 8336814e7831f3f0a62b94365030ed7668978220dd4785d69e57a7a4e952af01
+minimal guard after_new effects [1, 2] 10a1cf82dc85f51a50297b84c822d6719a68301fcdd96d387db6dafa8d5e12be
+minimal guard after_restore effects [1, 2] d5624a6450d5c75d530d1ffcc949452640649d9047fe9af7e7ba9df8c14c1f63
+minimal guard after_revoke effects [1] e35a32b548b74125fa7e7c6af7435b919df88454a069795a39646f2c2b828e74
+minimal guard scarce_retry effects [] f232f7e03e3e725b43c0aa41622367d28f83f4fe7f1a9e8600d26a71d3d9623e
+minimal guard scarce_current effects [2] 377bad155f37dda84d6226d3a7f3314f3e78d8f9cdc5b4e2b2cd3012116dc02b

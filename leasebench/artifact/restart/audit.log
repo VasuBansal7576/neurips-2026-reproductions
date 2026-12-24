@@ -1,0 +1,12 @@
+test_corrupt (__main__.Audit) ... ok
+test_expired (__main__.Audit) ... ok
+test_grid (__main__.Audit) ... ok
+test_missing_ack (__main__.Audit) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
+{"acknowledgment_mismatch": false, "attempts": 2, "commits": 1, "duplicate": false, "live_receipts": [1], "reused": 1, "valid_at_handoff": true}
+{"acknowledgment_mismatch": false, "attempts": 2, "commits": 2, "duplicate": true, "live_receipts": [1, 2], "reused": 0, "valid_at_handoff": true}
+duplicate control exit 1

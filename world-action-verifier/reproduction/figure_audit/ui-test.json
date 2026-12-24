@@ -1,0 +1,46 @@
+[
+ {
+  "width": 320,
+  "contentHeight": 952,
+  "capturedHeight": 952,
+  "consoleMessages": [
+   {
+    "level": "log",
+    "text": "PASS 9 hypotheses, 45 ranges, 36 conditional lower bounds."
+   }
+  ]
+ },
+ {
+  "width": 360,
+  "contentHeight": 858,
+  "capturedHeight": 858,
+  "consoleMessages": [
+   {
+    "level": "log",
+    "text": "PASS 9 hypotheses, 45 ranges, 36 conditional lower bounds."
+   }
+  ]
+ },
+ {
+  "width": 728,
+  "contentHeight": 708,
+  "capturedHeight": 708,
+  "consoleMessages": [
+   {
+    "level": "log",
+    "text": "PASS 9 hypotheses, 45 ranges, 36 conditional lower bounds."
+   }
+  ]
+ },
+ {
+  "width": 1010,
+  "contentHeight": 710,
+  "capturedHeight": 710,
+  "consoleMessages": [
+   {
+    "level": "log",
+    "text": "PASS 9 hypotheses, 45 ranges, 36 conditional lower bounds."
+   }
+  ]
+ }
+]

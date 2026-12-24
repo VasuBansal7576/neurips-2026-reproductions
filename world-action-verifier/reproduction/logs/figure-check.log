@@ -1,0 +1,50 @@
+{'v1 to v2': {'sample SD': [5], 'population SD': [], 'standard error': []}, 'v2 to v1': {'sample SD': [], 'population SD': [], 'standard error': []}}
+Grid at five places {'v1': [5, 10, 15, 20], 'v2': [4, 8, 12, 16, 20]}
+Nominal maximum residuals {'sample SD': 1.2608117265760351e-08, 'population SD': 0.098765770515806, 'standard error': 1.8545559414164874}
+Five-to-five single replacement excluded for ['Ours', 'Oracle']
+Five-to-five real-valued two-replacement controls 5
+Conditional five-decimal checks {
+  "Oracle": {
+    "at_least_this_many_distinct_synthetic_controls": 2,
+    "intersecting_moment_bins": 8,
+    "worst_control_pdf_error": 4.6045162263176654e-07
+  },
+  "Ours": {
+    "at_least_this_many_distinct_synthetic_controls": 2,
+    "intersecting_moment_bins": 13,
+    "worst_control_pdf_error": 4.5360559056414516e-07
+  },
+  "Progress": {
+    "at_least_this_many_distinct_synthetic_controls": 2,
+    "intersecting_moment_bins": 8,
+    "worst_control_pdf_error": 4.797448039825213e-07
+  },
+  "Random": {
+    "at_least_this_many_distinct_synthetic_controls": 2,
+    "intersecting_moment_bins": 35,
+    "worst_control_pdf_error": 4.78795478223114e-07
+  },
+  "Uncertainty": {
+    "at_least_this_many_distinct_synthetic_controls": 2,
+    "intersecting_moment_bins": 20,
+    "worst_control_pdf_error": 4.893154462415642e-07
+  }
+}
+
+Minimum strict wins of the lower-mean method. Order Random, Uncertainty, Progress, Oracle.
+v1 n=5 sample SD [4, 4, 3, 1] minimum Random minus WAV -0.0932
+v1 n=5 population SD [4, 4, 3, 1] minimum Random minus WAV -0.185616
+v1 n=5 standard error [2, 2, 2, 1] minimum Random minus WAV -1.060996
+v2 n=4 sample SD [4, 3, 2, 1] minimum Random minus WAV 0.132267
+v2 n=4 population SD [4, 3, 2, 1] minimum Random minus WAV 0.068595
+v2 n=4 standard error [3, 2, 1, 1] minimum Random minus WAV -0.279315
+v2 n=5 sample SD [5, 3, 3, 1] minimum Random minus WAV 0.053009
+v2 n=5 population SD [4, 3, 3, 1] minimum Random minus WAV -0.004927
+v2 n=5 standard error [3, 2, 1, 1] minimum Random minus WAV -0.553704
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 0.728s
+
+OK
+Verified all nine panels and source files.
+PASS · unchanged Figure 4 evidence. No PDF, network, model, or training required for this replay.

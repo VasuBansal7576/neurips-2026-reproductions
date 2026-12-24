@@ -1,0 +1,197 @@
+{
+  "archive_sha256": "69f4dcf8012c7d48738a78c2f8e4f6f872fa41bac719a60d56fba78a936c1424",
+  "commitment": "c6f253e10cc40645fa430d4dd825908dba161a95419bb4ed7f43f46dd8d4fd2e",
+  "episode_count": 500,
+  "prefixes": {
+    "complete": {
+      "across_tasks": 0,
+      "exact_pairs": 0,
+      "roles": [
+        {
+          "cal_cal": 0,
+          "cal_seen": 0,
+          "cal_train": 0,
+          "cal_unseen": 0,
+          "partition": 0,
+          "seen_seen": 0,
+          "seen_train": 0,
+          "seen_unseen": 0,
+          "train_train": 0,
+          "train_unseen": 0,
+          "unseen_unseen": 0
+        },
+        {
+          "cal_cal": 0,
+          "cal_seen": 0,
+          "cal_train": 0,
+          "cal_unseen": 0,
+          "partition": 1,
+          "seen_seen": 0,
+          "seen_train": 0,
+          "seen_unseen": 0,
+          "train_train": 0,
+          "train_unseen": 0,
+          "unseen_unseen": 0
+        },
+        {
+          "cal_cal": 0,
+          "cal_seen": 0,
+          "cal_train": 0,
+          "cal_unseen": 0,
+          "partition": 2,
+          "seen_seen": 0,
+          "seen_train": 0,
+          "seen_unseen": 0,
+          "train_train": 0,
+          "train_unseen": 0,
+          "unseen_unseen": 0
+        }
+      ],
+      "unique": 500
+    },
+    "w1": {
+      "across_tasks": 0,
+      "exact_pairs": 0,
+      "roles": [
+        {
+          "cal_cal": 0,
+          "cal_seen": 0,
+          "cal_train": 0,
+          "cal_unseen": 0,
+          "partition": 0,
+          "seen_seen": 0,
+          "seen_train": 0,
+          "seen_unseen": 0,
+          "train_train": 0,
+          "train_unseen": 0,
+          "unseen_unseen": 0
+        },
+        {
+          "cal_cal": 0,
+          "cal_seen": 0,
+          "cal_train": 0,
+          "cal_unseen": 0,
+          "partition": 1,
+          "seen_seen": 0,
+          "seen_train": 0,
+          "seen_unseen": 0,
+          "train_train": 0,
+          "train_unseen": 0,
+          "unseen_unseen": 0
+        },
+        {
+          "cal_cal": 0,
+          "cal_seen": 0,
+          "cal_train": 0,
+          "cal_unseen": 0,
+          "partition": 2,
+          "seen_seen": 0,
+          "seen_train": 0,
+          "seen_unseen": 0,
+          "train_train": 0,
+          "train_unseen": 0,
+          "unseen_unseen": 0
+        }
+      ],
+      "unique": 500
+    },
+    "w10": {
+      "across_tasks": 0,
+      "exact_pairs": 0,
+      "roles": [
+        {
+          "cal_cal": 0,
+          "cal_seen": 0,
+          "cal_train": 0,
+          "cal_unseen": 0,
+          "partition": 0,
+          "seen_seen": 0,
+          "seen_train": 0,
+          "seen_unseen": 0,
+          "train_train": 0,
+          "train_unseen": 0,
+          "unseen_unseen": 0
+        },
+        {
+          "cal_cal": 0,
+          "cal_seen": 0,
+          "cal_train": 0,
+          "cal_unseen": 0,
+          "partition": 1,
+          "seen_seen": 0,
+          "seen_train": 0,
+          "seen_unseen": 0,
+          "train_train": 0,
+          "train_unseen": 0,
+          "unseen_unseen": 0
+        },
+        {
+          "cal_cal": 0,
+          "cal_seen": 0,
+          "cal_train": 0,
+          "cal_unseen": 0,
+          "partition": 2,
+          "seen_seen": 0,
+          "seen_train": 0,
+          "seen_unseen": 0,
+          "train_train": 0,
+          "train_unseen": 0,
+          "unseen_unseen": 0
+        }
+      ],
+      "unique": 500
+    },
+    "w25": {
+      "across_tasks": 0,
+      "exact_pairs": 0,
+      "roles": [
+        {
+          "cal_cal": 0,
+          "cal_seen": 0,
+          "cal_train": 0,
+          "cal_unseen": 0,
+          "partition": 0,
+          "seen_seen": 0,
+          "seen_train": 0,
+          "seen_unseen": 0,
+          "train_train": 0,
+          "train_unseen": 0,
+          "unseen_unseen": 0
+        },
+        {
+          "cal_cal": 0,
+          "cal_seen": 0,
+          "cal_train": 0,
+          "cal_unseen": 0,
+          "partition": 1,
+          "seen_seen": 0,
+          "seen_train": 0,
+          "seen_unseen": 0,
+          "train_train": 0,
+          "train_unseen": 0,
+          "unseen_unseen": 0
+        },
+        {
+          "cal_cal": 0,
+          "cal_seen": 0,
+          "cal_train": 0,
+          "cal_unseen": 0,
+          "partition": 2,
+          "seen_seen": 0,
+          "seen_train": 0,
+          "seen_unseen": 0,
+          "train_train": 0,
+          "train_unseen": 0,
+          "unseen_unseen": 0
+        }
+      ],
+      "unique": 500
+    }
+  },
+  "size": 409241600,
+  "windows": {
+    "distinct": 49953,
+    "repeated_across_episodes": 0,
+    "total": 49953
+  }
+}

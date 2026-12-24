@@ -1,0 +1,54 @@
+{
+  "estimated_runtime_usd_at_limit_rate": 1.3980766417568578,
+  "source": "aa619b8d6d812ad3244fbb6b1fe389c605c4d18e8eb8d0fbe146a93c37bb75f1",
+  "stages": {
+    "core": {
+      "conservative_compute_s": 4379.520599790052,
+      "estimated_compute_s": 2415.6112395379546,
+      "plan": {
+        "name": "core",
+        "pool_audit": true,
+        "runtime": 4500,
+        "slots": [
+          {
+            "arm": "primary",
+            "partition": "all"
+          },
+          {
+            "arm": "uniform",
+            "partition": "all"
+          }
+        ],
+        "source_sha256": "9fca94c36e5d8e02d0512c36707d54c8354149a616855789c90e242445329034"
+      },
+      "provision_usd": "1.57"
+    },
+    "features": {
+      "conservative_compute_s": 6141.020612820144,
+      "estimated_compute_s": 2675.829921130032,
+      "plan": {
+        "name": "features",
+        "pool_audit": false,
+        "runtime": 6300,
+        "slots": [
+          {
+            "arm": "shared4",
+            "partition": "all"
+          },
+          {
+            "arm": "safe-last",
+            "partition": "all"
+          }
+        ],
+        "source_sha256": "9fca94c36e5d8e02d0512c36707d54c8354149a616855789c90e242445329034"
+      },
+      "provision_usd": "2.05"
+    }
+  },
+  "steady_epoch_seconds": {
+    "hide_seek": 0.307938298499991,
+    "safe_lstm": 0.46097873450000293,
+    "safe_mlp": 0.06914108850000389
+  },
+  "total_provision_including_pilot_usd": "4.18"
+}

@@ -1,0 +1,11 @@
+Pilot A
+step 32 comparisons maximum abs difference 0
+seed 32 comparisons maximum abs difference 0
+sinkhorn_iters 32 comparisons maximum abs difference 0
+sinkhorn_stop_error 32 comparisons maximum abs difference 0.0
+Pilot B
+step 32 comparisons maximum abs difference 0
+seed 32 comparisons maximum abs difference 0
+sinkhorn_iters 32 comparisons maximum abs difference 0
+sinkhorn_stop_error 32 comparisons maximum abs difference 0.0
+PASS direct timing pilots agree with split matching prefix

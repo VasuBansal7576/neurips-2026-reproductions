@@ -1,0 +1,46 @@
+{
+  "cut": "none",
+  "logical": [
+    {
+      "attempts": 1,
+      "code": 0,
+      "commits": 1,
+      "pending": [],
+      "phase": "submit",
+      "reply": {
+        "applied": 1,
+        "attempt": 1,
+        "receipt": 1,
+        "request": 1,
+        "status": "committed"
+      }
+    }
+  ],
+  "mode": "version",
+  "order": "unchanged",
+  "receiver": {
+    "attempts": [
+      {
+        "active": 1,
+        "id": 1,
+        "receipt": 1,
+        "status": "committed",
+        "v": 1
+      }
+    ],
+    "effects": [
+      {
+        "active": 1,
+        "id": 1,
+        "token": "report/1",
+        "v": 1
+      }
+    ],
+    "instructions": [
+      {
+        "after_attempt": 0,
+        "v": 1
+      }
+    ]
+  }
+}

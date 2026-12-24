@@ -1,0 +1,46 @@
+[
+  {
+    "width": 320,
+    "contentHeight": 1022,
+    "capturedHeight": 1022,
+    "consoleMessages": [
+      {
+        "level": "log",
+        "text": "PASS all 101 accuracies across four panels, including all 129 feasible SWE-bench tables."
+      }
+    ]
+  },
+  {
+    "width": 360,
+    "contentHeight": 984,
+    "capturedHeight": 984,
+    "consoleMessages": [
+      {
+        "level": "log",
+        "text": "PASS all 101 accuracies across four panels, including all 129 feasible SWE-bench tables."
+      }
+    ]
+  },
+  {
+    "width": 728,
+    "contentHeight": 745,
+    "capturedHeight": 745,
+    "consoleMessages": [
+      {
+        "level": "log",
+        "text": "PASS all 101 accuracies across four panels, including all 129 feasible SWE-bench tables."
+      }
+    ]
+  },
+  {
+    "width": 1080,
+    "contentHeight": 707,
+    "capturedHeight": 707,
+    "consoleMessages": [
+      {
+        "level": "log",
+        "text": "PASS all 101 accuracies across four panels, including all 129 feasible SWE-bench tables."
+      }
+    ]
+  }
+]

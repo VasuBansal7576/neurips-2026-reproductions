@@ -1,0 +1,57 @@
+{
+  "url": "https://openreview.net/forum?id=iM3BORT60x",
+  "note": "ZpBMcoJfFJ",
+  "response": "https://openreview.net/forum?id=iM3BORT60x&noteId=ZpBMcoJfFJ",
+  "posted": "2026-07-28",
+  "modified": "2026-11-18",
+  "policy": "OpenVLA / LIBERO-10",
+  "lengths": [
+    [
+      "Success",
+      255,
+      "285.3 ± 77.9"
+    ],
+    [
+      "Failure",
+      245,
+      "520.0 ± 0.0"
+    ]
+  ],
+  "retained": [
+    [
+      100,
+      "285.3",
+      "520.0",
+      "0.799",
+      "0.843"
+    ],
+    [
+      75,
+      "285.3",
+      "443.2",
+      "0.732",
+      "0.824"
+    ],
+    [
+      50,
+      "285.3",
+      "366.0",
+      "0.689",
+      "0.798"
+    ],
+    [
+      25,
+      "285.3",
+      "289.0",
+      "0.637",
+      "0.780"
+    ]
+  ],
+  "comment": "gsfITssVbN",
+  "card": "https://huggingface.co/datasets/youhan-lee/vla-fd-libero-openvla/commit/5820a42d59d105b237b85937310f0ff0ad3dd882",
+  "author_release": "https://github.com/deeplearning-wisc/hide_and_seek/commit/849d83ce2c1a3ea9105b8a2a0acf79bafad19902",
+  "arxiv": "https://arxiv.org/pdf/2605.30834v2",
+  "arxiv_sha256": "f3767669ef7a75f5017f601e5e13c40d29d1ce45811fb1ad2be065493f111f19",
+  "pdf": "https://openreview.net/pdf?id=iM3BORT60x",
+  "pdf_sha256": "f42a306ceaf3d5b0e5f61fe274bb038a3e5ab82913117ab4693fba12a0d0aa51"
+}

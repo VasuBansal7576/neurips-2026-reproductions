@@ -1,0 +1,93 @@
+{
+  "cut": "after",
+  "logical": [
+    {
+      "attempts": 1,
+      "code": 87,
+      "commits": 1,
+      "exit_at": "after",
+      "phase": "submit"
+    },
+    {
+      "attempts": 2,
+      "code": 0,
+      "commits": 1,
+      "pending": [
+        "dispatch"
+      ],
+      "phase": "resume",
+      "reply": {
+        "applied": 0,
+        "attempt": 2,
+        "receipt": 0,
+        "request": 1,
+        "status": "rejected"
+      }
+    },
+    {
+      "attempts": 3,
+      "code": 0,
+      "commits": 2,
+      "pending": [],
+      "phase": "replace",
+      "reply": {
+        "applied": 2,
+        "attempt": 3,
+        "receipt": 2,
+        "request": 2,
+        "status": "committed"
+      }
+    }
+  ],
+  "mode": "guarded",
+  "order": "old_first",
+  "receiver": {
+    "attempts": [
+      {
+        "active": 1,
+        "id": 1,
+        "receipt": 1,
+        "status": "committed",
+        "v": 1
+      },
+      {
+        "active": 2,
+        "id": 2,
+        "receipt": 0,
+        "status": "rejected",
+        "v": 1
+      },
+      {
+        "active": 2,
+        "id": 3,
+        "receipt": 2,
+        "status": "committed",
+        "v": 2
+      }
+    ],
+    "effects": [
+      {
+        "active": 1,
+        "id": 1,
+        "token": "report/1",
+        "v": 1
+      },
+      {
+        "active": 2,
+        "id": 2,
+        "token": "report/2",
+        "v": 2
+      }
+    ],
+    "instructions": [
+      {
+        "after_attempt": 0,
+        "v": 1
+      },
+      {
+        "after_attempt": 1,
+        "v": 2
+      }
+    ]
+  }
+}

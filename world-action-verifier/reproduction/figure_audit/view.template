@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What can a whisker prove? · World Action Verifier</title>
+<style>
+:root{color-scheme:light dark;--ink:var(--foreground,light-dark(#122832,#f1f5fa));--note:color-mix(in srgb,var(--ink) 36%,var(--muted-foreground,light-dark(#405866,#acbbce)));--line:var(--border,light-dark(#c7d7de,#445661));--box:var(--muted,light-dark(#eef4f7,#24323b));--blue:var(--chart-1,light-dark(#1d58bd,#7facff));--yellow:var(--chart-3,light-dark(#b65619,#fca260));--other:color-mix(in srgb,var(--ink) 60%,var(--note));--radius2:var(--radius,12px)}
+*{box-sizing:border-box}body{margin:0;font:15px/1.42 var(--font-sans,system-ui,sans-serif);color:var(--ink);font-variant-numeric:tabular-nums}main{width:min(100%,770px);margin:auto;container-type:inline-size}header{font-size:12px;letter-spacing:.075em;font-weight:600;color:var(--note)}h1{font-size:clamp(21px,3.7cqw,28px);margin:5px 0;letter-spacing:-.034em;line-height:1.18}p{margin:8px 0}small,.note{color:var(--note);font-size:13px}b{font-weight:640}fieldset{border:0;padding:0;display:flex;gap:10px;margin:16px 0 14px;flex-wrap:wrap}label{font-size:13px;flex:1 1 200px;font-weight:540}select{display:block;width:100%;font:inherit;font-size:15px;padding:7px 6px;color:inherit;border:1px solid var(--line);background:var(--card,light-dark(white,#16212c));border-radius:8px;margin-top:5px}select:focus-visible{outline:2px solid var(--ring,var(--blue));outline-offset:2px}.summary{background:var(--box);padding:16px;border-radius:var(--radius2);margin:12px 0}#title{font-size:17px;font-weight:630}#detail{font-size:14px;margin:4px 0 0}.line,.axis{display:grid;grid-template-columns:111px 1fr 118px;gap:13px;align-items:center}.line{min-height:51px;border-top:1px solid var(--line)}.line b{font-size:14px;display:block}.line small{display:block;font-size:12px}.line aside{text-align:right;font-size:13px}.line aside b{font-weight:600}.axis{font-size:12px;color:var(--note);margin:13px 0 5px}.axis span:last-child{text-align:right}.plot{position:relative;height:28px}.track,.point,.range{position:absolute;top:50%;transform:translateY(-50%);display:block}.track{height:1px;background:var(--line);width:100%}.range{color:var(--tone);background:color-mix(in srgb,var(--tone) 42%,transparent);height:9px;border-left:2px solid;border-right:2px solid}.point{height:11px;width:11px;border-radius:6px;background:var(--tone);margin-left:-5.5px;box-shadow:0 0 0 1px var(--background,light-dark(white,#101820))}.axis #marks{display:flex;justify-content:space-between}.last{margin-top:14px;border-top:1px solid var(--line);padding-top:10px;font-size:13px;color:var(--note)}
+@container (max-width:470px){.line,.axis{grid-template-columns:78px 1fr 70px;gap:6px}.line b,.line aside b{font-size:12px}.line small,.axis,.line aside{font-size:11px}.axis{margin-top:8px}.axis span:last-child{max-width:70px}label{flex-basis:140px}select{font-size:13px;padding:8px 2px}#detail{font-size:13px}#title{font-size:16px}.line{min-height:49px}}
+</style></head><body><main>
+<header>WORLD ACTION VERIFIER · FIGURE 4 · MINIGRID</header>
+<h1>What can the error bars tell us?</h1>
+<p>The revised caption specifies five seeds. Its plotted averages also fit a four-value subset of the earlier panel under one error-bar convention. Test both readings. Lower prediction error is better.</p>
+<fieldset><label>Panel and assumed count<select id="size"><option value="2">Revised · 5</option><option value="1">Revised · 4</option><option value="0">Original · 5</option></select></label>
+<label>Interpret whiskers as<select id="kind"><option value="0">Sample SD</option><option value="1">Population SD</option><option value="2">Standard error</option></select></label></fieldset>
+<div class="summary" aria-live="polite"><div id="title"></div><p id="detail"></p></div>
+<p class="note">Each dot is a published mean. The band bounds any individual value consistent with that mean and spread. The last column gives the fewest strict wins guaranteed to the lower-mean method in a comparison with WAV.</p>
+<div class="axis"><span>Method</span><span id="marks"></span><span>At least</span></div>
+<div id="plot"></div>
+<div class="last">These are necessary bounds on the plotted values under the selected assumptions. They cannot recover seed IDs or establish why the plot changed. Each comparison can reach its bound separately. The ranges are mathematical limits, separate from confidence intervals or a new training run.</div>
+<noscript>Selecting an error-bar convention requires JavaScript. The accompanying README gives the full table.</noscript>
+</main>
+<script>
+const panels=__DATA__,el=id=>document.getElementById(id);
+function render(){
+ const d=panels[3*Number(el('size').value)+Number(el('kind').value)], rows=d.series;
+ const start=Math.floor(4*Math.min(...rows.map(r=>r.left)))/4-.05;
+ const end=Math.ceil(4*Math.max(...rows.map(r=>r.right)))/4+.05;
+ const x=v=>100*(v-start)/(end-start);
+ el('title').textContent=d.gap>0?'Every WAV value must beat every random value.':'Individual WAV and random values could overlap.';
+ el('detail').textContent=d.gap>0?'The smallest random error still exceeds the largest WAV error by at least '+(Math.floor(d.gap*10000)/10000).toFixed(4)+' under this interpretation.':'This reading still forces at least '+rows[0].min_wins+' WAV wins out of '+d.n+' against random acquisition, under any pairing.';
+ el('marks').replaceChildren();
+ [start,(start+end)/2,end].forEach(v=>{const q=document.createElement('span');q.textContent=v.toFixed(2);el('marks').append(q)});
+ el('plot').replaceChildren();
+ for(const row of rows){
+  const node=document.createElement('div');node.className='line';
+  node.style.setProperty('--tone',row.name==='WAV'?'var(--blue)':row.name==='Random'?'var(--yellow)':'var(--other)');
+  node.innerHTML='<div><b></b><small></small></div><div class="plot" role="img"><i class="track"></i><i class="range"></i><i class="point"></i></div><aside><b></b><small></small></aside>';
+  const range=node.querySelector('.range'),str=row.left.toFixed(4)+' to '+row.right.toFixed(4);
+  node.querySelector('b').textContent=row.name;node.querySelector('small').textContent=row.mean.toFixed(4);
+  range.style.left=x(row.left)+'%';range.style.width=(x(row.right)-x(row.left))+'%';
+  node.querySelector('.point').style.left=x(row.mean)+'%';
+  node.querySelector('.plot').setAttribute('aria-label',str);node.querySelector('.plot').title=str;
+  node.querySelector('aside b').textContent=row.winner?row.winner+' '+row.min_wins+'/'+d.n:'Reference';
+  node.querySelector('aside small').textContent=row.winner?(row.winner==='WAV'?'vs '+row.name:'vs WAV'):'';
+  el('plot').append(node);
+ }
+}
+el('size').onchange=el('kind').onchange=render;render()
+</script></body></html>

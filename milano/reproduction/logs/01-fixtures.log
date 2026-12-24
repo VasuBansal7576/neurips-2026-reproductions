@@ -1,0 +1,11 @@
+test_disc_and_denominator (__main__.Numerics.test_disc_and_denominator) ... ok
+test_fail_closed (__main__.Numerics.test_fail_closed) ... ok
+test_inverse_and_warp (__main__.Numerics.test_inverse_and_warp) ... ok
+test_kernel (__main__.Numerics.test_kernel) ... ok
+test_latent (__main__.Numerics.test_latent) ... ok
+test_support (__main__.Numerics.test_support) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.028s
+
+OK

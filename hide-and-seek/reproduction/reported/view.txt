@@ -1,0 +1,153 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How early is early? · Hide-and-Seek</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light dark;--ink:var(--foreground,#162b32);--sub:color-mix(in srgb,var(--ink) 76%,transparent);--edge:var(--border,#ccd8da);--surface:var(--card,#ffffff);--timer:var(--chart-2,#007359);--det:var(--chart-4,#8344a3);--r:var(--radius,9px);--tint:color-mix(in srgb,var(--timer) 10%,transparent);--track:color-mix(in srgb,var(--ink) 9%,transparent)}
+@media(prefers-color-scheme:dark){:root{--ink:var(--foreground,#ebf4f2);--edge:var(--border,#43545c);--surface:var(--card,#1c2c34);--timer:var(--chart-2,#6de0c1);--det:var(--chart-4,#c8a3ff)}}
+body{margin:0;color:var(--ink);font:14px/1.4 var(--font-sans,system-ui);font-variant-numeric:tabular-nums}
+main{max-width:820px;margin:auto}
+h1,h2,p{margin:0}
+h1{font-weight:655;font-size:clamp(22px,3.4vw,29px);line-height:1.12;letter-spacing:-.04em}
+h2{font-size:17px;font-weight:650;letter-spacing:-.025em}
+small,.hint,.dim,footer{font-size:12px;color:var(--sub)}
+label{font-weight:500}input,select,button{color:inherit;font:inherit;cursor:pointer}
+button,select{background:var(--surface);max-width:100%;font-size:12px;border:1px solid var(--edge);padding:5px 8px;border-radius:var(--r);min-height:30px}
+button:hover{border-color:var(--timer)}
+button[aria-pressed=true]{background:var(--tint);border-color:var(--timer);font-weight:650}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+input[type=range]{width:100%;margin:0;min-width:54px;min-height:24px;accent-color:var(--timer);cursor:ew-resize}
+.line,.wrap,.head{display:flex;align-items:center;gap:6px 11px;flex-wrap:wrap}
+.line,.head{justify-content:space-between}
+.head{margin-top:12px}
+.kicker{letter-spacing:.1em;text-transform:uppercase;font-weight:640;font-size:10px;color:var(--sub);margin-bottom:5px}
+header p,.under{margin:7px 0 0;max-width:89ch}
+section{padding-top:14px;margin-top:12px;border-top:1px solid var(--edge)}
+section p{margin-top:6px}
+#steps{display:flex;gap:4px;flex-wrap:wrap}
+#steps button{font-size:12px;min-width:42px}
+.clock{display:grid;align-items:center;gap:15px;grid-template-columns:minmax(60px,1fr) auto}
+#legend{margin:7px 0 4px;font-size:12px;display:grid;grid-template-columns:1fr 93px 93px;text-align:right;column-gap:10px;align-items:end}
+#legend .n{text-align:left;color:var(--sub);font-size:11px}
+.key{display:flex;align-items:center;gap:4px;justify-content:flex-end;line-height:1.18}
+.patch,.needle{display:inline-block;flex:none}
+.patch{width:13px;height:9px;background:var(--timer);border-radius:2px}
+.needle{height:14px;width:3px;background:var(--det)}
+.chart,.tick{display:grid;grid-template-columns:94px minmax(36px,1fr) 93px 93px;align-items:center;column-gap:10px}
+.chart{min-height:36px}
+.chart b,.chart output{text-align:right;font-size:16px;letter-spacing:-.02em;font-weight:620}
+.chart span{font-size:13px;font-weight:530}
+.plot{position:relative;height:15px;border-radius:4px;background:var(--track);isolation:isolate}
+.plot .measure{position:absolute;left:0;top:0;height:15px;background:var(--timer);border-radius:4px}
+.plot .grid{position:absolute;top:0;width:100%;height:15px;background:linear-gradient(90deg,color-mix(in srgb,var(--surface) 45%,transparent) 1px,transparent 1px);background-size:25%}
+.ref{position:absolute;width:3px;height:25px;top:-5px;transform:translateX(-50%);background:var(--det);box-shadow:0 0 0 1.5px var(--surface)}
+.tick{font-size:10px;color:var(--sub);margin-top:-2px}.tick>div{grid-column:2;display:flex;justify-content:space-between}
+#result{font-weight:615;line-height:1.35;margin:7px 0 2px}
+#conditions{max-width:96ch}
+.secondary{display:grid;grid-template-columns:minmax(170px,1fr) minmax(180px,1fr);gap:8px 28px;align-items:center;margin:7px 0}
+.bound{display:flex;align-items:center;gap:13px}
+#fraction{font-size:clamp(24px,4vw,34px);font-weight:660;line-height:1.1;white-space:nowrap;letter-spacing:-.045em}
+#fractionLabel{font-size:13px}
+#lead{accent-color:var(--det)}
+#leadTitle{font-size:13px}
+#leadText{font-weight:630}
+#legend b{font-weight:570}
+.explain{margin:8px 0;font-size:12px;color:var(--sub)}
+footer{margin-top:11px;padding-top:8px;border-top:1px solid var(--edge);font-size:11px}
+footer a{color:inherit;text-underline-offset:2px}
+@media(max-width:574px){.clock{grid-template-columns:1fr;gap:2px}
+.head{gap:4px}#steps{gap:6px}#steps button{flex:1;min-width:35px}
+.secondary{grid-template-columns:1fr;gap:3px}#legend{grid-template-columns:1fr 65px 65px}
+.chart,.tick{grid-template-columns:76px minmax(35px,1fr) 65px 65px;column-gap:6px}
+#legend{column-gap:6px;font-size:11px}.chart b,.chart output{font-size:14px}.chart span{font-size:12px}
+.chart{min-height:43px}.tick span:nth-child(even){visibility:hidden}
+#legend .n{font-size:10px}.key{text-align:right}.hint,small,.dim,.explain{font-size:11.7px}
+.wrap{gap:5px}button,select{padding:5px;font-size:12px}.head select{font-size:11.5px}
+.bound{gap:10px}.secondary p{font-size:12px}h2{font-size:16px}}
+@media(max-width:314px){
+#legend{grid-template-columns:1fr 53px 53px}
+.chart,.tick{grid-template-columns:65px minmax(21px,1fr) 53px 53px;column-gap:5px}
+.chart b,.chart output{font-size:12px}.chart span{font-size:11px}
+#legend{font-size:10px}.tick span:nth-child(3){display:none}.patch{width:6px;height:6px}.key{gap:3px}#steps{gap:3px}
+}
+__LOCAL__
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="kicker">OpenVLA · LIBERO-10 · Table 1</div>
+<h1>How early is a robot’s failure warning?</h1>
+<p>Imagine a timer that rings once if the robot is still working. It sees no images and reads no model outputs. A failed attempt lasts 520 actions under the reported length assumptions.</p>
+</header>
+<div class="head">
+<div class="wrap"><label for="role" class="dim">Test</label><select id="role"><option value="unseen">New tasks · 150</option><option value="seen">Familiar · 105</option></select>
+<select id="spread" aria-label="Interpretation of reported duration spread">
+<option value="both">Use reported spread</option><option value="sample">Sample SD</option><option value="population">Population SD</option><option value="none">Mean only</option>
+</select></div>
+</div>
+<div class="head"><label for="cut">Ring at action <b id="time">520</b></label><span id="left" class="dim"></span></div>
+<div class="clock"><input id="cut" type="range" min="1" max="520" value="520" step="1">
+<div id="steps"><button>420</button><button>500</button><button>516</button><button>517</button><button>520</button></div></div>
+<div id="legend"><span class="n" id="series"></span><span class="key"><i class="patch"></i>Timer bound</span><span class="key"><i class="needle"></i>Paper mean</span></div>
+<div class="chart"><span>Weighted accuracy</span><div class="plot" aria-hidden="true"><i class="measure" id="acc"></i><i class="grid"></i><i class="ref" id="accRef"></i></div>
+<output id="wFloor"></output><b id="wPaper"></b></div>
+<div class="chart"><span>Time-weighted score</span><div class="plot" aria-hidden="true"><i class="measure" id="timer"></i><i class="grid"></i><i class="ref" id="timeRef"></i></div>
+<output id="tCeil"></output><b id="tPaper"></b></div>
+<div class="tick"><div><span>0</span><span>25</span><span>50</span><span>75</span><span>100%</span></div></div>
+<div aria-live="polite" aria-atomic="true"><p id="result"></p>
+<p id="conditions" class="hint"></p></div>
+<p class="explain">These bounds assume each test split uses distinct episodes from the authors’ 500 runs. Lengths must count actions and the alarm must be observable. The timer has no false-alarm calibration. Paper means vary across splits.</p>
+<section>
+<div class="line"><h2>What the real detectors tell us</h2><select id="detector" aria-label="Reported detector"><option value="hide_seek">Hide-and-Seek</option><option value="safe_mlp">SAFE-MLP</option><option value="safe_lstm">SAFE-LSTM</option></select></div>
+<p class="hint" id="report"></p>
+<div class="secondary">
+<div><div class="line"><label for="lead" id="leadTitle">Minimum time left</label><output id="leadText"></output></div><input id="lead" type="range" min="0" max="100" step="1" value="20"></div>
+<div class="bound" aria-live="polite"><output id="fraction"></output><span id="fractionLabel"></span></div>
+</div>
+<p class="hint" id="why"></p>
+</section>
+<footer>Derived from <a href="https://arxiv.org/pdf/2605.30834v2#page=6">Table 1</a>, <a href="https://arxiv.org/pdf/2605.30834v2#page=21">the score definitions</a>, <a href="https://arxiv.org/pdf/2605.30834v2#page=26">the split sizes</a> and <a href="https://openreview.net/forum?id=iM3BORT60x&amp;noteId=ZpBMcoJfFJ">the authors’ duration summary</a>. This test cannot identify how a trained detector works. The assigned reproduction remains inconclusive.</footer>
+</main>
+<script>
+'use strict';
+const raw=__FACTS__, get=k=>document.getElementById(k);
+const percent=(x,d=2)=>(100*x).toFixed(d)+'%', put=(k,v)=>get(k).textContent=v;
+const floorPct=(x,d)=>percent(Math.floor(x*100*10**d+1e-7)/(100*10**d),d);
+const ceilPct=(x,d)=>percent(Math.ceil(x*100*10**d-1e-7)/(100*10**d),d);
+function paint(){
+ const r=get('role').value, spread=get('spread').value, t=Number(get('cut').value);
+ const n=r==='unseen'?150:105,det=raw.methods[r].hide_seek,base=raw.grid[t-1];
+ const fp=spread==='none'?base[2]:spread==='both'?Math.max(base[0],base[1]):spread==='sample'?base[1]:base[0];
+ const miss=spread==='none'?base[3]:0;
+ const lo=Math.max(0,1-(fp+miss)/n),hi=1-t/1040;
+ const pw=det.wACC.mean,pt=det.TWA.mean;
+ const better=lo>pw+.0005;
+ put('time',t); put('left',(520-t)+' actions before timeout');
+ get('cut').setAttribute('aria-valuetext','action '+t);
+ for(const b of get('steps').children)b.setAttribute('aria-pressed',String(Number(b.textContent)===t));
+ put('series','Timer vs Hide-and-Seek');
+ for(const [k,v] of [['acc',lo],['timer',hi]])get(k).style.width=(v*100)+'%';
+ for(const [k,v] of [['accRef',pw],['timeRef',pt]])get(k).style.left=(v*100)+'%';
+ put('wFloor','≥'+floorPct(lo,2));put('tCeil','≤'+ceilPct(hi,2));
+ put('wPaper',percent(pw,1));put('tPaper',percent(pt,1));
+ let msg=better?'The timer clears the reported weighted-accuracy mean, even after rounding.':'The timer has no guaranteed advantage on weighted accuracy.';
+ if(hi<pt-.0005)msg+=' It cannot match the time-weighted score.';
+ put('result',msg);
+ put('conditions',spread==='none'?'Dropping the spread assumption allows up to '+fp+' false alarms and '+miss+' missed failures across all 500 runs.':
+   'If the reported spreads are episode standard deviations, all 245 failures reach the timer. At most '+fp+' of 255 successes do too. At least '+Math.max(0,n-fp)+' of '+n+' test cases score correctly.');
+ const h=Number(get('lead').value), k=get('detector').value, m=raw.methods[r][k], f=raw.lead[r][k];
+ const bound=f.curve[h],name=get('detector').selectedOptions[0].textContent;
+ put('report',name+' averaged '+percent(m.bACC.mean,1)+' balanced accuracy and '+percent(m.TWA.mean,1)+' time-weighted accuracy. These two numbers constrain how late alarms could be.');
+ put('leadText',h+'%');get('lead').setAttribute('aria-valuetext',h+' percent of the run remaining');
+ put('fraction',bound>0?'≥'+floorPct(bound,1):'0%');
+ put('fractionLabel',bound>0?'of failures must have an alarm with this much time left.':'is the lower bound. The two scores alone give no positive guarantee here.');
+ put('why','Among detected failures, the average fraction of the run remaining was at least '+floorPct(f.lower,1)+'. This calculation uses the paper’s split and threshold averages. It needs no assumptions about episode lengths. Time remaining is measured to the end of the run. The mistake may already have happened.');
+ return [lo,hi,bound];
+}
+for(const k of ['role','detector','spread'])get(k).addEventListener('change',paint);
+for(const k of ['cut','lead'])get(k).addEventListener('input',paint);
+for(const b of get('steps').children)b.onclick=()=>{get('cut').value=b.textContent;paint()};
+paint();
+</script>
+</body></html>

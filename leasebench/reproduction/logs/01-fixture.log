@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "audit.py", line 14, in run
+    cert=solve(cfg)
+  File "solve.py", line 45, in solve
+    routes = {r:str(backup(0,"s1",r)[0]) for r in ("J","FJ","FFF")}
+  File "solve.py", line 45, in <dictcomp>
+    routes = {r:str(backup(0,"s1",r)[0]) for r in ("J","FJ","FFF")}
+  File "solve.py", line 33, in backup
+    qs[a] = sum(symbols[r]*continuation(t+1,n,backup(t+1,n,route)[0])
+  File "solve.py", line 33, in <genexpr>
+    qs[a] = sum(symbols[r]*continuation(t+1,n,backup(t+1,n,route)[0])
+  File "solve.py", line 33, in backup
+    qs[a] = sum(symbols[r]*continuation(t+1,n,backup(t+1,n,route)[0])
+  File "solve.py", line 33, in <genexpr>
+    qs[a] = sum(symbols[r]*continuation(t+1,n,backup(t+1,n,route)[0])
+  File "solve.py", line 35, in backup
+    return (qs[route[t]] if route else max(qs.values())), qs
+IndexError: string index out of range

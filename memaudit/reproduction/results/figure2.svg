@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="title desc"><title id="title">Exact-small budget sweep</title><desc id="desc">500 seeds, bootstrap 95% bands. GVT is near one. Density starts at .264, rising to .652. Table in README.</desc><path fill="#fff8f0" d="M0 0h960v560H0z"/><g font-family="Helvetica,Arial,sans-serif" fill="#111827" font-size="18">
+<path stroke="#dbcbb8" d="M74 474.0h846"/><text x="62" y="480.0" text-anchor="end">0.0</text>
+<path stroke="#dbcbb8" d="M74 390.0h846"/><text x="62" y="396.0" text-anchor="end">0.2</text>
+<path stroke="#dbcbb8" d="M74 306.0h846"/><text x="62" y="312.0" text-anchor="end">0.4</text>
+<path stroke="#dbcbb8" d="M74 222.0h846"/><text x="62" y="228.0" text-anchor="end">0.6</text>
+<path stroke="#dbcbb8" d="M74 138.0h846"/><text x="62" y="144.0" text-anchor="end">0.8</text>
+<path stroke="#dbcbb8" d="M74 54.0h846"/><text x="62" y="60.0" text-anchor="end">1.0</text>
+<text x="112" y="509" text-anchor="middle">2</text>
+<text x="222" y="509" text-anchor="middle">4</text>
+<text x="442" y="509" text-anchor="middle">8</text>
+<text x="882" y="509" text-anchor="middle">16</text>
+<text x="495" y="543" text-anchor="middle">Storage budget B</text><text transform="translate(22 260) rotate(-90)" text-anchor="middle">Ratio to exact OPT</text>
+<polygon fill="#0f766e" opacity=".16" points="112,54.0000 222,55.7862 442,73.3086 882,60.4151 882,60.0756 442,69.7675 222,54.9074 112,54.0000"/>
+<polyline fill="none" stroke="#0f766e" stroke-width="4" points="112,54.0000 222,55.3329 442,71.4993 882,60.2436"/>
+<path d="M450 366h42" stroke="#0f766e" stroke-width="4"/><text x="502" y="372">MemAudit-GVT</text>
+<circle cx="112" cy="54.0000" r="6" fill="#0f766e"/>
+<circle cx="222" cy="55.3329" r="6" fill="#0f766e"/>
+<circle cx="442" cy="71.4993" r="6" fill="#0f766e"/>
+<circle cx="882" cy="60.2436" r="6" fill="#0f766e"/>
+<circle cx="471" cy="366.0000" r="6" fill="#0f766e"/>
+<polygon fill="#ef4444" opacity=".16" points="112,364.8026 222,328.7239 442,323.3573 882,200.9845 882,199.5848 442,321.2438 222,325.8372 112,361.8236"/>
+<polyline fill="none" stroke="#ef4444" stroke-width="4" points="112,363.2537 222,327.2642 442,322.2804 882,200.2933"/>
+<path d="M450 395h42" stroke="#ef4444" stroke-width="4"/><text x="502" y="401">Density-only</text>
+<circle cx="112" cy="363.2537" r="6" fill="#ef4444"/>
+<circle cx="222" cy="327.2642" r="6" fill="#ef4444"/>
+<circle cx="442" cy="322.2804" r="6" fill="#ef4444"/>
+<circle cx="882" cy="200.2933" r="6" fill="#ef4444"/>
+<circle cx="471" cy="395.0000" r="6" fill="#ef4444"/>
+<polygon fill="#e11d48" opacity=".16" points="112,256.6006 222,200.9669 442,185.2206 882,131.9740 882,131.6381 442,183.9461 222,197.9490 112,252.5651"/>
+<polyline fill="none" stroke="#e11d48" stroke-width="4" points="112,254.5002 222,199.3522 442,184.5774 882,131.8022"/>
+<path d="M450 424h42" stroke="#e11d48" stroke-width="4"/><text x="502" y="430">No-tombstone OPT</text>
+<circle cx="112" cy="254.5002" r="6" fill="#e11d48"/>
+<circle cx="222" cy="199.3522" r="6" fill="#e11d48"/>
+<circle cx="442" cy="184.5774" r="6" fill="#e11d48"/>
+<circle cx="882" cy="131.8022" r="6" fill="#e11d48"/>
+<circle cx="471" cy="424.0000" r="6" fill="#e11d48"/>
+<polygon fill="#10b981" opacity=".16" points="112,256.6006 222,200.9669 442,190.0165 882,202.0025 882,200.6838 442,188.1651 222,197.9490 112,252.5651"/>
+<polyline fill="none" stroke="#10b981" stroke-width="4" points="112,254.5002 222,199.3522 442,189.0932 882,201.2966"/>
+<path d="M450 453h42" stroke="#10b981" stroke-width="4"/><text x="502" y="459">Fact-only</text>
+<circle cx="112" cy="254.5002" r="6" fill="#10b981"/>
+<circle cx="222" cy="199.3522" r="6" fill="#10b981"/>
+<circle cx="442" cy="189.0932" r="6" fill="#10b981"/>
+<circle cx="882" cy="201.2966" r="6" fill="#10b981"/>
+<circle cx="471" cy="453.0000" r="6" fill="#10b981"/>
+<polygon fill="#7c3aed" opacity=".16" points="112,474.0000 222,259.9276 442,198.5433 882,184.1462 882,183.7090 442,197.9258 222,258.7859 112,474.0000"/>
+<polyline fill="none" stroke="#7c3aed" stroke-width="4" points="112,474.0000 222,259.3392 442,198.2403 882,183.9376"/>
+<path d="M710 366h42" stroke="#7c3aed" stroke-width="4"/><text x="762" y="372">Summary-only</text>
+<circle cx="112" cy="474.0000" r="6" fill="#7c3aed"/>
+<circle cx="222" cy="259.3392" r="6" fill="#7c3aed"/>
+<circle cx="442" cy="198.2403" r="6" fill="#7c3aed"/>
+<circle cx="882" cy="183.9376" r="6" fill="#7c3aed"/>
+<circle cx="731" cy="366.0000" r="6" fill="#7c3aed"/>
+<polygon fill="#64748b" opacity=".16" points="112,474.0000 222,464.8491 442,340.8808 882,256.1335 882,254.9257 442,339.5946 222,464.7753 112,474.0000"/>
+<polyline fill="none" stroke="#64748b" stroke-width="4" points="112,474.0000 222,464.8125 442,340.2357 882,255.5503"/>
+<path d="M710 395h42" stroke="#64748b" stroke-width="4"/><text x="762" y="401">Recency raw</text>
+<circle cx="112" cy="474.0000" r="6" fill="#64748b"/>
+<circle cx="222" cy="464.8125" r="6" fill="#64748b"/>
+<circle cx="442" cy="340.2357" r="6" fill="#64748b"/>
+<circle cx="882" cy="255.5503" r="6" fill="#64748b"/>
+<circle cx="731" cy="395.0000" r="6" fill="#64748b"/>
+<polygon fill="#111827" opacity=".16" points="112,54.0000 222,54.0000 442,54.0000 882,54.0000 882,54.0000 442,54.0000 222,54.0000 112,54.0000"/>
+<polyline fill="none" stroke="#111827" stroke-width="2" stroke-dasharray="8 5" points="112,54.0000 222,54.0000 442,54.0000 882,54.0000"/>
+<path d="M710 424h42" stroke="#111827" stroke-width="2" stroke-dasharray="8 5"/><text x="762" y="430">Exact OPT</text>
+</g></svg>

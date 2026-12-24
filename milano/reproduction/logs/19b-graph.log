@@ -1,0 +1,5 @@
+[read-only local dependency]:1873: UserWarning: gr.Workflow is currently in beta. Its API and UX may change in future releases.
+  warnings.warn(
+Installed lock differences [('fastapi', '0.168.0', '0.167.0')]
+Registered public graph endpoints ['paired_results']
+Methods 7 edges 11 outputs 2

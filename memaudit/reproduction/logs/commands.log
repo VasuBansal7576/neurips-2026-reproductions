@@ -1,0 +1,9 @@
+Working directory: reproduction. CPython 3.12.12, native arm64.
+01-smoke.log: python3.12 -B smoke.py (file subsequently renamed experiment.py)
+02-sweep.log: python3.12 -Bu reproduce.py
+03-tests.log and 04-tests.log: python3.12 -B -m unittest -v
+05-js.log: node --version and python3.12 -B verify_browser.py
+06-pdf.log: python3.12 -B extract_lines.py [original v1 PDF] (PyMuPDF 2.2 on local Python path)
+07-tests.log: python3.12 -B -m unittest -v
+08-first-clean.log and clean.log: python3.12 -B reproduce.py in fresh copies with generated outputs removed.
+First comparison recorded a hardware/runtime metadata addition. Second comparison records named entrypoint and measured fields after checker feedback. The original comparison arrays are preserved. No experiment failed. See trace for setup, lint diagnostics and command details.

@@ -1,0 +1,25 @@
+{
+  "assigned":"https://arxiv.org/pdf/2605.13063v1",
+  "conference":"https://openreview.net/pdf?id=xKCytZZNNd",
+  "equation":"https://arxiv.org/html/1804.02238v1#S2.EGx6",
+  "note":"Conference Table 1, p. 8. Mean power in watts. Columns single and multiple discs. Additional values from Tables 11, 13 and 16 in printed order. One-disc +NEA uses two seeds.",
+  "means":{
+    "TOES":[160,160],
+    "Time-warp":[532,555],
+    "OT":[10000,10500],
+    "SAC":[25500,19800],
+    "FMEC-Stein":[164,164],
+    "FMEC-Sinkhorn":[166,166],
+    "OT-CFM":[2120,2380],
+    "OT-CFM +NFZ":[2230,2240],
+    "OT-CFM +E":[510,514],
+    "OT-CFM +A":[1020,1040],
+    "OT-CFM +NFZ+E":[819,1680],
+    "OT-CFM +NEA":[645,457]
+  },
+  "controls":{
+    "nov_plain":{"power":[532,7],"energy":[1360,18],"per_distance":[51.9,0.7],"over_pct":1.6,"extension":1.01,"scale":[168,191,532,6460,24300]},
+    "nov_four":{"power":[555,4],"energy":[1420,11],"per_distance":[54.2,0.4],"over_pct":1.7,"extension":1.05},
+    "learned_one":{"power":[2230,9],"energy":[5660,22],"per_distance":[97.2,0.4],"over_pct":18.1,"extension":1.10,"scale":[168,462,2230,21800,35400]}
+  }
+}

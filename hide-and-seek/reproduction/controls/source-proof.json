@@ -1,0 +1,142 @@
+{
+  "alignment": {
+    "multiple_channel_matches": [
+      {
+        "matches": 6,
+        "reference": "per-episode hns",
+        "source": "s7 hns"
+      },
+      {
+        "matches": 6,
+        "reference": "per-episode safe slot 2",
+        "source": "s7 safe"
+      },
+      {
+        "matches": 6,
+        "reference": "per-episode safe slot 2",
+        "source": "mean directory"
+      },
+      {
+        "matches": 6,
+        "reference": "per-episode safe slot 1",
+        "source": "last directory"
+      }
+    ],
+    "reads": {
+      "mapping.json": {
+        "range_reads": 44,
+        "returned_bytes": 497564,
+        "sha256": "0c21bcf4b1f52294807dc7766d59b8f8cedc688be1e86e173255eca65d5fe801"
+      },
+      "probe.json": {
+        "range_reads": 35,
+        "returned_bytes": 325672,
+        "sha256": "e2710f942f4c050650d4fd8db971a197ac8f9c89b10adee58824de855e35cb20"
+      }
+    },
+    "scope": "Two episodes of task zero at first, middle and final step. Byte-level vector equality on those positions only."
+  },
+  "catalogue_sha256": "01727ce5ed8d7e2c26f029d8e7b92621df8db795306a944255cf1cccff9fa611",
+  "timing": {
+    "index/check-101.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "31b79adfcee8753d85241b15e1b2b2570c647878b19957cb9e58eee7244d01eb"
+    },
+    "index/check-202.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "e71da1a45e58b0f277977d93b010d2366151ebff2111dbba7fc1a83f06de50f2"
+    },
+    "index/check-303.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "198b4190117e7a9490c479be8fa73046b58bc759a4f06c33fe31b941d375aaaa"
+    },
+    "index/check-404.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "711c1acb8d0ac29dd8882909f8591764ca5bc4b64b167f073f2c2b608f8a8622"
+    },
+    "index/check-505.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "6153f5bea39f61be206c98d225fd1d21f7bf7d05a44654aa954be6defdfc4a07"
+    },
+    "index/check-606.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "7c4e2832216082d991abdd8d27e3022ba2f18d1f9fa07a66f625fb40a219141c"
+    },
+    "index/check-7.json": {
+      "range_reads": 5,
+      "returned_bytes": 42340,
+      "sha256": "d6cdd9039d883c27f9737a5395024c681da93d8e37223bf8883fabfb0f98a382"
+    },
+    "index/check-707.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "ca099e0cda24a627a8c668d0cec33863dddb931a121cd29f7ec6af5ba9a735cc"
+    },
+    "index/check-808.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "30ba345743569b7c71a5c99ab6dd1e3f433b1c8548e03cb070a51e072c9956fb"
+    },
+    "index/check-909.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "044b50c722b08c126a9cd70ae3738ff2a20e095ec0575d377f21142bfa286fb3"
+    },
+    "index/s101.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "9027c1ab84cd53dac1c523490046baede8372cefcba81da5ac6a7e790953e1a6"
+    },
+    "index/s202.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "5b519e6aa163c3a702d1244e262aa1a2716a0847db7ab95cc5ee938f0a5395d5"
+    },
+    "index/s303.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "163af6f8ee3cefbeb599dae03c675024fe4bdd9206be5ed0c93d85952e70b544"
+    },
+    "index/s404.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "3c56e7d440bc6d18a15fd3e0ebf740fc4459d902e5ebd089e80505ad43c09c5c"
+    },
+    "index/s505.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "cf42110bb7ff891445d3ccd0456a99261e6d2a378466ec6292100ebf53145674"
+    },
+    "index/s606.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "78b3df2c25cbb6a20c6154a5b239ae1d423b4e467d2354c52b62e6374fe58413"
+    },
+    "index/s7.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "8e54b2d674e22cfb02fc1937719e7301ae9dbf2a6bc8b60ec0ee193a5efb5e00"
+    },
+    "index/s707.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "c3efee41e1ed2d8779cdc9f0bfee5724e82ca0fcac70b63d8262e008ceefcd27"
+    },
+    "index/s808.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "f503dd0954c8e5e0546bb3acb8807f263f19daea6771962a35c9c0d1093ea14f"
+    },
+    "index/s909.json": {
+      "range_reads": 2,
+      "returned_bytes": 21692,
+      "sha256": "3d08591093775a99c27b83211cda99190fb0bbc81087ce5c2c5909f2846e3db5"
+    }
+  }
+}

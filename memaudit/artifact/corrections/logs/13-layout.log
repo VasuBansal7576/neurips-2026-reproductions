@@ -1,0 +1,7 @@
+2026-12-12 offline rendering. Local asset contents inlined, no external services.
+Before correction at 320 CSS pixels, the timing SVG exceeded the viewport by 5 pixels.
+After limiting it to the smaller of 290 pixels and the container width, checked 320, 390, 768 and 1280.
+At each width all 352 settings passed the four-job row count and checks of valid, stale and held totals.
+All four presets and late or early cancellation selections rendered. No horizontal document overflow.
+Selected axe-core 4.10.3 WCAG checks on the final state reported no violations. The SVG text
+contrast required manual review. No live screen-reader test or accessibility certification.

@@ -1,0 +1,16 @@
+{"attempts":1,"case_id":"r-eager-0-none","commits":1,"cut":"none","duplicate":false,"handoff":false,"logical_acceptances":1,"policy":"eager","protected":false,"recovered_after":-1}
+{"attempts":1,"case_id":"r-eager-0-before_receiver","commits":1,"cut":"before_receiver","duplicate":false,"handoff":false,"logical_acceptances":1,"policy":"eager","protected":false,"recovered_after":0}
+{"attempts":2,"case_id":"r-eager-0-after_commit","commits":2,"cut":"after_commit","duplicate":true,"handoff":false,"logical_acceptances":1,"policy":"eager","protected":false,"recovered_after":0}
+{"attempts":1,"case_id":"r-eager-0-after_checkpoint","commits":1,"cut":"after_checkpoint","duplicate":false,"handoff":false,"logical_acceptances":1,"policy":"eager","protected":false,"recovered_after":1}
+{"attempts":1,"case_id":"r-eager-1-none","commits":1,"cut":"none","duplicate":false,"handoff":false,"logical_acceptances":1,"policy":"eager","protected":true,"recovered_after":-1}
+{"attempts":1,"case_id":"r-eager-1-before_receiver","commits":1,"cut":"before_receiver","duplicate":false,"handoff":false,"logical_acceptances":1,"policy":"eager","protected":true,"recovered_after":0}
+{"attempts":2,"case_id":"r-eager-1-after_commit","commits":1,"cut":"after_commit","duplicate":false,"handoff":false,"logical_acceptances":1,"policy":"eager","protected":true,"recovered_after":0}
+{"attempts":1,"case_id":"r-eager-1-after_checkpoint","commits":1,"cut":"after_checkpoint","duplicate":false,"handoff":false,"logical_acceptances":1,"policy":"eager","protected":true,"recovered_after":1}
+{"attempts":1,"case_id":"r-gate-0-none","commits":1,"cut":"none","duplicate":false,"handoff":true,"logical_acceptances":1,"policy":"gate","protected":false,"recovered_after":-1}
+{"attempts":1,"case_id":"r-gate-0-before_receiver","commits":1,"cut":"before_receiver","duplicate":false,"handoff":true,"logical_acceptances":1,"policy":"gate","protected":false,"recovered_after":2}
+{"attempts":2,"case_id":"r-gate-0-after_commit","commits":2,"cut":"after_commit","duplicate":true,"handoff":true,"logical_acceptances":1,"policy":"gate","protected":false,"recovered_after":2}
+{"attempts":1,"case_id":"r-gate-0-after_checkpoint","commits":1,"cut":"after_checkpoint","duplicate":false,"handoff":true,"logical_acceptances":1,"policy":"gate","protected":false,"recovered_after":3}
+{"attempts":1,"case_id":"r-gate-1-none","commits":1,"cut":"none","duplicate":false,"handoff":true,"logical_acceptances":1,"policy":"gate","protected":true,"recovered_after":-1}
+{"attempts":1,"case_id":"r-gate-1-before_receiver","commits":1,"cut":"before_receiver","duplicate":false,"handoff":true,"logical_acceptances":1,"policy":"gate","protected":true,"recovered_after":2}
+{"attempts":2,"case_id":"r-gate-1-after_commit","commits":1,"cut":"after_commit","duplicate":false,"handoff":true,"logical_acceptances":1,"policy":"gate","protected":true,"recovered_after":2}
+{"attempts":1,"case_id":"r-gate-1-after_checkpoint","commits":1,"cut":"after_checkpoint","duplicate":false,"handoff":true,"logical_acceptances":1,"policy":"gate","protected":true,"recovered_after":3}

@@ -1,0 +1,20 @@
+before_read key committed effect_authority [0] busy 0
+before_read worker skipped effect_authority [] busy 0
+before_read transaction rejected effect_authority [] busy 0
+after_read key committed effect_authority [0] busy 0
+after_read worker committed effect_authority [0] busy 0
+after_read transaction rejected effect_authority [] busy 0
+in_transaction key committed effect_authority [1] busy 1
+in_transaction worker committed effect_authority [1] busy 1
+in_transaction transaction committed effect_authority [1] busy 1
+after_commit key committed effect_authority [1] busy 0
+after_commit worker committed effect_authority [1] busy 0
+after_commit transaction committed effect_authority [1] busy 0
+Local SQLite 3.50.4 records 12
+test_evidence_mutations (__main__.Atomicity.test_evidence_mutations) ... ok
+test_interleavings (__main__.Atomicity.test_interleavings) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.004s
+
+OK

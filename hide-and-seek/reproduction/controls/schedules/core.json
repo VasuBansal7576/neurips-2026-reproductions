@@ -1,0 +1,16 @@
+{
+  "name": "core",
+  "pool_audit": true,
+  "runtime": 4500,
+  "slots": [
+    {
+      "arm": "primary",
+      "partition": "all"
+    },
+    {
+      "arm": "uniform",
+      "partition": "all"
+    }
+  ],
+  "source_sha256": "9fca94c36e5d8e02d0512c36707d54c8354149a616855789c90e242445329034"
+}

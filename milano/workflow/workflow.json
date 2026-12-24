@@ -1,0 +1,355 @@
+{
+  "name": "Milano | One more excursion",
+  "schema_version": "2",
+  "references": [
+    {
+      "role": "reference",
+      "id": "case",
+      "label": "Fit / angle seed / excursions",
+      "asset_type": "text",
+      "width": 285,
+      "data": {
+        "out": "21 1001 16"
+      },
+      "inputs": [
+        {
+          "id": "in",
+          "type": "text",
+          "label": "21 1001 16"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "type": "text",
+          "label": "Settings"
+        }
+      ]
+    }
+  ],
+  "operators": [
+    {
+      "id": "choose",
+      "role": "operator",
+      "kind": "fn",
+      "fn": "choose",
+      "label": "1   Verify target and inputs",
+      "width": 254,
+      "inputs": [
+        {
+          "id": "in_query",
+          "label": "query",
+          "required": true,
+          "type": "text"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out_0",
+          "type": "text",
+          "output_index": 0,
+          "label": "Common case"
+        }
+      ],
+      "data": {}
+    },
+    {
+      "id": "learned_map",
+      "role": "operator",
+      "kind": "fn",
+      "fn": "learned_map",
+      "label": "A   Integrate fitted map",
+      "width": 254,
+      "inputs": [
+        {
+          "id": "in_case",
+          "label": "case",
+          "required": true,
+          "type": "text"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out_0",
+          "type": "text",
+          "output_index": 0,
+          "label": "Updated learned score"
+        }
+      ],
+      "data": {}
+    },
+    {
+      "id": "time_warp",
+      "role": "operator",
+      "kind": "fn",
+      "fn": "time_warp",
+      "label": "B   Invert time-warp CDF",
+      "width": 254,
+      "inputs": [
+        {
+          "id": "in_case",
+          "label": "case",
+          "required": true,
+          "type": "text"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out_0",
+          "type": "text",
+          "output_index": 0,
+          "label": "Updated analytical score"
+        }
+      ],
+      "data": {}
+    },
+    {
+      "id": "hide_mask",
+      "role": "operator",
+      "kind": "fn",
+      "fn": "hide_mask",
+      "label": "C   Hide the disc from B",
+      "width": 254,
+      "inputs": [
+        {
+          "id": "in_case",
+          "label": "case",
+          "required": true,
+          "type": "text"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out_0",
+          "type": "text",
+          "output_index": 0,
+          "label": "Diagnostic only"
+        }
+      ],
+      "data": {}
+    },
+    {
+      "id": "align",
+      "role": "operator",
+      "kind": "fn",
+      "fn": "align",
+      "label": "2   Check all three branches",
+      "width": 254,
+      "inputs": [
+        {
+          "id": "in_learned",
+          "label": "learned",
+          "required": true,
+          "type": "text"
+        },
+        {
+          "id": "in_warp",
+          "label": "warp",
+          "required": true,
+          "type": "text"
+        },
+        {
+          "id": "in_diagnostic",
+          "label": "diagnostic",
+          "required": true,
+          "type": "text"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out_0",
+          "type": "text",
+          "output_index": 0,
+          "label": "Verified case"
+        }
+      ],
+      "data": {}
+    },
+    {
+      "id": "compare",
+      "role": "operator",
+      "kind": "fn",
+      "fn": "compare",
+      "label": "3   Compare before and after",
+      "width": 254,
+      "inputs": [
+        {
+          "id": "in_case",
+          "label": "case",
+          "required": true,
+          "type": "text"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out_0",
+          "type": "text",
+          "output_index": 0,
+          "label": "Measured changes"
+        }
+      ],
+      "data": {}
+    },
+    {
+      "id": "chart",
+      "role": "operator",
+      "kind": "fn",
+      "fn": "chart",
+      "label": "4   Highlight new excursion",
+      "width": 254,
+      "inputs": [
+        {
+          "id": "in_case",
+          "label": "case",
+          "required": true,
+          "type": "text"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out_0",
+          "type": "image",
+          "output_index": 0,
+          "label": "Plot"
+        }
+      ],
+      "data": {}
+    }
+  ],
+  "subjects": [
+    {
+      "id": "summary",
+      "label": "Paired results",
+      "role": "subject",
+      "asset_type": "text",
+      "width": 470,
+      "inputs": [
+        {
+          "id": "in",
+          "label": "Paired results",
+          "type": "text"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "label": "Paired results",
+          "type": "text"
+        }
+      ],
+      "data": {}
+    },
+    {
+      "id": "visual",
+      "label": "One more excursion",
+      "role": "subject",
+      "asset_type": "image",
+      "width": 570,
+      "inputs": [
+        {
+          "id": "in",
+          "label": "One more excursion",
+          "type": "image"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "label": "One more excursion",
+          "type": "image"
+        }
+      ],
+      "data": {}
+    }
+  ],
+  "edges": [
+    {
+      "id": "line0",
+      "from_node_id": "case",
+      "from_port_id": "out",
+      "to_node_id": "choose",
+      "to_port_id": "in_query",
+      "type": "text"
+    },
+    {
+      "id": "line1",
+      "from_node_id": "choose",
+      "from_port_id": "out_0",
+      "to_node_id": "learned_map",
+      "to_port_id": "in_case",
+      "type": "text"
+    },
+    {
+      "id": "line2",
+      "from_node_id": "choose",
+      "from_port_id": "out_0",
+      "to_node_id": "time_warp",
+      "to_port_id": "in_case",
+      "type": "text"
+    },
+    {
+      "id": "line3",
+      "from_node_id": "choose",
+      "from_port_id": "out_0",
+      "to_node_id": "hide_mask",
+      "to_port_id": "in_case",
+      "type": "text"
+    },
+    {
+      "id": "line4",
+      "from_node_id": "learned_map",
+      "from_port_id": "out_0",
+      "to_node_id": "align",
+      "to_port_id": "in_learned",
+      "type": "text"
+    },
+    {
+      "id": "line5",
+      "from_node_id": "time_warp",
+      "from_port_id": "out_0",
+      "to_node_id": "align",
+      "to_port_id": "in_warp",
+      "type": "text"
+    },
+    {
+      "id": "line6",
+      "from_node_id": "hide_mask",
+      "from_port_id": "out_0",
+      "to_node_id": "align",
+      "to_port_id": "in_diagnostic",
+      "type": "text"
+    },
+    {
+      "id": "line7",
+      "from_node_id": "align",
+      "from_port_id": "out_0",
+      "to_node_id": "compare",
+      "to_port_id": "in_case",
+      "type": "text"
+    },
+    {
+      "id": "line8",
+      "from_node_id": "align",
+      "from_port_id": "out_0",
+      "to_node_id": "chart",
+      "to_port_id": "in_case",
+      "type": "text"
+    },
+    {
+      "id": "line9",
+      "from_node_id": "compare",
+      "from_port_id": "out_0",
+      "to_node_id": "summary",
+      "to_port_id": "in",
+      "type": "text"
+    },
+    {
+      "id": "line10",
+      "from_node_id": "chart",
+      "from_port_id": "out_0",
+      "to_node_id": "visual",
+      "to_port_id": "in",
+      "type": "image"
+    }
+  ]
+}

@@ -1,0 +1,2389 @@
+{
+  "tick": 3,
+  "n": 48,
+  "unit": "lineage",
+  "seed": 60419,
+  "draws": 4096,
+  "indices": [
+    102,
+    3993
+  ],
+  "pairs": {
+    "inversion": {
+      "left": [
+        "inverted",
+        "arrival"
+      ],
+      "right": [
+        "late",
+        "arrival"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": -1.2708333333333333,
+          "lo": -1.4166666666666667,
+          "hi": -1.1458333333333333,
+          "negative": 47,
+          "zero": 1,
+          "positive": 0
+        },
+        "issued_stale": {
+          "mean": 1.2291666666666667,
+          "lo": 1.0625,
+          "hi": 1.3958333333333333,
+          "negative": 0,
+          "zero": 4,
+          "positive": 44
+        },
+        "issued_wrong": {
+          "mean": 0.7291666666666666,
+          "lo": 0.6041666666666666,
+          "hi": 0.8541666666666666,
+          "negative": 0,
+          "zero": 13,
+          "positive": 35
+        },
+        "issued_revoked": {
+          "mean": 0.5,
+          "lo": 0.3541666666666667,
+          "hi": 0.6458333333333334,
+          "negative": 0,
+          "zero": 24,
+          "positive": 24
+        },
+        "issued_abstain": {
+          "mean": 0.041666666666666664,
+          "lo": -0.14583333333333334,
+          "hi": 0.22916666666666666,
+          "negative": 9,
+          "zero": 28,
+          "positive": 11
+        },
+        "issued_miss": {
+          "mean": 0.5416666666666666,
+          "lo": 0.375,
+          "hi": 0.7083333333333334,
+          "negative": 0,
+          "zero": 24,
+          "positive": 24
+        },
+        "delivered_stale": {
+          "mean": 1.2291666666666667,
+          "lo": 1.0625,
+          "hi": 1.3958333333333333,
+          "negative": 0,
+          "zero": 4,
+          "positive": 44
+        },
+        "delivered_valid": {
+          "mean": -1.2708333333333333,
+          "lo": -1.4166666666666667,
+          "hi": -1.1458333333333333,
+          "negative": 47,
+          "zero": 1,
+          "positive": 0
+        },
+        "delivered_stops": {
+          "mean": -1.0,
+          "lo": -1,
+          "hi": -1,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": -1.2708333333333333,
+          "lo": -1.4166666666666667,
+          "hi": -1.1458333333333333,
+          "negative": 47,
+          "zero": 1,
+          "positive": 0
+        },
+        "used": {
+          "mean": -0.08333333333333333,
+          "lo": -0.4583333333333333,
+          "hi": 0.2916666666666667,
+          "negative": 11,
+          "zero": 28,
+          "positive": 9
+        },
+        "edits": {
+          "mean": -0.1875,
+          "lo": -1.0208333333333333,
+          "hi": 0.6041666666666666,
+          "negative": 15,
+          "zero": 18,
+          "positive": 15
+        }
+      }
+    },
+    "version_check": {
+      "left": [
+        "inverted",
+        "version"
+      ],
+      "right": [
+        "inverted",
+        "arrival"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": 1.2708333333333333,
+          "lo": 1.125,
+          "hi": 1.4166666666666667,
+          "negative": 0,
+          "zero": 2,
+          "positive": 46
+        },
+        "issued_stale": {
+          "mean": -1.2291666666666667,
+          "lo": -1.3958333333333333,
+          "hi": -1.0625,
+          "negative": 44,
+          "zero": 4,
+          "positive": 0
+        },
+        "issued_wrong": {
+          "mean": -0.7291666666666666,
+          "lo": -0.8541666666666666,
+          "hi": -0.6041666666666666,
+          "negative": 35,
+          "zero": 13,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": -0.5,
+          "lo": -0.6458333333333334,
+          "hi": -0.3541666666666667,
+          "negative": 24,
+          "zero": 24,
+          "positive": 0
+        },
+        "issued_abstain": {
+          "mean": -0.041666666666666664,
+          "lo": -0.20833333333333334,
+          "hi": 0.125,
+          "negative": 10,
+          "zero": 30,
+          "positive": 8
+        },
+        "issued_miss": {
+          "mean": -0.5416666666666666,
+          "lo": -0.6875,
+          "hi": -0.3958333333333333,
+          "negative": 25,
+          "zero": 23,
+          "positive": 0
+        },
+        "delivered_stale": {
+          "mean": -1.2291666666666667,
+          "lo": -1.3958333333333333,
+          "hi": -1.0625,
+          "negative": 44,
+          "zero": 4,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": 1.2708333333333333,
+          "lo": 1.125,
+          "hi": 1.4166666666666667,
+          "negative": 0,
+          "zero": 2,
+          "positive": 46
+        },
+        "delivered_stops": {
+          "mean": 1.0,
+          "lo": 1,
+          "hi": 1,
+          "negative": 0,
+          "zero": 0,
+          "positive": 48
+        },
+        "delivered_saved": {
+          "mean": 1.2708333333333333,
+          "lo": 1.125,
+          "hi": 1.4166666666666667,
+          "negative": 0,
+          "zero": 2,
+          "positive": 46
+        },
+        "used": {
+          "mean": 0.08333333333333333,
+          "lo": -0.25,
+          "hi": 0.4166666666666667,
+          "negative": 8,
+          "zero": 30,
+          "positive": 10
+        },
+        "edits": {
+          "mean": -7.4375,
+          "lo": -8.25,
+          "hi": -6.6875,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        }
+      }
+    },
+    "legal_order": {
+      "left": [
+        "legal",
+        "version"
+      ],
+      "right": [
+        "late",
+        "version"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": 0.0,
+          "lo": -0.125,
+          "hi": 0.125,
+          "negative": 4,
+          "zero": 40,
+          "positive": 4
+        },
+        "issued_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_wrong": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_abstain": {
+          "mean": 0.0,
+          "lo": -0.125,
+          "hi": 0.125,
+          "negative": 4,
+          "zero": 40,
+          "positive": 4
+        },
+        "issued_miss": {
+          "mean": 0.0,
+          "lo": -0.125,
+          "hi": 0.125,
+          "negative": 4,
+          "zero": 40,
+          "positive": 4
+        },
+        "delivered_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": 0.0,
+          "lo": -0.125,
+          "hi": 0.125,
+          "negative": 4,
+          "zero": 40,
+          "positive": 4
+        },
+        "delivered_stops": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": 0.0,
+          "lo": -0.125,
+          "hi": 0.125,
+          "negative": 4,
+          "zero": 40,
+          "positive": 4
+        },
+        "used": {
+          "mean": 0.0,
+          "lo": -0.25,
+          "hi": 0.25,
+          "negative": 4,
+          "zero": 40,
+          "positive": 4
+        },
+        "edits": {
+          "mean": -1.2708333333333333,
+          "lo": -1.9583333333333333,
+          "hi": -0.6041666666666666,
+          "negative": 22,
+          "zero": 21,
+          "positive": 5
+        }
+      }
+    },
+    "tag_control": {
+      "left": [
+        "late",
+        "version"
+      ],
+      "right": [
+        "late",
+        "arrival"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_wrong": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_abstain": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_miss": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_stops": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "used": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "edits": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        }
+      }
+    },
+    "full_inversion": {
+      "left": [
+        "wide_inverted",
+        "arrival"
+      ],
+      "right": [
+        "wide",
+        "arrival"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": -2.0,
+          "lo": -2,
+          "hi": -2,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "issued_stale": {
+          "mean": 2.0,
+          "lo": 2,
+          "hi": 2,
+          "negative": 0,
+          "zero": 0,
+          "positive": 48
+        },
+        "issued_wrong": {
+          "mean": 1.0,
+          "lo": 1,
+          "hi": 1,
+          "negative": 0,
+          "zero": 0,
+          "positive": 48
+        },
+        "issued_revoked": {
+          "mean": 1.0,
+          "lo": 1,
+          "hi": 1,
+          "negative": 0,
+          "zero": 0,
+          "positive": 48
+        },
+        "issued_abstain": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_miss": {
+          "mean": 1.0,
+          "lo": 1,
+          "hi": 1,
+          "negative": 0,
+          "zero": 0,
+          "positive": 48
+        },
+        "delivered_stale": {
+          "mean": 2.0,
+          "lo": 2,
+          "hi": 2,
+          "negative": 0,
+          "zero": 0,
+          "positive": 48
+        },
+        "delivered_valid": {
+          "mean": -2.0,
+          "lo": -2,
+          "hi": -2,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "delivered_stops": {
+          "mean": -1.0,
+          "lo": -1,
+          "hi": -1,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": -2.0,
+          "lo": -2,
+          "hi": -2,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "used": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "edits": {
+          "mean": 0.5833333333333334,
+          "lo": -0.4791666666666667,
+          "hi": 1.6875,
+          "negative": 15,
+          "zero": 16,
+          "positive": 17
+        }
+      }
+    },
+    "fuzzy_near": {
+      "left": [
+        "late",
+        "fuzzy"
+      ],
+      "right": [
+        "far",
+        "fuzzy"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": -0.5625,
+          "lo": -0.6875,
+          "hi": -0.4166666666666667,
+          "negative": 27,
+          "zero": 21,
+          "positive": 0
+        },
+        "issued_stale": {
+          "mean": 0.5625,
+          "lo": 0.4166666666666667,
+          "hi": 0.6875,
+          "negative": 0,
+          "zero": 21,
+          "positive": 27
+        },
+        "issued_wrong": {
+          "mean": 0.5625,
+          "lo": 0.4166666666666667,
+          "hi": 0.6875,
+          "negative": 0,
+          "zero": 21,
+          "positive": 27
+        },
+        "issued_revoked": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_abstain": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_miss": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_stale": {
+          "mean": 0.5625,
+          "lo": 0.4166666666666667,
+          "hi": 0.6875,
+          "negative": 0,
+          "zero": 21,
+          "positive": 27
+        },
+        "delivered_valid": {
+          "mean": -0.5625,
+          "lo": -0.6875,
+          "hi": -0.4166666666666667,
+          "negative": 27,
+          "zero": 21,
+          "positive": 0
+        },
+        "delivered_stops": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": -0.5625,
+          "lo": -0.6875,
+          "hi": -0.4166666666666667,
+          "negative": 27,
+          "zero": 21,
+          "positive": 0
+        },
+        "used": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "edits": {
+          "mean": -1.25,
+          "lo": -1.5,
+          "hi": -0.9583333333333334,
+          "negative": 30,
+          "zero": 18,
+          "positive": 0
+        }
+      }
+    },
+    "exact_near": {
+      "left": [
+        "late",
+        "version"
+      ],
+      "right": [
+        "far",
+        "version"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_wrong": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_abstain": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_miss": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_stops": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "used": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "edits": {
+          "mean": -0.625,
+          "lo": -0.75,
+          "hi": -0.4791666666666667,
+          "negative": 30,
+          "zero": 18,
+          "positive": 0
+        }
+      }
+    },
+    "inverted_near": {
+      "left": [
+        "inverted",
+        "fuzzy"
+      ],
+      "right": [
+        "inverted_far",
+        "fuzzy"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_wrong": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_abstain": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_miss": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_stops": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "used": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "edits": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        }
+      }
+    },
+    "exact_repair": {
+      "left": [
+        "late",
+        "version"
+      ],
+      "right": [
+        "late",
+        "fuzzy"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": 0.5625,
+          "lo": 0.4166666666666667,
+          "hi": 0.6875,
+          "negative": 0,
+          "zero": 21,
+          "positive": 27
+        },
+        "issued_stale": {
+          "mean": -0.5625,
+          "lo": -0.6875,
+          "hi": -0.4166666666666667,
+          "negative": 27,
+          "zero": 21,
+          "positive": 0
+        },
+        "issued_wrong": {
+          "mean": -0.5625,
+          "lo": -0.6875,
+          "hi": -0.4166666666666667,
+          "negative": 27,
+          "zero": 21,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_abstain": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_miss": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_stale": {
+          "mean": -0.5625,
+          "lo": -0.6875,
+          "hi": -0.4166666666666667,
+          "negative": 27,
+          "zero": 21,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": 0.5625,
+          "lo": 0.4166666666666667,
+          "hi": 0.6875,
+          "negative": 0,
+          "zero": 21,
+          "positive": 27
+        },
+        "delivered_stops": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": 0.5625,
+          "lo": 0.4166666666666667,
+          "hi": 0.6875,
+          "negative": 0,
+          "zero": 21,
+          "positive": 27
+        },
+        "used": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "edits": {
+          "mean": 0.625,
+          "lo": 0.4791666666666667,
+          "hi": 0.75,
+          "negative": 0,
+          "zero": 18,
+          "positive": 30
+        }
+      }
+    },
+    "confirm_late": {
+      "left": [
+        "late",
+        "confirm"
+      ],
+      "right": [
+        "late",
+        "version"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_stale": {
+          "mean": -0.5416666666666666,
+          "lo": -0.6875,
+          "hi": -0.3958333333333333,
+          "negative": 26,
+          "zero": 22,
+          "positive": 0
+        },
+        "issued_wrong": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": -0.5416666666666666,
+          "lo": -0.6875,
+          "hi": -0.3958333333333333,
+          "negative": 26,
+          "zero": 22,
+          "positive": 0
+        },
+        "issued_abstain": {
+          "mean": 0.5416666666666666,
+          "lo": 0.3958333333333333,
+          "hi": 0.6875,
+          "negative": 0,
+          "zero": 22,
+          "positive": 26
+        },
+        "issued_miss": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": -0.5416666666666666,
+          "lo": -0.6875,
+          "hi": -0.3958333333333333,
+          "negative": 26,
+          "zero": 22,
+          "positive": 0
+        },
+        "delivered_stops": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "used": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "edits": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        }
+      }
+    },
+    "confirm_steady": {
+      "left": [
+        "steady",
+        "confirm"
+      ],
+      "right": [
+        "steady",
+        "version"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": -0.5416666666666666,
+          "lo": -0.6875,
+          "hi": -0.3958333333333333,
+          "negative": 26,
+          "zero": 22,
+          "positive": 0
+        },
+        "issued_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_wrong": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_abstain": {
+          "mean": 0.5416666666666666,
+          "lo": 0.3958333333333333,
+          "hi": 0.6875,
+          "negative": 0,
+          "zero": 22,
+          "positive": 26
+        },
+        "issued_miss": {
+          "mean": 0.5416666666666666,
+          "lo": 0.3958333333333333,
+          "hi": 0.6875,
+          "negative": 0,
+          "zero": 22,
+          "positive": 26
+        },
+        "delivered_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": -0.5416666666666666,
+          "lo": -0.6875,
+          "hi": -0.3958333333333333,
+          "negative": 26,
+          "zero": 22,
+          "positive": 0
+        },
+        "delivered_stops": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "used": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "edits": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        }
+      }
+    },
+    "priority_late": {
+      "left": [
+        "late",
+        "priority"
+      ],
+      "right": [
+        "late",
+        "confirm"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": 0.4791666666666667,
+          "lo": 0.3333333333333333,
+          "hi": 0.625,
+          "negative": 0,
+          "zero": 25,
+          "positive": 23
+        },
+        "issued_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_wrong": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_abstain": {
+          "mean": -0.4791666666666667,
+          "lo": -0.625,
+          "hi": -0.3333333333333333,
+          "negative": 23,
+          "zero": 25,
+          "positive": 0
+        },
+        "issued_miss": {
+          "mean": -0.4791666666666667,
+          "lo": -0.625,
+          "hi": -0.3333333333333333,
+          "negative": 23,
+          "zero": 25,
+          "positive": 0
+        },
+        "delivered_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": 0.4791666666666667,
+          "lo": 0.3333333333333333,
+          "hi": 0.625,
+          "negative": 0,
+          "zero": 25,
+          "positive": 23
+        },
+        "delivered_stops": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": -0.0625,
+          "lo": -0.14583333333333334,
+          "hi": 0.0,
+          "negative": 3,
+          "zero": 45,
+          "positive": 0
+        },
+        "used": {
+          "mean": -0.125,
+          "lo": -0.2916666666666667,
+          "hi": 0.0,
+          "negative": 3,
+          "zero": 45,
+          "positive": 0
+        },
+        "edits": {
+          "mean": 3.8541666666666665,
+          "lo": 2.8958333333333335,
+          "hi": 4.833333333333333,
+          "negative": 1,
+          "zero": 15,
+          "positive": 32
+        }
+      }
+    },
+    "priority_steady": {
+      "left": [
+        "steady",
+        "priority"
+      ],
+      "right": [
+        "steady",
+        "confirm"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": 0.4791666666666667,
+          "lo": 0.3333333333333333,
+          "hi": 0.625,
+          "negative": 0,
+          "zero": 25,
+          "positive": 23
+        },
+        "issued_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_wrong": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_abstain": {
+          "mean": -0.4791666666666667,
+          "lo": -0.625,
+          "hi": -0.3333333333333333,
+          "negative": 23,
+          "zero": 25,
+          "positive": 0
+        },
+        "issued_miss": {
+          "mean": -0.4791666666666667,
+          "lo": -0.625,
+          "hi": -0.3333333333333333,
+          "negative": 23,
+          "zero": 25,
+          "positive": 0
+        },
+        "delivered_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": 0.4791666666666667,
+          "lo": 0.3333333333333333,
+          "hi": 0.625,
+          "negative": 0,
+          "zero": 25,
+          "positive": 23
+        },
+        "delivered_stops": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": -0.0625,
+          "lo": -0.14583333333333334,
+          "hi": 0.0,
+          "negative": 3,
+          "zero": 45,
+          "positive": 0
+        },
+        "used": {
+          "mean": -0.125,
+          "lo": -0.2916666666666667,
+          "hi": 0.0,
+          "negative": 3,
+          "zero": 45,
+          "positive": 0
+        },
+        "edits": {
+          "mean": 3.8541666666666665,
+          "lo": 2.8958333333333335,
+          "hi": 4.833333333333333,
+          "negative": 1,
+          "zero": 15,
+          "positive": 32
+        }
+      }
+    },
+    "gate_recent": {
+      "left": [
+        "late",
+        "priority"
+      ],
+      "right": [
+        "late",
+        "recent"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_wrong": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_abstain": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_miss": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_stops": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "used": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "edits": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        }
+      }
+    },
+    "delay": {
+      "left": [
+        "late",
+        "version"
+      ],
+      "right": [
+        "on_time",
+        "version"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_stale": {
+          "mean": 0.5416666666666666,
+          "lo": 0.3958333333333333,
+          "hi": 0.6875,
+          "negative": 0,
+          "zero": 22,
+          "positive": 26
+        },
+        "issued_wrong": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": 0.5416666666666666,
+          "lo": 0.3958333333333333,
+          "hi": 0.6875,
+          "negative": 0,
+          "zero": 22,
+          "positive": 26
+        },
+        "issued_abstain": {
+          "mean": -0.5416666666666666,
+          "lo": -0.6875,
+          "hi": -0.3958333333333333,
+          "negative": 26,
+          "zero": 22,
+          "positive": 0
+        },
+        "issued_miss": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": 0.5416666666666666,
+          "lo": 0.3958333333333333,
+          "hi": 0.6875,
+          "negative": 0,
+          "zero": 22,
+          "positive": 26
+        },
+        "delivered_stops": {
+          "mean": -1.0,
+          "lo": -1,
+          "hi": -1,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": 0.5416666666666666,
+          "lo": 0.3958333333333333,
+          "hi": 0.6875,
+          "negative": 0,
+          "zero": 22,
+          "positive": 26
+        },
+        "used": {
+          "mean": 1.0833333333333333,
+          "lo": 0.7916666666666666,
+          "hi": 1.375,
+          "negative": 0,
+          "zero": 22,
+          "positive": 26
+        },
+        "edits": {
+          "mean": -2.75,
+          "lo": -3.25,
+          "hi": -2.25,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        }
+      }
+    },
+    "history": {
+      "left": [
+        "late",
+        "version"
+      ],
+      "right": [
+        "low",
+        "version"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_wrong": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_abstain": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_miss": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_stops": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "used": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "edits": {
+          "mean": 4.0,
+          "lo": 4,
+          "hi": 4,
+          "negative": 0,
+          "zero": 0,
+          "positive": 48
+        }
+      }
+    },
+    "shrink": {
+      "left": [
+        "late",
+        "version"
+      ],
+      "right": [
+        "wide",
+        "version"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": -0.7291666666666666,
+          "lo": -0.8541666666666666,
+          "hi": -0.5833333333333334,
+          "negative": 34,
+          "zero": 14,
+          "positive": 0
+        },
+        "issued_stale": {
+          "mean": -0.4583333333333333,
+          "lo": -0.6041666666666666,
+          "hi": -0.3125,
+          "negative": 22,
+          "zero": 26,
+          "positive": 0
+        },
+        "issued_wrong": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": -0.4583333333333333,
+          "lo": -0.6041666666666666,
+          "hi": -0.3125,
+          "negative": 22,
+          "zero": 26,
+          "positive": 0
+        },
+        "issued_abstain": {
+          "mean": 1.1875,
+          "lo": 1.0833333333333333,
+          "hi": 1.3125,
+          "negative": 0,
+          "zero": 0,
+          "positive": 48
+        },
+        "issued_miss": {
+          "mean": 0.7291666666666666,
+          "lo": 0.5833333333333334,
+          "hi": 0.8541666666666666,
+          "negative": 0,
+          "zero": 14,
+          "positive": 34
+        },
+        "delivered_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": -1.1875,
+          "lo": -1.3125,
+          "hi": -1.0833333333333333,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "delivered_stops": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": -1.1875,
+          "lo": -1.3125,
+          "hi": -1.0833333333333333,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "used": {
+          "mean": -2.375,
+          "lo": -2.625,
+          "hi": -2.1666666666666665,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "edits": {
+          "mean": -5.520833333333333,
+          "lo": -6.354166666666667,
+          "hi": -4.6875,
+          "negative": 41,
+          "zero": 7,
+          "positive": 0
+        }
+      }
+    },
+    "bitmap": {
+      "left": [
+        "late",
+        "compact"
+      ],
+      "right": [
+        "late",
+        "version"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": 0.5208333333333334,
+          "lo": 0.375,
+          "hi": 0.6666666666666666,
+          "negative": 0,
+          "zero": 23,
+          "positive": 25
+        },
+        "issued_stale": {
+          "mean": 0.3125,
+          "lo": 0.1875,
+          "hi": 0.4375,
+          "negative": 0,
+          "zero": 33,
+          "positive": 15
+        },
+        "issued_wrong": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": 0.3125,
+          "lo": 0.1875,
+          "hi": 0.4375,
+          "negative": 0,
+          "zero": 33,
+          "positive": 15
+        },
+        "issued_abstain": {
+          "mean": -0.8333333333333334,
+          "lo": -0.9375,
+          "hi": -0.7291666666666666,
+          "negative": 40,
+          "zero": 8,
+          "positive": 0
+        },
+        "issued_miss": {
+          "mean": -0.5208333333333334,
+          "lo": -0.6666666666666666,
+          "hi": -0.375,
+          "negative": 25,
+          "zero": 23,
+          "positive": 0
+        },
+        "delivered_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": 0.8333333333333334,
+          "lo": 0.7291666666666666,
+          "hi": 0.9375,
+          "negative": 0,
+          "zero": 8,
+          "positive": 40
+        },
+        "delivered_stops": {
+          "mean": -1.0,
+          "lo": -1,
+          "hi": -1,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": 0.8333333333333334,
+          "lo": 0.7291666666666666,
+          "hi": 0.9375,
+          "negative": 0,
+          "zero": 8,
+          "positive": 40
+        },
+        "used": {
+          "mean": -1.3333333333333333,
+          "lo": -1.5416666666666667,
+          "hi": -1.125,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "edits": {
+          "mean": -3.7291666666666665,
+          "lo": -4.5,
+          "hi": -2.9375,
+          "negative": 41,
+          "zero": 2,
+          "positive": 5
+        }
+      }
+    },
+    "twin": {
+      "left": [
+        "late",
+        "version"
+      ],
+      "right": [
+        "steady",
+        "version"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": -0.5416666666666666,
+          "lo": -0.6875,
+          "hi": -0.3958333333333333,
+          "negative": 26,
+          "zero": 22,
+          "positive": 0
+        },
+        "issued_stale": {
+          "mean": 0.5416666666666666,
+          "lo": 0.3958333333333333,
+          "hi": 0.6875,
+          "negative": 0,
+          "zero": 22,
+          "positive": 26
+        },
+        "issued_wrong": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": 0.5416666666666666,
+          "lo": 0.3958333333333333,
+          "hi": 0.6875,
+          "negative": 0,
+          "zero": 22,
+          "positive": 26
+        },
+        "issued_abstain": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_miss": {
+          "mean": -0.4583333333333333,
+          "lo": -0.6041666666666666,
+          "hi": -0.3125,
+          "negative": 22,
+          "zero": 26,
+          "positive": 0
+        },
+        "delivered_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_stops": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "used": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "edits": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        }
+      }
+    },
+    "wide_twin": {
+      "left": [
+        "wide",
+        "version"
+      ],
+      "right": [
+        "wide_steady",
+        "version"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": -1.0,
+          "lo": -1,
+          "hi": -1,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "issued_stale": {
+          "mean": 1.0,
+          "lo": 1,
+          "hi": 1,
+          "negative": 0,
+          "zero": 0,
+          "positive": 48
+        },
+        "issued_wrong": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": 1.0,
+          "lo": 1,
+          "hi": 1,
+          "negative": 0,
+          "zero": 0,
+          "positive": 48
+        },
+        "issued_abstain": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_miss": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_stops": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "used": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "edits": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        }
+      }
+    },
+    "wide_confirm": {
+      "left": [
+        "wide",
+        "confirm"
+      ],
+      "right": [
+        "wide",
+        "version"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_stale": {
+          "mean": -1.0,
+          "lo": -1,
+          "hi": -1,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "issued_wrong": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": -1.0,
+          "lo": -1,
+          "hi": -1,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "issued_abstain": {
+          "mean": 1.0,
+          "lo": 1,
+          "hi": 1,
+          "negative": 0,
+          "zero": 0,
+          "positive": 48
+        },
+        "issued_miss": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": -1.0,
+          "lo": -1,
+          "hi": -1,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "delivered_stops": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "used": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "edits": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        }
+      }
+    },
+    "wide_confirm_steady": {
+      "left": [
+        "wide_steady",
+        "confirm"
+      ],
+      "right": [
+        "wide_steady",
+        "version"
+      ],
+      "differences": {
+        "issued_valid": {
+          "mean": -1.0,
+          "lo": -1,
+          "hi": -1,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "issued_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_wrong": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_revoked": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "issued_abstain": {
+          "mean": 1.0,
+          "lo": 1,
+          "hi": 1,
+          "negative": 0,
+          "zero": 0,
+          "positive": 48
+        },
+        "issued_miss": {
+          "mean": 1.0,
+          "lo": 1,
+          "hi": 1,
+          "negative": 0,
+          "zero": 0,
+          "positive": 48
+        },
+        "delivered_stale": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_valid": {
+          "mean": -1.0,
+          "lo": -1,
+          "hi": -1,
+          "negative": 48,
+          "zero": 0,
+          "positive": 0
+        },
+        "delivered_stops": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "delivered_saved": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "used": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        },
+        "edits": {
+          "mean": 0.0,
+          "lo": 0,
+          "hi": 0,
+          "negative": 0,
+          "zero": 48,
+          "positive": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+Checkpoint check {'python': '3.12.12', 'packages': {'torch': '2.8.0', 'numpy': '2.2.6', 'scipy': '1.18.1', 'POT': '0.9.6.post1'}, 'device': 'cpu', 'hardware': 'arm64', 'cuda': None, 'deterministic': True, 'precision': 'float32, TF32 off', 'torch_threads': 1}
+Seed 21 points 16 max coordinate error 5.960464477539063e-08
+Seed 42 points 16 max coordinate error 5.960464477539063e-08
+Seed 63 points 16 max coordinate error 1.1920928955078125e-07
+PASS checkpoint inference against saved positions

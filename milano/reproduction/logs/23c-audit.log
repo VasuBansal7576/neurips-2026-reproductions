@@ -1,0 +1,6 @@
+PASS results/source-comparison.json
+PASS results/appendix-check.json
+PASS results/adapter-check.json
+PASS diagnostics/sensitivity.json
+PASS learned-arm Appendix N.1 checks
+PASS secondary time-warp coordinates. The optional PDF overlay is a separate check.

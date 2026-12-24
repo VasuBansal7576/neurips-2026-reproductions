@@ -1,0 +1,3 @@
+Measured guard {"cpu_provision": 1.302095, "cpu_s_per_seed": 6313.8724207258065, "cpu_seconds_per_update": 2.0046241402419356, "estimate_main_compute": 0.9035121343133975, "gpu_provision_per_seed": 0.9137633333333334, "gpu_s_per_seed": 649.3706634904523, "gpu_seconds_per_update": 0.1819664684354841, "pilot_provision": 0.9289266666666667, "total_provision": 4.972311666666667}
+Active credits, rates and reserve checked. Maximum remaining provision 4.043385
+No worker requested

@@ -1,0 +1,87 @@
+{
+  "calibration": {
+    "predictor": "functional",
+    "tfunc_lines": [
+      191,
+      218
+    ],
+    "upper_quantile_line": 152
+  },
+  "files": {
+    "hide_and_seek/__init__.py": {
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "hide_and_seek/model/lstm.py": {
+      "length": 2392,
+      "sha256": "16bb9e170f4093f873861279b9ace701cba3a744227b860b98a8b3e84e382bcd"
+    },
+    "hide_and_seek/train.py": {
+      "length": 8950,
+      "sha256": "f8255638cf79c318d084fe196d071185f193f5ac81ab0924214ee5666e379097"
+    },
+    "hide_and_seek/utils/__init__.py": {
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "hide_and_seek/utils/conformal.py": {
+      "length": 4620,
+      "sha256": "4e079c68b76a73ddbbf35a39dfe997826ac3fd0549ddb803dc4c45da0adea04c"
+    },
+    "hide_and_seek/utils/conformal/__init__.py": {
+      "length": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "hide_and_seek/utils/conformal/abstract_predictor.py": {
+      "length": 1794,
+      "sha256": "3461c77bd2cc2403225c0e6205e89b7264fc873066cf69e31c8dfa935136d33d"
+    },
+    "hide_and_seek/utils/conformal/functional_predictor.py": {
+      "length": 8236,
+      "sha256": "5be9bce6f0f46057f6223db316a086537426dfcc24176df1c4a70593d056a65c"
+    },
+    "hide_and_seek/utils/conformal/split_cp.py": {
+      "length": 4693,
+      "sha256": "f9f6bae63140d31c7869ed127786a456f953479d874d233d4b239dc69da08666"
+    }
+  },
+  "loader_assignments": [
+    243,
+    250
+  ],
+  "loss_return_and_call": {
+    "compute_inter_loss": [
+      77,
+      141
+    ],
+    "compute_intra_peak_gap_loss": [
+      112,
+      149
+    ]
+  },
+  "syntax_errors": {
+    "model/lstm.py": 44,
+    "train.py": 84
+  },
+  "training_call": {
+    "arguments": 4,
+    "extra_keywords": [
+      "epoch_idx"
+    ],
+    "parameters": 2
+  },
+  "unresolved_examples": [
+    "BaseModel",
+    "Config",
+    "RolloutDataset",
+    "_masked_topk_mean",
+    "load_rollouts",
+    "split_rollouts"
+  ],
+  "windows": {
+    "exclusive": true,
+    "first_real_zero_based": 16,
+    "left_pad": 16
+  },
+  "zip_as_downloaded": "29822ff9ea67ba90ede33db31c45b033dc894bfe0d018b4fb8a90cb13f344e55"
+}

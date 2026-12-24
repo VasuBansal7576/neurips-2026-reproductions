@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>Which map did the planner see?</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:light;--fg:#152b2b;--soft:#546768;--paper:#f9f9f5;--bg:#fff;--line:#cbd7d3;--match:#126d56;--a:#1d6172;--b:#6b52a4;--bad:#c54120;--mark:#e4f3e7;--map:#f0f4f0}
+body{margin:0;background:var(--paper);color:var(--fg);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{margin:auto;padding:clamp(11px,2.8vw,25px);max-width:840px}h1{font:600 clamp(25px,4.75vw,39px)/1.12 Georgia,serif;letter-spacing:-.025em;margin:5px 0 8px}p{margin:0}.tag{font-size:10px;color:var(--match);letter-spacing:.13em;font-weight:750}small,.note{color:var(--soft);font-size:12px}.switches{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0 11px}.group{display:flex;border:1px solid var(--line);background:var(--bg);border-radius:8px;overflow:hidden}button,select{font-family:inherit;font-size:13px;font-weight:600;color:var(--fg);cursor:pointer;border:0;background:var(--bg);padding:9px 12px}button[aria-pressed=true]{background:var(--fg);color:var(--paper)}button:focus-visible{outline:2px solid #f8ad3b;outline-offset:-3px}label{font-size:12px;display:flex;align-items:center;gap:6px;color:var(--soft)}select{border:1px solid var(--line);border-radius:8px;padding:8px 6px}
+#cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0}article{background:var(--bg);border-radius:11px;border:1px solid var(--line);min-width:0;padding:12px 13px 11px}article.match{border-color:var(--match);box-shadow:inset 0 0 0 1px var(--match)}h2{margin:0;font-size:14px;color:var(--a);line-height:1.25}article+article h2{color:var(--b)}.status{font-size:11px;font-weight:600;color:var(--soft);padding:3px 0 2px;min-height:23px}.match .status{color:var(--match)}
+.plot{display:flex;align-items:center;gap:14px;min-width:0}.xy{width:53%;max-width:199px;min-width:0}canvas{width:100%;aspect-ratio:1;display:block;background:var(--map);border-radius:4px;border:1px solid var(--line)}.nums{flex:1;min-width:0;font-variant-numeric:tabular-nums}.nums div{line-height:1.2;margin:8px 0}.nums strong{font-size:20px;letter-spacing:-.02em;display:block;margin-top:1px}.nums small{display:block;font-size:11px}.nums span{font-size:12px;color:var(--soft)}
+.reference{display:flex;gap:5px 15px;flex-wrap:wrap;align-items:baseline;border-top:1px solid var(--line);padding-top:11px;font-size:13px}.reference b{font-weight:600;font-variant-numeric:tabular-nums}.what{padding:12px 14px;border-left:3px solid var(--match);background:var(--mark);margin:12px 0;font-size:14px}.what b{display:block;margin-bottom:3px}
+footer{display:flex;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;padding-top:9px;margin-top:9px;border-top:1px solid var(--line);font-size:11px;color:var(--soft)}a{color:var(--match);font-weight:600}
+@media(max-width:630px){.plot{display:block}.xy{width:100%;max-width:205px;margin:4px auto}.nums{display:flex;flex-wrap:wrap;justify-content:space-between;gap:3px}.nums div{margin:3px 0}.nums strong{font-size:17px}.nums small{font-size:10.5px}article{padding:9px}#cards{gap:7px}.switches{gap:7px}h2{font-size:13px}.status{font-size:10.5px}}
+@media(max-width:410px){.nums{display:grid;grid-template-columns:1fr}.nums div{display:flex;flex-direction:column}h2{min-height:32px}.status{min-height:32px}article{padding:7px}.nums strong{font-size:16px}.reference{gap:4px 10px}}
+@media(prefers-color-scheme:dark){html{color-scheme:dark;--fg:#eff9f5;--soft:#b0c5be;--paper:#111f20;--line:#3c5352;--bg:#182727;--match:#84dab9;--a:#83d8e9;--b:#c5adff;--bad:#ff937a;--mark:#1e3b34;--map:#132020}}
+</style>
+<main>
+<div class="tag">MILANO &nbsp; / &nbsp; TIME-WARP &nbsp; / &nbsp; TABLE 1</div>
+<h1>Which map did the planner see?</h1>
+<p>Should the planner see the exclusion zones before deciding where to spend time? We score both versions with the zones in place.</p>
+<div class="switches">
+<div class="group" role="group" aria-label="Exclusion zone layout"><button id="one" aria-pressed="true">One zone</button><button id="four" aria-pressed="false">Four zones</button></div>
+<label>Map <select id="calendar"><option value="nov">Released · Nov</option><option value="both">Nov + Dec</option></select></label>
+<label>Draw <select id="seed"><option>21</option><option>42</option><option>63</option></select></label>
+</div>
+<div class="reference"><b id="paper">Published</b><span id="cor"></span><span id="inc"></span></div>
+<div id="cards">
+<article id="masked"><h2>Planner sees zones</h2><p class="status"></p><div class="plot"><div class="xy"><canvas width="612" height="612" role="img" aria-label="Plan generated with exclusion zones"></canvas></div><div class="nums"></div></div></article>
+<article id="plain"><h2>Planner ignores zones</h2><p class="status"></p><div class="plot"><div class="xy"><canvas width="612" height="612" role="img" aria-label="Plan generated without exclusion zones"></canvas></div><div class="nums"></div></div></article>
+</div>
+<p class="note">Each map shows every third position from one draw. Red marks show positions inside the circles. Colors use the original coordinates. Scores use all 25,600 positions per draw, averaged over three draws. The draw selector changes the map and its image check.</p>
+<div class="what" aria-live="polite"><b id="result"></b><p id="meaning"></p></div>
+<p class="note">A close match requires both means and both standard deviations to be within 0.001 correlation and 0.010 percentage points inside. Image overlap measures published path pixels within 3 pixels of the computed points in a fixed region. The two tests share trajectories.</p>
+<footer><span>Activity data © Telecom Italia · ODbL 1.0</span><span id="links"><a href="power/index.html">Power audit</a> &nbsp; <a href="README.md">How we checked</a> &nbsp; <a href="comparison.csv">All comparisons</a> &nbsp; <a href="https://openreview.net/pdf?id=xKCytZZNNd#page=8">Paper</a></span></footer>
+</main>
+<script type="application/json" id="payload">@@PAYLOAD@@</script>
+<script>
+const get=id=>document.getElementById(id),data=JSON.parse(get("payload").textContent);
+let zone='one';
+const cs=()=>getComputedStyle(document.documentElement);
+function scatter(canvas,key,ink){
+ const ctx=canvas.getContext("2d"),n=canvas.width,f=n/2,pts=atob(data.routes[key]);
+ ctx.clearRect(0,0,n,n);ctx.fillStyle=cs().getPropertyValue(ink);ctx.globalAlpha=.56;
+ const discs=zone==='one'?[[.19,.03,.1]]:[[.5,0,.2],[-.5,0,.2],[0,.5,.2],[0,-.5,.2]];
+ const inside=[], flags=atob(data.flags[zone+'_'+key]);
+ function read(i){return (pts.charCodeAt(i)+256*pts.charCodeAt(i+1))/32767.5-1;}
+ for(let i=0;i<pts.length;i+=4){
+  const x=read(i),y=read(i+2),a=f*(1+x),b=f*(1-y);
+  if(flags.charCodeAt(i>>5) & (128>>((i>>2)&7)))inside.push([a,b]);else ctx.fillRect(a-1.9,b-1.9,3.8,3.8);
+ }
+ ctx.globalAlpha=.95;ctx.strokeStyle=ctx.fillStyle=cs().getPropertyValue('--bad');ctx.lineWidth=3;
+ for(const [x,y,r] of discs){ctx.beginPath();ctx.arc((x+1)*f,(1-y)*f,r*f,0,2*Math.PI);ctx.stroke();}
+ for(const [a,b] of inside)ctx.fillRect(a-2.4,b-2.4,4.8,4.8);
+ ctx.globalAlpha=1;canvas.dataset.path=key;canvas.dataset.hits=inside.length;
+}
+function refresh(){
+ let month=get("calendar").value, s=get("seed").value;
+ const state=zone+"_"+month, pick=data.decision[state], ref=data.claims[zone];
+ get("one").setAttribute('aria-pressed',String(zone==='one'));get("four").setAttribute('aria-pressed',String(zone==='four'));
+ get("paper").textContent='Paper · '+(zone==='one'?'one zone':'four zones');
+ get("cor").textContent=ref.rho[0].toFixed(3)+' coverage ± '+ref.rho[1].toFixed(3);
+ get("inc").textContent=ref.inside_pct[0].toFixed(3)+'% inside ± '+ref.inside_pct[1].toFixed(3);
+ for(const how of ['masked','plain']){
+   const node=get(how), key=state+'_'+how, values=data.metrics[key], shape=data.shape[key+'_'+s];
+   node.classList.toggle("match",pick===how);
+   node.querySelector(".status").textContent=pick===how?'✓ Close numerical match':'Outside tolerance';
+   scatter(node.querySelector('canvas'),month+'_'+(how==='masked'?zone:'plain')+'_'+s,how==='masked'?'--a':'--b');
+   let target=node.querySelector(".nums");target.replaceChildren();
+   for(const [word,value,sd] of [['Coverage',values.rho[0].toFixed(4),'± '+values.rho[1].toFixed(4)],['Inside',values.inside_pct[0].toFixed(3)+'%','± '+values.inside_pct[1].toFixed(3)],['Image overlap',shape?(100*shape[0]/shape[1]).toFixed(2)+'%':'—',shape?'Fig. '+(zone==='one'?10:11):'Not measured']]){
+     const item=document.createElement('div');
+     for (const [tag,text] of [['small',word],['strong',value],['span',sd]]){let e=document.createElement(tag);e.textContent=text;item.appendChild(e);}
+     target.appendChild(item);
+   }
+ }
+ get('result').textContent=pick==='plain'?'One zone matches when the planner ignores it.':pick==='masked'?'Four zones match when the planner sees all four.':'Neither version meets the numerical test.';
+ get('meaning').textContent=month==='both'?'The two-month field described in the paper shifts coverage. The deposited field matches November alone. This check changes the underlying data for both versions.':zone==='one'?'The authors describe giving every planner the exclusion map. With one zone, a different input fits the printed results better. Switch to four zones to check whether that explanation carries over.':'This is the procedure the authors describe. Our independent calculation matches their released generator in both layouts. The historical commands remain unknown.';
+}
+for (const z of ['one','four'])get(z).onclick=()=>{zone=z;refresh();};
+get('calendar').onchange=get('seed').onchange=refresh;
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',refresh);
+refresh();
+</script>
+</html>

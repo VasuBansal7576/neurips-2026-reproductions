@@ -1,0 +1,45 @@
+.twins{color:#163b3c;background:#fffdf5;border:1px solid #bdccc3;border-radius:15px;padding:clamp(15px,3vw,27px);font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-align:left}
+.twins *{box-sizing:border-box}
+.twins [hidden]{display:none!important}
+.twins h2{font:normal clamp(26px,3.6vw,40px)/1.08 Georgia,serif;letter-spacing:-.035em;margin:6px 0 12px}
+.twins p{font-size:16px;margin:0}
+.twins .twLabel,.twins .twSlip,.twins .twFine{font:700 12px/1.45 ui-monospace,Menlo,monospace}
+.twins .twLabel{text-transform:uppercase;color:#39565a;letter-spacing:.06em}
+.twins .twSlip,.twins .twChoices,.twins .twNav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.twins .twSlip{padding:11px 13px;border:1px dashed #91a799;background:#f5f5e9;border-radius:7px;margin:15px 0 0}
+.twins .twDots{flex:1;border-top:2px dotted #6c8580}
+.twins .twChoices{margin:16px 0 0;align-items:stretch}
+.twins button,#closeTwins{background:#fffdf5;border:1px solid #768e81;border-radius:7px;color:#143c3c;font:650 15px/1.25 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:44px;padding:9px 14px;cursor:pointer}
+.twins button:hover,#closeTwins:hover{border-color:#163b3c;box-shadow:0 0 0 1px #163b3c}
+.twins button:focus-visible,#closeTwins:focus-visible,#openTwins:focus-visible{outline:3px solid #b4411a;outline-offset:3px}
+.twins .twChoices button{flex:1 1 170px}
+.twins button[aria-pressed=true]{background:#133d41;color:#fffdf5;border-color:#133d41}
+.twins .twWorlds{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0 12px}
+.twins .twWorlds section{border-radius:9px;padding:12px 14px;background:#ffdfca}
+.twins .twWorlds section[data-ok=true]{background:#dff0ce}
+.twins .twWorlds p{font-size:14px;margin:4px 0}
+.twins .twWorlds strong{font:600 17px/1.25 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.twins .twNav{margin-top:14px;justify-content:space-between}
+.twins .twNav button:last-child{border:1px solid transparent;text-decoration:underline;text-underline-offset:3px}
+.twins .twFine{color:#4a6765;font-size:11px;margin:15px 0 0;font-weight:500}
+.twins .twLesson{font-size:15px}
+#twinDialog{width:min(620px,calc(100% - 18px));max-width:none;max-height:94dvh;background:#fffdf5;border:0;padding:0;border-radius:16px;box-shadow:0 16px 70px #0d222c3d;overscroll-behavior:contain;color:#163b3c}
+#twinDialog::backdrop{background:rgba(8,35,43,.68)}
+#twinDialog .twins{border:none;padding-top:3px}
+#closeTwins{margin:8px 10px 0 auto;display:block;min-height:36px;background:transparent;border-color:transparent;font-size:14px}
+#openTwins{background:none;border:0;padding:6px 2px;text-decoration:underline;text-underline-offset:4px;font:inherit;color:#164e51;white-space:normal}
+@media(max-width:520px){
+  .twins .twChoices{gap:6px;margin-top:10px}
+  .twins .twChoices button{padding:9px 6px;flex:1 1 115px}
+  .twins .twWorlds{grid-template-columns:1fr;gap:6px;margin:10px 0}
+  .twins .twWorlds section{padding:9px 11px}
+  .twins .twWorlds p{margin:1px 0}
+  .twins .twWorlds strong{font-size:15px}
+  .twins .twSlip{margin:10px 0 0;gap:5px;padding:7px 9px}
+  .twins .twNav{gap:4px;margin-top:8px}
+  .twins .twNav button{flex:1 1 auto;font-size:14px;padding:8px}
+  .twins p,.twins .twLesson{font-size:14px}
+  .twins .twFine{margin-top:9px}
+  .twins .twLabel{font-size:11px}
+  #twinDialog .twins{padding:0 14px 12px}
+}

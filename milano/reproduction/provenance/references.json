@@ -1,0 +1,127 @@
+{
+  "release": "https://github.com/EhsanAghazadeh/uav_ot_cfm",
+  "commit": "c3f104b2c6dd0ce262f0a01da4b6b843f0716124",
+  "files": {
+    "LICENSE": {
+      "git_blob": "de5122d0d14b2c471ae3c6863913fb8ea17cb5ab",
+      "bytes": 1126,
+      "sha256": "859e628f8de7e762b3dbaa462438e012de5ffd267b4b10464a0482294399adb8"
+    },
+    "README.md": {
+      "git_blob": "86f60474d1e9815a6d5a544404a6c4c60291e1e7",
+      "bytes": 7009,
+      "sha256": "8273e099cbe203084e0785fc1bf092ebdd3fadaab354abfe1efd922727ee6541"
+    },
+    "data/milano_grid_corrected.npy": {
+      "git_blob": "9ecb96bd8487d581c87292bbcd70847256dd3aaa",
+      "bytes": 80128,
+      "sha256": "e64a0de34ab0a1bb872564dbd3487904e65701464a5dcf2dfe204e1547fa1a71"
+    },
+    "ergodic_cfm/baselines/milano_baselines.py": {
+      "git_blob": "3000abb8f9ac4fd3f68b890a5f2bf4dfb73fde26",
+      "bytes": 27126,
+      "sha256": "d079cef575d900fa6ec1d967c11f0a40b8a74247eb5a4880334f1a6194d55c04"
+    },
+    "ergodic_cfm/fair_comparison.py": {
+      "git_blob": "b46c1eef30678a90b2567efbd2eecabc56be9933",
+      "bytes": 2178,
+      "sha256": "1e0c1059552152928fc0de2dd0e48dba72ad3e543a3ee91a1dc6aabedb7a1dff"
+    },
+    "ergodic_cfm/latent_trajectory.py": {
+      "git_blob": "3e28ec23ebf52715934288d6f5c6e31ae4c2f0c8",
+      "bytes": 6474,
+      "sha256": "c984f955a77409d14cd8a161413a520f174be84f31fe7403d499d428aac17e47"
+    },
+    "ergodic_cfm/ot_cfm.py": {
+      "git_blob": "e8749e41a0b4a485c550a2036d4815258477c580",
+      "bytes": 18369,
+      "sha256": "afec0befad1698d7f18c53ef5bfef1f63edab290b68ad7c9d85ff70716bd93d6"
+    },
+    "ergodic_cfm/target_density.py": {
+      "git_blob": "57dab896f9a26185c359afea5270501fc1dec037",
+      "bytes": 4030,
+      "sha256": "26fd7bf50a824409f808e7d49e0381d953ccbef19dcbdfb06ac12992a47f9517"
+    },
+    "evaluation/eval_fair.py": {
+      "git_blob": "891722bfefdf61c4f044c25a8d782179382d0e37",
+      "bytes": 25852,
+      "sha256": "82f38e318223f91cad41fb2c2cfc8c7404e7da33e920533aef2a2ff853e018a1"
+    },
+    "evaluation/eval_nofly.py": {
+      "git_blob": "70678beeed17f6ff5cac2dd62770c2c585ed60d6",
+      "bytes": 7617,
+      "sha256": "505cce9ce9042c3265d657081b2211fdb87475d6571c956771be64252b2b86e6"
+    },
+    "evaluation/probe_nfz_density.py": {
+      "git_blob": "b11d2726c68e59668154b9f58a6e1f336975ec5f",
+      "bytes": 3906,
+      "sha256": "796d0868397ffa59d71e65a117826524cfdcd03647aa4985566ee19b3f8b49d9"
+    },
+    "experiments/milano/run_baseline_milano.py": {
+      "git_blob": "5bed560bf2860494be977fe227b54d2713b563c3",
+      "bytes": 13253,
+      "sha256": "ee5b8fc1a1839b46e9544b618548019de80ab018d5ae7b9d878b59f27c99debe"
+    },
+    "experiments/milano/run_baseline_milano_v1.py": {
+      "git_blob": "fab2b03b4ac458b93c0bb82642a0921244d83f13",
+      "bytes": 13815,
+      "sha256": "32837b4e3bb351344dd14e084d49274fcb4446d6fd59f09d910c36e716a4ec8d"
+    },
+    "experiments/milano/run_otcfm_milano.py": {
+      "git_blob": "d2027385789c99b3374c794e12c64dadbeb3d03c",
+      "bytes": 20874,
+      "sha256": "c415706ad058c676bba9f137ab248d8fe3163090ee00d4bdc906ca85f17d3956"
+    },
+    "plotting/plot_trajectories.py": {
+      "git_blob": "2ba9cae6880a46554c2d496c6994150b7230f88e",
+      "bytes": 5962,
+      "sha256": "c90545bb79a21de746a2dbb72df0197acfa980025f90d1800492e52f7b6b814d"
+    },
+    "requirements.txt": {
+      "git_blob": "0e9038c5991ea5baaf8996678623813f2b59721f",
+      "bytes": 317,
+      "sha256": "68766b2eb65d2f81f3c9287f8bcfa59983df415fb6ac9b9ddaa2e3447bbae903"
+    },
+    "scripts/run_baselines_nfz_masked.sh": {
+      "git_blob": "942aee01aefab52262931a09ebe648c567aedaa5",
+      "bytes": 3504,
+      "sha256": "1f237416515ba4998634cc9a17b65d38e516471b47236a8a69b8ac4ce9fa572f"
+    },
+    "scripts/run_eval_nfz_focused.sh": {
+      "git_blob": "5034fc6d32c38fd10fb85cabc5fc65b7c3081758",
+      "bytes": 4738,
+      "sha256": "a2bde28c7c7b809d760351bd6f928e1b5e55d2ebe5562bf5210e66e0301436e9"
+    },
+    "scripts/table1_eval.sh": {
+      "git_blob": "eecbcb2eb5d7b1ebd7ab908d785159a21737ee08",
+      "bytes": 2020,
+      "sha256": "89094db4ce7ce065b26b30e280ebf0f80b1239bca46a3c0c20c15db98c757513"
+    },
+    "scripts/table1_otcfm.sh": {
+      "git_blob": "8db355b4cfae559a0adb3f76661c5a6ea5b65686",
+      "bytes": 2643,
+      "sha256": "b2915cce3fdcdb0781c4751a292815bd33d97dccab8ec18cfd06b436e4531055"
+    }
+  },
+  "may_commit": "4a6ee5d68d3993d9d15fda465d119e6c36dad01d",
+  "may_shared_blobs": {
+    "data/milano_grid_corrected.npy": "9ecb96bd8487d581c87292bbcd70847256dd3aaa",
+    "ot_cfm.py": "e8749e41a0b4a485c550a2036d4815258477c580",
+    "latent_trajectory.py": "3e28ec23ebf52715934288d6f5c6e31ae4c2f0c8"
+  },
+  "card.json": {
+    "sha256": "3373713bb4268855ead769b6540687fc8ebb4eb2c4567e4ef02136015aec302c"
+  },
+  "prompt.txt": {
+    "sha256": "7381a04aa6010e28a8fe381b72fc6246958b3c8e3e90cdf096558aca780043bc"
+  },
+  "paper.pdf": {
+    "sha256": "858b3b40574e1f10ed83399e574eb63e236a6a94b7075f13bc9937eb3946168c"
+  },
+  "form.md": {
+    "sha256": "3377edf865024a98a5375a67f0cf7d3fc97d3a9cc2362dfa9338396feda5dc0b"
+  },
+  "rules-checks.py": {
+    "sha256": "a931c098b06f4669d8749179f8ebe8606576c37bbc73258ba389fb26fd7d6924"
+  }
+}

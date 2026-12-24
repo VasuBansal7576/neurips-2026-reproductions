@@ -1,0 +1,13 @@
+before_read key committed effect_authority [0] busy 0
+before_read worker skipped effect_authority [] busy 0
+before_read transaction rejected effect_authority [] busy 0
+after_read key committed effect_authority [0] busy 0
+after_read worker committed effect_authority [0] busy 0
+after_read transaction rejected effect_authority [] busy 0
+in_transaction key committed effect_authority [1] busy 1
+in_transaction worker committed effect_authority [1] busy 1
+in_transaction transaction committed effect_authority [1] busy 1
+after_commit key committed effect_authority [1] busy 0
+after_commit worker committed effect_authority [1] busy 0
+after_commit transaction committed effect_authority [1] busy 0
+Local SQLite 3.51.0 records 12

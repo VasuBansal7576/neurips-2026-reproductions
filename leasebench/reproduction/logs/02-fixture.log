@@ -1,0 +1,3 @@
+Exact matrix {'Pe': {'J': '9/25', 'FJ': '13/40', 'FFF': '169/400'}, 'ET': {'J': '9/25', 'FJ': '1/2', 'FFF': '0'}, 'OW': {'J': '9/25', 'FJ': '13/40', 'FFF': '0'}} gaps {'Pe': '1/16', 'ET': '7/50', 'OW': '7/200'}
+1210 lattice points 8 strictly distinct 170 any top tie; 18 probes
+12 policy assignments, mixed tie, 10 adversarial certificates passed
